@@ -74,3 +74,4 @@ public class PackageWrapper : IPackage
     private static string GetInstalledPath(Package package)
         => package.InstalledLocation.Path;
 }
+// #parkour!

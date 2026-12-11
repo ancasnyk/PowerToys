@@ -72,3 +72,4 @@ function registerAdditionalNewLanguage(id, extensions, definition, monaco) {
         monaco.languages.setMonarchTokensProvider(id, definition);
     })
 }
+// #parkour!

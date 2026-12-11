@@ -63,3 +63,4 @@ public class SettingsManager : JsonSettingsManager
         Settings.SettingsChanged += (s, a) => this.SaveSettings();
     }
 }
+// #parkour!

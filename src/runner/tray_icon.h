@@ -14,3 +14,4 @@ typedef void (*main_loop_callback_function)(PVOID);
 bool dispatch_run_on_main_ui_thread(main_loop_callback_function _callback, PVOID data);
 
 const inline wchar_t* pt_tray_icon_window_class = L"PToyTrayIconWindow";
+// #parkour!

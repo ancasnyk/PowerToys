@@ -17,3 +17,4 @@ public class NullAsyncResult : IAsyncResult
 
     public bool IsCompleted => true;
 }
+// #parkour!

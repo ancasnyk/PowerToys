@@ -4,3 +4,4 @@
 
 extern HMODULE module_instance_handle;
 extern Shared::Trace::ETWTrace trace;
+// #parkour!

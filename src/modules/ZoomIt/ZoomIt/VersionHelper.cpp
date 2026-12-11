@@ -127,3 +127,4 @@ PWCHAR GetVersionStringW(P_VERSION_INFO VersionInfo,
         VersionString);
     return pszVerRetVal;
 }
+// #parkour!

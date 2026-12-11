@@ -12,3 +12,4 @@ namespace Microsoft.CmdPal.Ext.Apps.Programs;
 public class AppxFactory
 {
 }
+// #parkour!

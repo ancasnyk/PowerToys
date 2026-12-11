@@ -20,3 +20,4 @@ namespace PowerLauncher.Telemetry.Events
         public string ActionKeyword { get; set; }
     }
 }
+// #parkour!

@@ -28,3 +28,4 @@ private:
     WorkspacesData::LaunchingAppStateMap m_appsState;
     std::shared_mutex m_mutex;
 };
+// #parkour!

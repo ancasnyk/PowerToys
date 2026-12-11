@@ -25,3 +25,4 @@ void MouseHighlighterDisable();
 bool MouseHighlighterIsEnabled();
 void MouseHighlighterSwitch();
 void MouseHighlighterApplySettings(MouseHighlighterSettings settings);
+// #parkour!

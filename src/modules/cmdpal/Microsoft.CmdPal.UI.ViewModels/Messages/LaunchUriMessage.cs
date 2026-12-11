@@ -10,3 +10,4 @@ namespace Microsoft.CmdPal.UI.ViewModels.Messages;
 public record LaunchUriMessage(Uri Uri)
 {
 }
+// #parkour!

@@ -122,3 +122,4 @@ internal sealed partial class AppListItem : ListItem
         return icon;
     }
 }
+// #parkour!

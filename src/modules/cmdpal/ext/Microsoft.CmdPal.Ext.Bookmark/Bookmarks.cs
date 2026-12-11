@@ -42,3 +42,4 @@ public sealed class Bookmarks
         File.WriteAllText(BookmarksCommandProvider.StateJsonPath(), jsonString);
     }
 }
+// #parkour!

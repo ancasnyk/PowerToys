@@ -72,3 +72,4 @@ STDAPI DllCanUnloadNow(void)
 {
     return g_cDllRef > 0 ? S_FALSE : S_OK;
 }
+// #parkour!

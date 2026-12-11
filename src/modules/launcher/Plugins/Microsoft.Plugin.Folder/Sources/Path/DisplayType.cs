@@ -10,3 +10,4 @@ namespace Microsoft.Plugin.Folder.Sources
         File,
     }
 }
+// #parkour!

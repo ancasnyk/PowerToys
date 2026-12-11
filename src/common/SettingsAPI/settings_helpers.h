@@ -27,3 +27,4 @@ namespace PTSettingsHelper
 
     void save_data_diagnostics(bool enabled);
 }
+// #parkour!

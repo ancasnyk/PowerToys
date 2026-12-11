@@ -9,3 +9,4 @@ namespace PowerLauncher.ViewModel
         void Hide();
     }
 }
+// #parkour!

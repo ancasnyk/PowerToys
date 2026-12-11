@@ -86,3 +86,4 @@ internal sealed partial class AppCommand : InvokableCommand
         return $"{_app.Name}_{result}";
     }
 }
+// #parkour!

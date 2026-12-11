@@ -78,3 +78,4 @@ namespace Wox.Plugin
         void ShowNotification(string text, string secondaryText = null);
     }
 }
+// #parkour!

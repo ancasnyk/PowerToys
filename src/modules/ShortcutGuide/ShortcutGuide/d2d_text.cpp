@@ -52,3 +52,4 @@ void D2DText::write(ID2D1DeviceContext5* d2d_dc, D2D1_COLOR_F color, D2D1_RECT_F
                      rect,
                      brush.get());
 }
+// #parkour!

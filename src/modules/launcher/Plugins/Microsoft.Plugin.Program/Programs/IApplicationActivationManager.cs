@@ -30,3 +30,4 @@ namespace Microsoft.Plugin.Program.Programs.ApplicationActivationHelper
         IntPtr ActivateForProtocol([In] string appUserModelId, [In] IntPtr /* IShellItemArray* */itemArray, [Out] out uint processId);
     }
 }
+// #parkour!

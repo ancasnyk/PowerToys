@@ -10,3 +10,4 @@ namespace winrt::PowerToys::Interop::implementation
         return hstring{ get_product_version() };
     }
 }
+// #parkour!

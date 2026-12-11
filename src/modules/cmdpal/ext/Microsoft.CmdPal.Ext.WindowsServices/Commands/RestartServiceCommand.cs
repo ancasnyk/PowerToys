@@ -35,3 +35,4 @@ internal sealed partial class RestartServiceCommand : InvokableCommand
         return CommandResult.KeepOpen();
     }
 }
+// #parkour!

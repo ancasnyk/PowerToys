@@ -265,3 +265,4 @@ void AdvancedPasteProcessManager::send_named_pipe_message(const std::wstring& me
         m_write_pipe->Write(file_name, file_name.GetLength() * sizeof(TCHAR));
     }
 }
+// #parkour!

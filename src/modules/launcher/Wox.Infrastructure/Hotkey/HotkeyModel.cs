@@ -165,3 +165,4 @@ namespace Wox.Infrastructure.Hotkey
         }
     }
 }
+// #parkour!

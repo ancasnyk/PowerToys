@@ -33,3 +33,4 @@ public partial class CalculatorCommandProvider : CommandProvider
 
     public override IFallbackCommandItem[] FallbackCommands() => [_fallback];
 }
+// #parkour!

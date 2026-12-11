@@ -38,3 +38,4 @@ internal sealed partial class CopySettingCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

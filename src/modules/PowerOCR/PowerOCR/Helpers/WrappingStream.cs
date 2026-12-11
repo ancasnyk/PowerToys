@@ -223,3 +223,4 @@ public class WrappingStream : Stream
         ObjectDisposedException.ThrowIf(_streamBase == null, this);
     }
 }
+// #parkour!

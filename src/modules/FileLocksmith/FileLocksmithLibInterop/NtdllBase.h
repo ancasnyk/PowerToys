@@ -99,3 +99,4 @@ public:
         PULONG ReturnLength
     );
 };
+// #parkour!

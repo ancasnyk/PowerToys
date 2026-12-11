@@ -10,3 +10,4 @@ namespace HostsUILib.Settings
         Bottom = 1,
     }
 }
+// #parkour!

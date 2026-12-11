@@ -40,3 +40,4 @@ public sealed partial class ExecuteCommandConfirmation : InvokableCommand
     private string _confirmationMessage;
     private Action _command;
 }
+// #parkour!

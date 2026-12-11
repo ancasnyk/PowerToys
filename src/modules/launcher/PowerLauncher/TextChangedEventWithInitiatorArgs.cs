@@ -22,3 +22,4 @@ namespace PowerLauncher
         public bool IsTextSetProgrammatically { get; set; }
     }
 }
+// #parkour!

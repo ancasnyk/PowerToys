@@ -1096,3 +1096,4 @@ namespace winrt::PowerRenameUI::implementation
         return S_OK;
     }
 }
+// #parkour!

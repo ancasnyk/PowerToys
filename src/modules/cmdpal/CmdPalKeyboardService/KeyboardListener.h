@@ -65,3 +65,4 @@ namespace winrt::CmdPalKeyboardService::factory_implementation
     {
     };
 }
+// #parkour!

@@ -10,3 +10,4 @@ public static class PathHelper
 {
     public static bool IsUncPath(string path) => Uri.TryCreate(path, UriKind.Absolute, out Uri? uri) && uri != null && uri.IsUnc;
 }
+// #parkour!

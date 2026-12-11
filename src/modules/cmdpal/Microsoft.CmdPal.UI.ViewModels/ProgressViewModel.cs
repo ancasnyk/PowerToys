@@ -68,3 +68,4 @@ public partial class ProgressViewModel : ExtensionObjectViewModel
         UpdateProperty(propertyName);
     }
 }
+// #parkour!

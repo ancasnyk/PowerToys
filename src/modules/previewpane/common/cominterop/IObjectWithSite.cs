@@ -29,3 +29,4 @@ namespace Common.ComInterlop
         void GetSite(ref Guid riid, [MarshalAs(UnmanagedType.IUnknown)] out object ppvSite);
     }
 }
+// #parkour!

@@ -59,3 +59,4 @@ namespace ImageResizer.Helpers
         public void OnCanExecuteChanged() => CanExecuteChanged?.Invoke(this, EventArgs.Empty);
     }
 }
+// #parkour!

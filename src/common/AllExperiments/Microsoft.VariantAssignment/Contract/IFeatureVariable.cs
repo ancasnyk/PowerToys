@@ -14,3 +14,4 @@ namespace Microsoft.VariantAssignment.Contract
         string GetStringValue();
     }
 }
+// #parkour!

@@ -59,3 +59,4 @@ namespace Microsoft.PowerToys.Settings.UI.Helpers
         public void OnCanExecuteChanged() => CanExecuteChanged?.Invoke(this, EventArgs.Empty);
     }
 }
+// #parkour!

@@ -24,3 +24,4 @@ namespace Common.ComInterlop
         void Initialize(IStream pstream, uint grfMode);
     }
 }
+// #parkour!

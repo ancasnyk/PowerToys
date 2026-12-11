@@ -15,3 +15,4 @@ namespace Microsoft.Plugin.Indexer
         public string ImagePath { get; set; }
     }
 }
+// #parkour!

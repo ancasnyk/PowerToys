@@ -18,3 +18,4 @@ public static class OSVersionHelper
         return Environment.OSVersion.Version.Major >= 10 && Environment.OSVersion.Version.Build > 22000;
     }
 }
+// #parkour!

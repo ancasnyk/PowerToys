@@ -91,3 +91,4 @@ void Trace::InitSetErrorLoadingFile(const char* exceptionMessage)
         TraceLoggingBoolean(TRUE, "UTCReplace_AppSessionGuid"),
         TraceLoggingKeyword(PROJECT_KEYWORD_MEASURE));
 }
+// #parkour!

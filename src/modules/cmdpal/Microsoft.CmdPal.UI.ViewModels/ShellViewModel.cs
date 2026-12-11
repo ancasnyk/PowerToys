@@ -193,3 +193,4 @@ public partial class ShellViewModel(IServiceProvider _serviceProvider, TaskSched
         internal static extern unsafe global::Windows.Win32.Foundation.HRESULT CoAllowSetForegroundWindow(nint pUnk, [Optional] void* lpvReserved);
     }
 }
+// #parkour!

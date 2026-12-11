@@ -48,3 +48,4 @@ internal sealed partial class SwitchToWindowCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

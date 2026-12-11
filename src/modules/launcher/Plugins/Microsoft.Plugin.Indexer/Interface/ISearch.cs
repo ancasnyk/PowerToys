@@ -13,3 +13,4 @@ namespace Microsoft.Plugin.Indexer
         List<OleDBResult> Query(string connectionString, string sqlQuery);
     }
 }
+// #parkour!

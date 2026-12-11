@@ -145,3 +145,4 @@ void CaptureFrameWait::OnFrameArrived(
         m_nextFrameEvent.SetEvent();
     }
 }
+// #parkour!

@@ -31,3 +31,4 @@ class EditorParameters
 public:
     static bool Save(const WorkAreaConfiguration& configuration, OnThreadExecutor& dpiUnawareThread) noexcept;
 };
+// #parkour!

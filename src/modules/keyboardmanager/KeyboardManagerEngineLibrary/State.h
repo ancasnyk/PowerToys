@@ -27,3 +27,4 @@ public:
     // Gets the activated target application in app-specific shortcut
     std::wstring GetActivatedApp();
 };
+// #parkour!

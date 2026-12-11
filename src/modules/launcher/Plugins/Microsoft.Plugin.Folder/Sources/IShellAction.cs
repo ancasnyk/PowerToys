@@ -13,3 +13,4 @@ namespace Microsoft.Plugin.Folder.Sources
         bool ExecuteSanitized(string search, IPublicAPI contextApi);
     }
 }
+// #parkour!

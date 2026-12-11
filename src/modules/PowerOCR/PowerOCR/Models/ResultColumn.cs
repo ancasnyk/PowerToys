@@ -14,3 +14,4 @@ public struct ResultColumn
 
     public int ID { get; set; }
 }
+// #parkour!

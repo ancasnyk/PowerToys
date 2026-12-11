@@ -178,3 +178,4 @@ namespace Microsoft.PowerToys.Settings.UI.ViewModels
         private HotkeySettings _thumbnailHotkey;
     }
 }
+// #parkour!

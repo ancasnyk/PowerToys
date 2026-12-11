@@ -204,3 +204,4 @@ std::vector<HWND> VirtualDesktop::GetWindowsFromCurrentDesktop() const
 
     return result;
 }
+// #parkour!

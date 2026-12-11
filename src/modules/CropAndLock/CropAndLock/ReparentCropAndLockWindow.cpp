@@ -218,3 +218,4 @@ void ReparentCropAndLockWindow::RestoreOriginalState()
         winrt::check_bool(prevStyle != 0 || GetLastError() == ERROR_SUCCESS);        
     }
 }
+// #parkour!

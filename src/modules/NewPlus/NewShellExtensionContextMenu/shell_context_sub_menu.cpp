@@ -80,3 +80,4 @@ IFACEMETHODIMP shell_context_sub_menu::Clone(__deref_out IEnumExplorerCommand** 
     *ppenum = nullptr;
     return E_NOTIMPL;
 }
+// #parkour!

@@ -17,3 +17,4 @@ public:
         static void SettingsTelemetry(PowertoyModuleIface::Hotkey&, PowertoyModuleIface::Hotkey&) noexcept;
     };
 };
+// #parkour!

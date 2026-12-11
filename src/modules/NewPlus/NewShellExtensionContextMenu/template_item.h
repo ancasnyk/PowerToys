@@ -37,3 +37,4 @@ namespace newplus
         std::wstring remove_starting_digits_from_filename(std::wstring filename) const;
     };
 }
+// #parkour!

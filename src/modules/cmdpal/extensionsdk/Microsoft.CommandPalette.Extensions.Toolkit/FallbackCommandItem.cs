@@ -28,3 +28,4 @@ public partial class FallbackCommandItem : CommandItem, IFallbackCommandItem, IF
 
     public virtual void UpdateQuery(string query) => _fallbackHandler?.UpdateQuery(query);
 }
+// #parkour!

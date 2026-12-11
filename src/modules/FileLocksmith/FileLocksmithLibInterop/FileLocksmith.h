@@ -15,3 +15,4 @@ std::vector<ProcessResult> find_processes_recursive(const std::vector<std::wstri
 
 // Gives the full path of the executable, given the process id
 std::wstring pid_to_full_path(DWORD pid);
+// #parkour!

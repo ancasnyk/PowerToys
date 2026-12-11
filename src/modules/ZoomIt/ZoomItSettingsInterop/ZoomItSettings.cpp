@@ -278,3 +278,4 @@ namespace winrt::PowerToys::ZoomItSettingsInterop::implementation
         reg.WriteRegSettings(RegSettings);
     }
 }
+// #parkour!

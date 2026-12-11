@@ -14,3 +14,4 @@ namespace AdvancedPaste.SerializationContext;
 public sealed partial class SourceGenerationContext : JsonSerializerContext
 {
 }
+// #parkour!

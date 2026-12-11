@@ -25,3 +25,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
         public KeyboardKeysProperty ThumbnailHotkey { get; set; }
     }
 }
+// #parkour!

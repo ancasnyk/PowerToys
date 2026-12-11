@@ -232,3 +232,4 @@ namespace Microsoft.Plugin.Shell.Properties {
         }
     }
 }
+// #parkour!

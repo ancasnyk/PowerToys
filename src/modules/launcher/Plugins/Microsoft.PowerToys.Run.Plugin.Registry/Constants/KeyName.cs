@@ -50,3 +50,4 @@ namespace Microsoft.PowerToys.Run.Plugin.Registry.Constants
         internal const string UsersShort = "HKU";
     }
 }
+// #parkour!

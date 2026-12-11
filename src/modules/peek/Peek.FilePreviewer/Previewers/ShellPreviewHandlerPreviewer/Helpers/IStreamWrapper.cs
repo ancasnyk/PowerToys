@@ -103,3 +103,4 @@ namespace Peek.FilePreviewer.Previewers.Helpers
         }
     }
 }
+// #parkour!

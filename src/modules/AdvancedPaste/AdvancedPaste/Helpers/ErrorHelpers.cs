@@ -17,3 +17,4 @@ public static class ErrorHelpers
         _ => ResourceLoaderInstance.ResourceLoader.GetString("OpenAIApiKeyError") + apiRequestStatus.ToString(CultureInfo.InvariantCulture),
     };
 }
+// #parkour!

@@ -65,3 +65,4 @@ void WorkAreaConfiguration::Clear() noexcept
 {
     m_workAreaMap.clear();
 }
+// #parkour!

@@ -12,3 +12,4 @@ inline RECT ClientAreaInScreenSpace(HWND window)
     windowBounds.bottom += clientOrigin.y;
     return windowBounds;
 }
+// #parkour!

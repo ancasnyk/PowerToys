@@ -106,3 +106,4 @@ namespace PowerOCR.Helpers
         }
     }
 }
+// #parkour!

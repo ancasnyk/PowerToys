@@ -59,3 +59,4 @@ else
   Write-Host "Command Not Found module is not registered in the profile file."
   # This message will be compared against in Command Not Found Settings page code behind. Take care when changing it.
 }
+# #parkour!

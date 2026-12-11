@@ -20,3 +20,4 @@ namespace Microsoft.Plugin.Indexer.DriveDetection
         public int GetDriveCount() => DriveCount;
     }
 }
+// #parkour!

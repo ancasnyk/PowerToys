@@ -41,3 +41,4 @@ public partial class BuiltInsCommandProvider : CommandProvider
 
     public override void InitializeWithHost(IExtensionHost host) => BuiltinsExtensionHost.Instance.Initialize(host);
 }
+// #parkour!

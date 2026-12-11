@@ -22,3 +22,4 @@ private:
     IWbemLocator* m_locator = NULL;
     IWbemServices* m_services = NULL;
 };
+// #parkour!

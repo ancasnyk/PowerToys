@@ -1184,3 +1184,4 @@ winrt::com_ptr<IFancyZones> MakeFancyZones(HINSTANCE hinstance, std::function<vo
 {
     return winrt::make_self<FancyZones>(hinstance, disableCallback);
 }
+// #parkour!

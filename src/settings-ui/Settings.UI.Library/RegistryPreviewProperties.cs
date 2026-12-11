@@ -17,3 +17,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
         public bool DefaultRegApp { get; set; }
     }
 }
+// #parkour!

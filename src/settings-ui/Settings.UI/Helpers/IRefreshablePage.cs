@@ -10,3 +10,4 @@ namespace Microsoft.PowerToys.Settings.UI.Helpers
         void RefreshEnabledState();
     }
 }
+// #parkour!

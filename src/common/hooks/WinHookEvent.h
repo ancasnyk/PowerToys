@@ -12,3 +12,4 @@ struct WinHookEvent
     DWORD idEventThread;
     DWORD dwmsEventTime;
 };
+// #parkour!

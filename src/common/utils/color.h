@@ -39,3 +39,4 @@ inline bool checkValidARGB(std::wstring_view hex, uint8_t* A, uint8_t* R, uint8_
     }
     return true;
 }
+// #parkour!

@@ -69,3 +69,4 @@ internal sealed partial class OpenPropertiesCommand : InvokableCommand
         return CommandResult.GoHome();
     }
 }
+// #parkour!

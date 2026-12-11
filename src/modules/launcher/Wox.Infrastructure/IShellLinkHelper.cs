@@ -15,3 +15,4 @@ namespace Wox.Infrastructure
         bool HasArguments { get; set; }
     }
 }
+// #parkour!

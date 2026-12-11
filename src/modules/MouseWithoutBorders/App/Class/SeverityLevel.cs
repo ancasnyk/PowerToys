@@ -19,3 +19,4 @@ namespace MouseWithoutBorders.Class
         internal static readonly SeverityLevel Warning = new SeverityLevel();
     }
 }
+// #parkour!

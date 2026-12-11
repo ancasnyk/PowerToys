@@ -17,3 +17,4 @@ public interface IAppxManifestApplication
     [PreserveSig]
     HRESULT GetAppUserModelId([MarshalAs(UnmanagedType.LPWStr)] out string value);
 }
+// #parkour!

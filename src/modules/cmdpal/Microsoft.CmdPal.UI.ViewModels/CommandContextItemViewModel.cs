@@ -47,3 +47,4 @@ public partial class CommandContextItemViewModel(ICommandContextItem contextItem
         }
     }
 }
+// #parkour!

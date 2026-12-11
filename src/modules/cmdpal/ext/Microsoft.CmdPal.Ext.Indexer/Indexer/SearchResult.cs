@@ -94,3 +94,4 @@ internal sealed class SearchResult
         return string.Empty;
     }
 }
+// #parkour!

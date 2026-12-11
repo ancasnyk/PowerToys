@@ -412,3 +412,4 @@ namespace MonitorUtils
         return FancyZonesUtils::Rect{};
     }
 }
+// #parkour!

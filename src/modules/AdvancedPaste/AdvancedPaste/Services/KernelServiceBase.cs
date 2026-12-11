@@ -282,3 +282,4 @@ public abstract class KernelServiceBase(IKernelQueryCacheService queryCacheServi
         return $"-> {role}: {redactedContent}{usageString}";
     }
 }
+// #parkour!

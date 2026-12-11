@@ -10,3 +10,4 @@ namespace Peek.FilePreviewer.Previewers.Archives.Models
         File = 1,
     }
 }
+// #parkour!

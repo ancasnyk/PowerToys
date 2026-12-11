@@ -25,3 +25,4 @@ internal sealed class WindowsSettings
     /// </summary>
     public IEnumerable<WindowsSetting> Settings { get; set; }
 }
+// #parkour!

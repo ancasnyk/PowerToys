@@ -25,3 +25,4 @@ public abstract partial class DetailsElementViewModel(IDetailsElement _detailsEl
         UpdateProperty(nameof(Key));
     }
 }
+// #parkour!

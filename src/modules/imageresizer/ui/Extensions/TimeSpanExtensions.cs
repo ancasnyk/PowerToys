@@ -12,3 +12,4 @@ namespace System
             => new TimeSpan((long)(timeSpan.Ticks * scalar));
     }
 }
+// #parkour!

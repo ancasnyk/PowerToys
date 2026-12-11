@@ -38,3 +38,4 @@ internal sealed partial class OpenPathCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

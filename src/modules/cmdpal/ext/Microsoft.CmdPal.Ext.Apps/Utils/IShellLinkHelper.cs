@@ -14,3 +14,4 @@ public interface IShellLinkHelper
 
     bool HasArguments { get; set; }
 }
+// #parkour!

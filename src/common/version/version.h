@@ -44,3 +44,4 @@ inline std::wstring get_std_product_version(bool includeV = true)
 
     return version;
 }
+// #parkour!

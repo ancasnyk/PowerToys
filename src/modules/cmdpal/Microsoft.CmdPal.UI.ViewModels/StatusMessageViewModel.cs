@@ -97,3 +97,4 @@ public partial class StatusMessageViewModel : ExtensionObjectViewModel
         UpdateProperty(propertyName);
     }
 }
+// #parkour!

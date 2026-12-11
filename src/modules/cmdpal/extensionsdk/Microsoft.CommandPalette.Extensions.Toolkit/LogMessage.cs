@@ -35,3 +35,4 @@ public partial class LogMessage : BaseObservable, ILogMessage
         _message = message;
     }
 }
+// #parkour!

@@ -16,3 +16,4 @@ RCZOOMIT64             BINRES  MOVEABLE PURE   RCZOOMIT_x64_path
 #endif
 
 CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "ZoomIt.exe.manifest"
+// #parkour!

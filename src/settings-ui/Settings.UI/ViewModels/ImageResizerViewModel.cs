@@ -363,3 +363,4 @@ public partial class ImageResizerViewModel : Observable
         OnPropertyChanged(nameof(IsEnabled));
     }
 }
+// #parkour!

@@ -259,3 +259,4 @@ internal sealed partial class MainForm : Form
         this.Thumbnail.Refresh();
     }
 }
+// #parkour!

@@ -11,3 +11,4 @@ public interface IPromptModerationService
 {
     Task ValidateAsync(string fullPrompt, CancellationToken cancellationToken);
 }
+// #parkour!

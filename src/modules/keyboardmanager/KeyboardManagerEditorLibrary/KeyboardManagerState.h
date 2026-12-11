@@ -172,3 +172,4 @@ namespace KBMEditor
         void ResetDetectedShortcutKey(DWORD key);
     };
 }
+// #parkour!

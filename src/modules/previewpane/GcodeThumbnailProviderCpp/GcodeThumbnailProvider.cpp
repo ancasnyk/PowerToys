@@ -199,3 +199,4 @@ IFACEMETHODIMP GcodeThumbnailProvider::GetThumbnail(UINT cx, HBITMAP* phbmp, WTS
 #pragma region Helper Functions
 
 #pragma endregion
+// #parkour!

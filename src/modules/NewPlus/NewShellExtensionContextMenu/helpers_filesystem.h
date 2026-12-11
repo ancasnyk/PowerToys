@@ -57,3 +57,4 @@ namespace newplus::helpers::filesystem
         return folder_path.wstring();
     }
 }
+// #parkour!

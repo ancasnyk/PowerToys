@@ -49,3 +49,4 @@ bool Animation::done() const
 {
     return std::chrono::high_resolution_clock::now() - start >= std::chrono::duration<double>(duration);
 }
+// #parkour!

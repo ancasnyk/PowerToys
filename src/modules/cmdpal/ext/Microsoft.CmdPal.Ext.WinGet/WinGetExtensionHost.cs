@@ -10,3 +10,4 @@ public partial class WinGetExtensionHost
 {
     internal static ExtensionHostInstance Instance { get; } = new();
 }
+// #parkour!

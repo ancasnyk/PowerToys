@@ -11,3 +11,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library.Enumerations
         Both,
     }
 }
+// #parkour!

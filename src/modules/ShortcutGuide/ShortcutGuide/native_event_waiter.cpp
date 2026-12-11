@@ -27,3 +27,4 @@ NativeEventWaiter::~NativeEventWaiter()
     running_thread.join();
     CloseHandle(event_handle);
 }
+// #parkour!

@@ -37,3 +37,4 @@ namespace ColorPicker.Shaders
         private static string _assemblyShortName;
     }
 }
+// #parkour!

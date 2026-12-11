@@ -151,3 +151,4 @@ public sealed class KernelServiceIntegrationTests : IDisposable
     private void AssertActionChainIs(PasteFormats[] expectedActionChain) =>
         Assert.AreEqual(AdvancedPasteSemanticKernelFormatEvent.FormatActionChain(expectedActionChain), _eventListener.SemanticKernelEvents.Single().ActionChain);
 }
+// #parkour!

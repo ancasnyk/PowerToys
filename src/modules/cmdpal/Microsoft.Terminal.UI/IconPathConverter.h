@@ -20,3 +20,4 @@ namespace winrt::Microsoft::Terminal::UI::factory_implementation
 {
     BASIC_FACTORY(IconPathConverter);
 }
+// #parkour!

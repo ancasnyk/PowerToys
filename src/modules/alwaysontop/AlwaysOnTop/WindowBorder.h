@@ -42,3 +42,4 @@ private:
     bool Init(HINSTANCE hinstance);
     virtual void SettingsUpdate(SettingId id) override;
 };
+// #parkour!

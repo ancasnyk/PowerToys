@@ -33,3 +33,4 @@ private:
 
 	std::vector<std::pair<HMONITOR, MONITORINFOEX>> m_monitors;
 };
+// #parkour!

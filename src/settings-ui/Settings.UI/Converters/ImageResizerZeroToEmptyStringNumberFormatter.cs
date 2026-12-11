@@ -37,3 +37,4 @@ public partial class ImageResizerZeroToEmptyStringNumberFormatter
 
     public ulong? ParseUInt(string text) => throw new NotImplementedException();
 }
+// #parkour!

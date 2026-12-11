@@ -60,3 +60,4 @@ STDAPI DllCanUnloadNow(void)
 {
     return globals::ref_count == 0 ? S_OK : S_FALSE;
 }
+// #parkour!

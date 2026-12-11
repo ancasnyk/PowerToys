@@ -35,3 +35,4 @@ public partial class KeyChordHelpers
         return FromModifiers(ctrl, alt, shift, win, (int)vkey, scanCode);
     }
 }
+// #parkour!

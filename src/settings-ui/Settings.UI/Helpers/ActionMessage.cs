@@ -46,3 +46,4 @@ namespace Microsoft.PowerToys.Settings.UI.Helpers
         public string ActionName { get; set; }
     }
 }
+// #parkour!

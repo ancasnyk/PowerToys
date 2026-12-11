@@ -25,3 +25,4 @@ namespace Peek.FilePreviewer.Models
         private string? dateModified;
     }
 }
+// #parkour!

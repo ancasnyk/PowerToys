@@ -15,3 +15,4 @@ namespace Microsoft.CmdPal.Ext.WindowWalker.Helpers;
 internal class CVirtualDesktopManager
 {
 }
+// #parkour!

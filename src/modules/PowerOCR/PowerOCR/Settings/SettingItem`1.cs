@@ -36,3 +36,4 @@ public sealed class SettingItem<T> : INotifyPropertyChanged
         PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(Value)));
     }
 }
+// #parkour!

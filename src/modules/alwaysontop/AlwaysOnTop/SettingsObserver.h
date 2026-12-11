@@ -29,3 +29,4 @@ public:
 protected:
     std::unordered_set<SettingId> m_observedSettings;
 };
+// #parkour!

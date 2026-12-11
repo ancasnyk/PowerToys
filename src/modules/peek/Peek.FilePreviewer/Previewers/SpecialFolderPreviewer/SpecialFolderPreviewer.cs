@@ -214,3 +214,4 @@ public partial class SpecialFolderPreviewer : ObservableObject, ISpecialFolderPr
         SyncDetails();
     }
 }
+// #parkour!

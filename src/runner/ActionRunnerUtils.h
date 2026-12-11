@@ -7,3 +7,4 @@ namespace cmdArg
 {
     const inline wchar_t* RUN_NONELEVATED = L"-run-non-elevated";
 }
+// #parkour!

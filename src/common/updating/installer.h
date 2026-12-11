@@ -10,3 +10,4 @@ namespace updating
 {
     std::future<bool> uninstall_previous_msix_version_async();
 }
+// #parkour!

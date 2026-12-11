@@ -78,3 +78,4 @@ public abstract class Setting<T> : ISettingsForm
 
     public abstract string ToState();
 }
+// #parkour!

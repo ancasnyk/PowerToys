@@ -53,3 +53,4 @@ struct DxgiAPI final
 
     DxgiWindowState CreateD2D1RenderTarget(HWND window) const;
 };
+// #parkour!

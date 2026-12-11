@@ -42,3 +42,4 @@ internal sealed partial class SearchWebCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

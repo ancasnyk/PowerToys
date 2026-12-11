@@ -130,3 +130,4 @@ bool FancyZonesWindowProperties::IsLaunchedByWorkspaces(HWND window)
     HANDLE handle = ::GetProp(window, WorkspacesWindowProperties::Properties::LaunchedByWorkspacesID);
     return handle != nullptr;
 }
+// #parkour!

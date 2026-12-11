@@ -16,3 +16,4 @@ void clean_video_conference()
     // Unregister the 32 bit driver CLSID from Video Input Devices:
     RegDeleteTreeW(HKEY_LOCAL_MACHINE, L"Software\\WOW6432Node\\Classes\\CLSID\\{860BB310-5D01-11D0-BD3B-00A0C911CE86}\\Instance\\{31AD75E9-8C3A-49C8-B9ED-5880D6B4A732}");
 }
+// #parkour!

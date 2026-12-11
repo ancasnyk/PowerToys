@@ -156,3 +156,4 @@ protected:
   In case of errors return nullptr.
 */
 typedef PowertoyModuleIface*(__cdecl* powertoy_create_func)();
+// #parkour!

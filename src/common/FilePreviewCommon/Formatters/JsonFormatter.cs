@@ -35,3 +35,4 @@ namespace Microsoft.PowerToys.FilePreviewCommon.Monaco.Formatters
         }
     }
 }
+// #parkour!

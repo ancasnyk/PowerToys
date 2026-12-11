@@ -23,3 +23,4 @@ internal static partial class User32
     [LibraryImport(Libraries.User32)]
     internal static partial HWND GetDesktopWindow();
 }
+// #parkour!

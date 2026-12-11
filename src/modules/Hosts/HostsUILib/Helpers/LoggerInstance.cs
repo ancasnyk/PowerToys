@@ -8,3 +8,4 @@ namespace HostsUILib.Helpers
         public static ILogger Logger { get; set; }
     }
 }
+// #parkour!

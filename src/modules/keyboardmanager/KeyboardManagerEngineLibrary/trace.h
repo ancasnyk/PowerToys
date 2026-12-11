@@ -40,3 +40,4 @@ public:
     // Log if an error occurs in KBM
     static void Error(const DWORD errorCode, std::wstring errorMessage, std::wstring methodName) noexcept;
 };
+// #parkour!

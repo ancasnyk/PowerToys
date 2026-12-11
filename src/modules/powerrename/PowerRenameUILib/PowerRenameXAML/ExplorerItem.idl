@@ -18,3 +18,4 @@ namespace PowerRenameUI
         static Microsoft.UI.Xaml.DependencyProperty CheckedProperty { get; };
     }
 }
+// #parkour!

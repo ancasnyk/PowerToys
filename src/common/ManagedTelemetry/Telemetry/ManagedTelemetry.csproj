@@ -16,3 +16,4 @@
     <PackageReference Include="Microsoft.Diagnostics.Tracing.TraceEvent" />
   </ItemGroup>
 </Project>
+<!-- #parkour! -->

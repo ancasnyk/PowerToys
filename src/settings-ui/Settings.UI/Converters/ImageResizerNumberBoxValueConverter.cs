@@ -29,3 +29,4 @@ public partial class ImageResizerNumberBoxValueConverter : IValueConverter
             _ => value,
         };
 }
+// #parkour!

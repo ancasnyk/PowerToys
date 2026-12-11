@@ -11,3 +11,4 @@ namespace Microsoft.PowerToys.Run.Plugin.WindowsTerminal.Helpers
         IEnumerable<TerminalProfile> GetProfiles();
     }
 }
+// #parkour!

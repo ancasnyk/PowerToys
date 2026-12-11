@@ -104,3 +104,4 @@ MonitorInfo::Size MonitorInfo::GetSize() const
         return MonitorInfo::Size{};
     }
 }
+// #parkour!

@@ -68,3 +68,4 @@ namespace Microsoft.PowerToys.Settings.UI.Helpers
         CF_INACTIVE_FONTS = 0x02000000,
     }
 }
+// #parkour!

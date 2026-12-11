@@ -36,3 +36,4 @@ public class CommandAlias
         return new CommandAlias(realAlias, commandId, !trailingSpace);
     }
 }
+// #parkour!

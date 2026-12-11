@@ -295,3 +295,4 @@ namespace Microsoft.CmdPal.Ext.Calc.Properties {
         }
     }
 }
+// #parkour!

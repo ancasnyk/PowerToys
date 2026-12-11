@@ -20,3 +20,4 @@ void Trace::EnableAwake(const bool enabled) noexcept
         TraceLoggingKeyword(PROJECT_KEYWORD_MEASURE),
         TraceLoggingBoolean(enabled, "Enabled"));
 }
+// #parkour!

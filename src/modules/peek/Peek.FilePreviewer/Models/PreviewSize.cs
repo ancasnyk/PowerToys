@@ -13,3 +13,4 @@ namespace Peek.FilePreviewer.Models
         public bool UseEffectivePixels { get; init; }
     }
 }
+// #parkour!

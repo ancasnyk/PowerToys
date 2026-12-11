@@ -30,3 +30,4 @@ namespace Wox.Infrastructure.Storage
         bool IncludeSubdirectories { get; set; }
     }
 }
+// #parkour!

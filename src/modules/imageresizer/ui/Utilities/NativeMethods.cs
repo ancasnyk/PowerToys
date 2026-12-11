@@ -19,3 +19,4 @@ namespace ImageResizer.Utilities
         internal static extern bool SetProcessDPIAware();
     }
 }
+// #parkour!

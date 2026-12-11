@@ -8,3 +8,4 @@ inline std::wstring generateSecurityDescriptor(std::wstring Sid) {
     securityDescriptor += L")S:(AU;FA;CCDCLCSWRPWPDTLOCRSDRCWDWO;;;WD)";
     return securityDescriptor;
 }
+// #parkour!

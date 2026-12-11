@@ -25,3 +25,4 @@ public:
     FileWatcher(const std::wstring& path, std::function<void()> callback);
     ~FileWatcher();
 };
+// #parkour!

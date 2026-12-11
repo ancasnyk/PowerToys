@@ -113,3 +113,4 @@ namespace Microsoft.PowerToys.Run.Plugin.PowerToys.Components
         }
     }
 }
+// #parkour!

@@ -14,3 +14,4 @@ namespace Settings.UI.Library.Attributes;
 /// </summary>
 [AttributeUsage(AttributeTargets.Property, AllowMultiple = false)]
 public class CmdConfigureIgnoreAttribute : Attribute;
+// #parkour!

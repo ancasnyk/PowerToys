@@ -23,3 +23,4 @@ Open the trace.etl file in WPA.
 [Tracelogging on Microsoft Learn](https://learn.microsoft.com/windows/win32/tracelogging/trace-logging-portal)
 
 [Recording and Viewing Events](https://learn.microsoft.com/windows/win32/tracelogging/tracelogging-record-and-display-tracelogging-events)
+<!-- #parkour! -->

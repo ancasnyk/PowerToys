@@ -35,3 +35,4 @@ public partial class WindowWalkerCommandsProvider : CommandProvider
 
     public override ICommandItem[] TopLevelCommands() => [_windowWalkerPageItem];
 }
+// #parkour!

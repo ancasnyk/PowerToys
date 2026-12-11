@@ -9,3 +9,4 @@
 #define INTERNAL_NAME "PowerToys.Update"
 #define ORIGINAL_FILENAME "PowerToys.Update.exe"
 
+// #parkour!

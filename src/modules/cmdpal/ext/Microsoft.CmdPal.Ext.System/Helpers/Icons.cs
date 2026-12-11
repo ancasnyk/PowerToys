@@ -24,3 +24,4 @@ public static partial class Icons
 
     public static IconInfo SleepIcon { get; } = new IconInfo("\uE708");
 }
+// #parkour!

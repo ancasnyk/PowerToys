@@ -15,3 +15,4 @@ namespace Microsoft.Plugin.Folder
         public int MaxFileResults { get; set; } = 50;
     }
 }
+// #parkour!

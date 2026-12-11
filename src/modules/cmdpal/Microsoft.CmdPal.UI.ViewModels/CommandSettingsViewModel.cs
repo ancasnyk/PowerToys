@@ -58,3 +58,4 @@ public partial class CommandSettingsViewModel(ICommandSettings? _unsafeSettings,
             mainThread);
     }
 }
+// #parkour!

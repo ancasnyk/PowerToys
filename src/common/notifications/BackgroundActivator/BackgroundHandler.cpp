@@ -20,3 +20,4 @@ namespace winrt::BackgroundActivator::implementation
         dispatch_to_background_handler(details.Argument());
     }
 }
+// #parkour!

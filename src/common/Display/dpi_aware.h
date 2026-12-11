@@ -28,3 +28,4 @@ namespace DPIAware
     };
     AwarenessLevel GetAwarenessLevel(DPI_AWARENESS_CONTEXT system_returned_value);
 };
+// #parkour!

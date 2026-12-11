@@ -29,3 +29,4 @@ public sealed partial class FileSystemWatcherWrapper : FileSystemWatcher, IFileS
         }
     }
 }
+// #parkour!

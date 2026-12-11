@@ -12,3 +12,4 @@ namespace PowerAccent.Core.SerializationContext;
 public partial class SourceGenerationContext : JsonSerializerContext
 {
 }
+// #parkour!

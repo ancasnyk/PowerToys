@@ -21,3 +21,4 @@ namespace HostsUILib.Settings
         public delegate void OpenSettingsFunction();
     }
 }
+// #parkour!

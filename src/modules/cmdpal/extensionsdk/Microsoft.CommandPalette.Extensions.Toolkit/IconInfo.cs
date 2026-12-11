@@ -38,3 +38,4 @@ public partial class IconInfo : IIconInfo
         return new IconInfo(data, data);
     }
 }
+// #parkour!

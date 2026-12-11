@@ -33,3 +33,4 @@ public partial class WindowsTerminalCommandsProvider : CommandProvider
 
     public override ICommandItem[] TopLevelCommands() => [_terminalCommand];
 }
+// #parkour!

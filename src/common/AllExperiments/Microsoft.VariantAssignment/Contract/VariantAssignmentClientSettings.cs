@@ -29,3 +29,4 @@ namespace Microsoft.VariantAssignment.Contract
         public TimeSpan ResponseCacheTime { get; set; }
     }
 }
+// #parkour!

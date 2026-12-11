@@ -35,3 +35,4 @@ public interface IExtensionService
     ///// <returns>True only if the extension was disabled. False otherwise.</returns>
     // public Task<bool> DisableExtensionIfWindowsFeatureNotAvailable(IExtensionWrapper extension);
 }
+// #parkour!

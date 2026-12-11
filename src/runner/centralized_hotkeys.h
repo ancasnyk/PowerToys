@@ -43,3 +43,4 @@ namespace CentralizedHotkeys
 
     void RegisterWindow(HWND hwnd);
 }
+// #parkour!

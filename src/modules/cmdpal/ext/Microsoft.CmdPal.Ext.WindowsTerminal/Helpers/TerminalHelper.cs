@@ -100,3 +100,4 @@ public static class TerminalHelper
         return new TerminalProfile(terminal, name, guid, hidden, icon);
     }
 }
+// #parkour!

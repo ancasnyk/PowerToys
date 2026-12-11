@@ -45,3 +45,4 @@ public partial class IconDataViewModel : ObservableObject, IIconData
         Data = new(model.Data);
     }
 }
+// #parkour!

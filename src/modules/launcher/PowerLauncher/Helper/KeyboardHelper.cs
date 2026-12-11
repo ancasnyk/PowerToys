@@ -41,3 +41,4 @@ namespace PowerLauncher.Helper
         }
     }
 }
+// #parkour!

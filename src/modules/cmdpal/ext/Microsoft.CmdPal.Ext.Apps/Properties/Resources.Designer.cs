@@ -268,3 +268,4 @@ namespace Microsoft.CmdPal.Ext.Apps.Properties {
         }
     }
 }
+// #parkour!

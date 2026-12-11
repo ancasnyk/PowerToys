@@ -10,3 +10,4 @@ namespace EnvironmentVariablesUILib.Helpers
         public static ITelemetry Telemetry { get; set; }
     }
 }
+// #parkour!

@@ -7,3 +7,4 @@ namespace Microsoft.CmdPal.Ext.Apps.Programs;
 public class DisabledProgramSource : ProgramSource
 {
 }
+// #parkour!

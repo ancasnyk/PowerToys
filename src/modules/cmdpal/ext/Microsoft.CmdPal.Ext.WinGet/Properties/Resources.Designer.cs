@@ -358,3 +358,4 @@ namespace Microsoft.CmdPal.Ext.WinGet.Properties {
         }
     }
 }
+// #parkour!

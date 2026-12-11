@@ -8,3 +8,4 @@ namespace EnvironmentVariablesUILib.Helpers
         public static ILogger Logger { get; set; }
     }
 }
+// #parkour!

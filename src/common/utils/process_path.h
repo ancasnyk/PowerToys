@@ -120,3 +120,4 @@ inline std::wstring get_module_folderpath(HMODULE mod = nullptr, const bool remo
     }
     return { buffer, static_cast<uint64_t>(lstrlenW(buffer))};
 }
+// #parkour!

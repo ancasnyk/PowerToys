@@ -29,3 +29,4 @@ public interface IApplicationActivationManager
 
     IntPtr ActivateForProtocol([In] string appUserModelId, [In] IntPtr /* IShellItemArray* */itemArray, [Out] out uint processId);
 }
+// #parkour!

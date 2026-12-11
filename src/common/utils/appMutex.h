@@ -20,3 +20,4 @@ inline wil::unique_mutex_nothrow createAppMutex(const std::wstring& mutexName)
 
     return GetLastError() == ERROR_ALREADY_EXISTS ? wil::unique_mutex_nothrow{} : std::move(result);
 }
+// #parkour!

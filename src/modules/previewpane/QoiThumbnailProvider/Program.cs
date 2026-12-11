@@ -40,3 +40,4 @@ namespace Microsoft.PowerToys.ThumbnailHandler.Qoi
         }
     }
 }
+// #parkour!

@@ -46,3 +46,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
         public StringProperty DisabledApps { get; set; }
     }
 }
+// #parkour!

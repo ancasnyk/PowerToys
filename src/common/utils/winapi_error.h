@@ -48,3 +48,4 @@ inline void show_last_error_message(const wchar_t* functionName, DWORD dw, const
         LocalFree(lpDisplayBuf);
     }
 }
+// #parkour!

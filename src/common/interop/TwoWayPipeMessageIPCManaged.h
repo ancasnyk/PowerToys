@@ -26,3 +26,4 @@ namespace winrt::PowerToys::Interop::factory_implementation
     {
     };
 }
+// #parkour!

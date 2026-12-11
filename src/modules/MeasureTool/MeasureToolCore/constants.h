@@ -22,3 +22,4 @@ namespace consts
 
     constexpr inline LPARAM MOUSEEVENTF_FROMTOUCH = 0xFF515700;
 }
+// #parkour!

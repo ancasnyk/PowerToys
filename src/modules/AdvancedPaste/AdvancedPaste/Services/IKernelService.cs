@@ -14,3 +14,4 @@ public interface IKernelService
 {
     Task<DataPackage> TransformClipboardAsync(string prompt, DataPackageView clipboardData, bool isSavedQuery, CancellationToken cancellationToken, IProgress<double> progress);
 }
+// #parkour!

@@ -170,3 +170,4 @@ public sealed class CustomActionKernelQueryCacheServiceTests
         _userSettings.Raise(settingsObj => settingsObj.Changed += null, EventArgs.Empty);
     }
 }
+// #parkour!

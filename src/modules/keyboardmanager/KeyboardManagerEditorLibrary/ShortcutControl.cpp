@@ -1284,3 +1284,4 @@ void ShortcutControl::CreateDetectShortcutWindow(winrt::Windows::Foundation::IIn
         keyboardManagerState.SetDetectedShortcut(shortcut);
     }
 }
+// #parkour!

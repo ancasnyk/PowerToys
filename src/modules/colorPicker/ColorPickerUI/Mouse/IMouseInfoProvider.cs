@@ -25,3 +25,4 @@ namespace ColorPicker.Mouse
         Color CurrentColor { get; }
     }
 }
+// #parkour!

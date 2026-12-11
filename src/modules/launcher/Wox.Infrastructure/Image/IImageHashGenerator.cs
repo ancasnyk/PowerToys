@@ -11,3 +11,4 @@ namespace Wox.Infrastructure.Image
         string GetHashFromImage(ImageSource image, string filePath);
     }
 }
+// #parkour!

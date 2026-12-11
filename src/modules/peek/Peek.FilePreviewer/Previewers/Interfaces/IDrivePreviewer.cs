@@ -11,3 +11,4 @@ namespace Peek.FilePreviewer.Previewers.Interfaces
         public DrivePreviewData? Preview { get; }
     }
 }
+// #parkour!

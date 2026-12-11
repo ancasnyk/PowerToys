@@ -16,3 +16,4 @@ public static class CalculatorIcons
 
     public static IconInfo ProviderIcon => IconHelpers.FromRelativePath("Assets\\Calculator.svg");
 }
+// #parkour!

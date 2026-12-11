@@ -18,3 +18,4 @@ namespace winrt::BackgroundActivator::factory_implementation
     {
     };
 }
+// #parkour!

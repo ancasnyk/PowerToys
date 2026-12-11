@@ -11,3 +11,4 @@ namespace Peek.Common.Constants
         public static string Path => $"{Environment.GetEnvironmentVariable("USERPROFILE")}\\AppData\\LocalLow\\Microsoft\\PowerToys\\Peek-Temp";
     }
 }
+// #parkour!

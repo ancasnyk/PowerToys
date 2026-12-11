@@ -27,3 +27,4 @@ private:
     winrt::com_ptr<IUIAutomationElement> element;
     winrt::com_ptr<IUIAutomationCondition> true_condition;
 };
+// #parkour!

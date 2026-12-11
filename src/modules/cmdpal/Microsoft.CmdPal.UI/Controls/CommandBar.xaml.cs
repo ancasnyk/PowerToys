@@ -282,3 +282,4 @@ public sealed partial class CommandBar : UserControl,
         ContextFilterBox.Focus(FocusState.Programmatic);
     }
 }
+// #parkour!

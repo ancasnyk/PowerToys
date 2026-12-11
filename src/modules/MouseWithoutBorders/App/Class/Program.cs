@@ -437,3 +437,4 @@ namespace MouseWithoutBorders.Class
         internal static string User { get; set; }
     }
 }
+// #parkour!

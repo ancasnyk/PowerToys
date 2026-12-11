@@ -84,3 +84,4 @@ internal sealed partial class OpenSettingsCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

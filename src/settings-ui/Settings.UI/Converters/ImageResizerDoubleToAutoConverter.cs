@@ -59,3 +59,4 @@ public sealed partial class ImageResizerDoubleToAutoConverter : IValueConverter
             _ => 0.0,
         };
 }
+// #parkour!

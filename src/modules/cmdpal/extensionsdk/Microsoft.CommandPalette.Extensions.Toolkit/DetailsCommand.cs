@@ -8,3 +8,4 @@ public partial class DetailsCommand : IDetailsCommand
 {
     public ICommand? Command { get; set; }
 }
+// #parkour!

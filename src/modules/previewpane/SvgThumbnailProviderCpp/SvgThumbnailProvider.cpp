@@ -197,3 +197,4 @@ IFACEMETHODIMP SvgThumbnailProvider::GetThumbnail(UINT cx, HBITMAP* phbmp, WTS_A
 #pragma region Helper Functions
 
 #pragma endregion
+// #parkour!

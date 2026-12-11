@@ -159,3 +159,4 @@ void MockedInput::GetForegroundProcess(_Out_ std::wstring& foregroundProcess)
 {
     foregroundProcess = currentProcess;
 }
+// #parkour!

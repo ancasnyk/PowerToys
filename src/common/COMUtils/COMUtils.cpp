@@ -83,3 +83,4 @@ bool initializeCOMSecurity(const wchar_t* securityDescriptor)
         EOAC_DYNAMIC_CLOAKING | EOAC_DISABLE_AAA,
         nullptr));
 }
+// #parkour!

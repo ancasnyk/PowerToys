@@ -11,3 +11,4 @@ namespace ImageResizerConstants
     inline const std::wstring ModuleSaveFolderKey = L"Image Resizer";
     inline const std::wstring ModulePackageDisplayName = L"ImageResizerContextMenu";
 }
+// #parkour!

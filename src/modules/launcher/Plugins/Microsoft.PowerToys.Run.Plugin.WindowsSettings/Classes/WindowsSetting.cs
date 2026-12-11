@@ -83,3 +83,4 @@ namespace Microsoft.PowerToys.Run.Plugin.WindowsSettings
         public string? JoinedFullSettingsPath { get; set; }
     }
 }
+// #parkour!

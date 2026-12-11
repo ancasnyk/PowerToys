@@ -37,3 +37,4 @@ public struct CalculateResult : IEquatable<CalculateResult>
         return !(left == right);
     }
 }
+// #parkour!

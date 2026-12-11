@@ -152,3 +152,4 @@ internal sealed partial class ClipboardHistoryListPage : ListPage
 
     public override IListItem[] GetItems() => GetClipboardHistoryListItems();
 }
+// #parkour!

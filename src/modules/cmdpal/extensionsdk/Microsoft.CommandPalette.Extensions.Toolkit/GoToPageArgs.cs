@@ -10,3 +10,4 @@ public partial class GoToPageArgs : IGoToPageArgs
 
     public NavigationMode NavigationMode { get; set; } = NavigationMode.Push;
 }
+// #parkour!

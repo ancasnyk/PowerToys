@@ -33,3 +33,4 @@ private:
 	WINDOWPLACEMENT originalPlacement = { sizeof(WINDOWPLACEMENT) };
 	RECT originalRect = {};
 };
+// #parkour!

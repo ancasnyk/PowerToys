@@ -45,3 +45,4 @@ namespace Common.ComInterlop
         void GetThumbnail(uint cx, out IntPtr phbmp, out WTS_ALPHATYPE pdwAlpha);
     }
 }
+// #parkour!

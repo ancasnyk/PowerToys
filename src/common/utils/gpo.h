@@ -629,3 +629,4 @@ namespace powertoys_gpo
     
 #pragma endregion IndividualModuleSettingPolicies
 }
+// #parkour!

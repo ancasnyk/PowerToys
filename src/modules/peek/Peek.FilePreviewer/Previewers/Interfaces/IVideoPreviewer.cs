@@ -11,3 +11,4 @@ namespace Peek.FilePreviewer.Previewers.Interfaces
         public MediaSource? Preview { get; }
     }
 }
+// #parkour!

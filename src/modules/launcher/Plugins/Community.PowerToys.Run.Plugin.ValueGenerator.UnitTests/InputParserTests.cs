@@ -111,3 +111,4 @@ namespace Community.PowerToys.Run.Plugin.ValueGenerator.UnitTests
         private static partial Regex GetKnownUuidImplementations();
     }
 }
+// #parkour!

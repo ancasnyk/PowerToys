@@ -24,3 +24,4 @@ protected:
     int svg_width = -1, svg_height = -1;
     D2D1::Matrix3x2F transform;
 };
+// #parkour!

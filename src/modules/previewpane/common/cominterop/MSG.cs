@@ -49,3 +49,4 @@ namespace Common.ComInterlop
         public int PtY { get; set; }
     }
 }
+// #parkour!

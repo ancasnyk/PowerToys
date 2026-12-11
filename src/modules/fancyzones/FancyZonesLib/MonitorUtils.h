@@ -23,3 +23,4 @@ namespace MonitorUtils
 
     FancyZonesUtils::Rect GetWorkAreaRect(HMONITOR monitor);
 };
+// #parkour!

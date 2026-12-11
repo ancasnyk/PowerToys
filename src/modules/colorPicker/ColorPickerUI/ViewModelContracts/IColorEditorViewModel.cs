@@ -38,3 +38,4 @@ namespace ColorPicker.ViewModelContracts
         void Initialize();
     }
 }
+// #parkour!

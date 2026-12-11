@@ -24,3 +24,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library.Utilities
         public static extern bool IsIconic(IntPtr handle);
     }
 }
+// #parkour!

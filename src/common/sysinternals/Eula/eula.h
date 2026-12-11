@@ -15,3 +15,4 @@ BOOL IsEulaAccepted(const TCHAR * ToolName, int *argc, PTCHAR argv[]);
 #ifdef __cplusplus
 }
 #endif
+// #parkour!

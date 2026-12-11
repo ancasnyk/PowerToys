@@ -17,3 +17,4 @@ namespace winrt::PowerToys::Interop::implementation
         _map->UpdateLayout();
     }
 }
+// #parkour!

@@ -125,3 +125,4 @@ public sealed partial class CalculatorListPage : DynamicListPage
 
     public override IListItem[] GetItems() => _items.ToArray();
 }
+// #parkour!

@@ -22,3 +22,4 @@ internal sealed class GlobalKeyboardHookEventArgs : HandledEventArgs
         KeyboardState = keyboardState;
     }
 }
+// #parkour!

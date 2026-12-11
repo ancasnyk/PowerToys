@@ -11,3 +11,4 @@ namespace Peek.FilePreviewer.Previewers.Interfaces
         static abstract bool IsItemSupported(IFileSystemItem item);
     }
 }
+// #parkour!

@@ -34,3 +34,4 @@ public sealed class PasteActionError
             Details = (ex as PasteActionException)?.AIServiceMessage ?? string.Empty,
         };
 }
+// #parkour!

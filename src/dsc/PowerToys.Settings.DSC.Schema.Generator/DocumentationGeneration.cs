@@ -78,3 +78,4 @@ internal sealed class DocumentationGeneration
         return moduleTables;
     }
 }
+// #parkour!

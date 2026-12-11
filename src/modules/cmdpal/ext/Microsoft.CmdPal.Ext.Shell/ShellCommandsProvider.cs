@@ -40,3 +40,4 @@ public partial class ShellCommandsProvider : CommandProvider
 
     public override IFallbackCommandItem[]? FallbackCommands() => [_fallbackItem];
 }
+// #parkour!

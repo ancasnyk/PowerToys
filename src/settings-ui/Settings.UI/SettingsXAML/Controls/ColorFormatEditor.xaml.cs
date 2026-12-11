@@ -105,3 +105,4 @@ namespace Microsoft.PowerToys.Settings.UI.Controls
         public string Description { get; set; }
     }
 }
+// #parkour!

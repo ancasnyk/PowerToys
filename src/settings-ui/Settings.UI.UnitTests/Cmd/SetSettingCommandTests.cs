@@ -62,3 +62,4 @@ public class SetSettingCommandTests
         SetSetting(moduleSettingsType, settingName, newValueStr);
     }
 }
+// #parkour!

@@ -40,3 +40,4 @@ namespace ColorPicker.Common
         public void Execute(object parameter) => _execute(parameter);
     }
 }
+// #parkour!

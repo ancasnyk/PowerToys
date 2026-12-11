@@ -24,3 +24,4 @@ internal static partial class Gdi32
         STRETCH_ORSCANS = STRETCH_BLT_MODE.WHITEONBLACK,
     }
 }
+// #parkour!

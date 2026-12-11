@@ -55,3 +55,4 @@ namespace Microsoft.PowerToys.Run.Plugin.WindowsTerminal
         }
     }
 }
+// #parkour!

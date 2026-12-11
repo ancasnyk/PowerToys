@@ -19,3 +19,4 @@ internal sealed class MyRectangle
     internal int Right;
     internal int Bottom;
 }
+// #parkour!

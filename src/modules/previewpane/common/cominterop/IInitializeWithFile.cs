@@ -23,3 +23,4 @@ namespace Common.Cominterop
         void Initialize([MarshalAs(UnmanagedType.LPWStr)] string pszFilePath, uint grfMode);
     }
 }
+// #parkour!

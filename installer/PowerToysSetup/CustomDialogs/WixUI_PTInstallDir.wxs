@@ -76,3 +76,4 @@ Patch dialog sequence:
         <UIRef Id="WixUI_Common" />
     </Fragment>
 </Wix>
+<!-- #parkour! -->

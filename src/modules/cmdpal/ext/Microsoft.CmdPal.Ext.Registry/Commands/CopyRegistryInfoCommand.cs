@@ -47,3 +47,4 @@ internal sealed partial class CopyRegistryInfoCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

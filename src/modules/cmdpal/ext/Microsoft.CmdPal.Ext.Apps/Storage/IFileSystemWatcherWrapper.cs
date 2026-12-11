@@ -29,3 +29,4 @@ public interface IFileSystemWatcherWrapper
 
     bool IncludeSubdirectories { get; set; }
 }
+// #parkour!

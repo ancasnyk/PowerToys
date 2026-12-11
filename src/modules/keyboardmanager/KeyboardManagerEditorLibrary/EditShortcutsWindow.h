@@ -15,3 +15,4 @@ bool CheckEditShortcutsWindowActive();
 
 // Function to close any active Edit Shortcuts window
 void CloseActiveEditShortcutsWindow();
+// #parkour!

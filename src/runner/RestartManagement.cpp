@@ -35,3 +35,4 @@ void RestartProcess(const std::wstring& processName)
     RmRestart(sessionHandle, 0, nullptr);
     RmEndSession(sessionHandle);
 }
+// #parkour!

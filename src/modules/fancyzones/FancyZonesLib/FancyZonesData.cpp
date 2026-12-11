@@ -67,3 +67,4 @@ void FancyZonesData::ReplaceZoneSettingsFileFromOlderVersions()
         std::filesystem::remove(zonesSettingsFileName);
     }
 }
+// #parkour!

@@ -455,3 +455,4 @@ HRESULT __stdcall CContextMenuHandler::Invoke(IShellItemArray* psiItemArray, IBi
 
     return hr;
 }
+// #parkour!

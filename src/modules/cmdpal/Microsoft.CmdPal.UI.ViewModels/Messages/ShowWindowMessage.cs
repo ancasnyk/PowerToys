@@ -7,3 +7,4 @@ namespace Microsoft.CmdPal.UI.ViewModels.Messages;
 public record ShowWindowMessage(IntPtr Hwnd)
 {
 }
+// #parkour!

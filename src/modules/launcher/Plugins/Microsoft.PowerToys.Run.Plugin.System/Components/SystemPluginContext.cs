@@ -29,3 +29,4 @@ namespace Microsoft.PowerToys.Run.Plugin.System.Components
         RecycleBinCommand,
     }
 }
+// #parkour!

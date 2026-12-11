@@ -71,3 +71,4 @@ IFACEMETHODIMP CMockPowerRenameManagerEvents::OnRenameCompleted(bool closeUIWind
     m_closeUIWindowAfterRenaming = closeUIWindowAfterRenaming;
     return S_OK;
 }
+// #parkour!

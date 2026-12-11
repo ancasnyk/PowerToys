@@ -51,3 +51,4 @@ private:
 
 PowertoyModule load_powertoy(const std::wstring_view filename);
 std::map<std::wstring, PowertoyModule>& modules();
+// #parkour!

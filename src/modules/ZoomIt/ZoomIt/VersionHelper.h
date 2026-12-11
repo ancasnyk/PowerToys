@@ -46,3 +46,4 @@ PWCHAR GetLanguageVersionStringW(P_VERSION_INFO VersionInfo,
 PWCHAR GetVersionStringW(P_VERSION_INFO VersionInfo,
     LPCWSTR VersionString);
 
+// #parkour!

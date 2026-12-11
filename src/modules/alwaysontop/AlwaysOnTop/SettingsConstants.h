@@ -13,3 +13,4 @@ enum class SettingId
     FrameAccentColor,
     RoundCornersEnabled
 };
+// #parkour!

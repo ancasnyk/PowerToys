@@ -28,3 +28,4 @@ namespace Wox.Infrastructure.Storage
         }
     }
 }
+// #parkour!

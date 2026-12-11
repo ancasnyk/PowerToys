@@ -56,3 +56,4 @@ int32_t __stdcall WINRT_GetActivationFactory(void* classId, void** factory) noex
 #endif
 }
 catch (...) { return winrt::to_hresult(); }
+// #parkour!

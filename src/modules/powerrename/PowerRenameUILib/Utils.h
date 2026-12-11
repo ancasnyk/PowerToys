@@ -23,3 +23,4 @@ public:                                                                    \
                                                                            \
 private:                                                                   \
     static winrt::Microsoft::UI::Xaml::DependencyProperty _##name##Property;
+// #parkour!

@@ -136,3 +136,4 @@ namespace ColorPicker.Controls
         }
     }
 }
+// #parkour!

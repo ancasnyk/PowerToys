@@ -173,3 +173,4 @@ namespace Community.PowerToys.Run.Plugin.ValueGenerator.UnitTests
         }
     }
 }
+// #parkour!

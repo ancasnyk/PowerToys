@@ -21,3 +21,4 @@ namespace ColorPicker.ViewModelContracts
         double Height { get; set; }
     }
 }
+// #parkour!

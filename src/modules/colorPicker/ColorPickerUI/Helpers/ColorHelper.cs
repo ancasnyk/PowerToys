@@ -20,3 +20,4 @@ namespace ColorPicker.Helpers
             => (color.R / 255d, color.G / 255d, color.B / 255d);
     }
 }
+// #parkour!

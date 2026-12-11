@@ -21,3 +21,4 @@ namespace EnvironmentVariablesUILib.Helpers
         public void LogTrace();
     }
 }
+// #parkour!

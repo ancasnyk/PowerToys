@@ -20,3 +20,4 @@ namespace Microsoft.CmdPal.Ext.WindowsSettings;
 internal sealed partial class WindowsSettingsJsonSerializationContext : JsonSerializerContext
 {
 }
+// #parkour!

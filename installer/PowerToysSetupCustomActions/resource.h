@@ -18,3 +18,4 @@
 #endif
 
 #define IDR_BIN_MSIX_HELLO_PACKAGE 101
+// #parkour!

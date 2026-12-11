@@ -26,3 +26,4 @@
       <ProjectReference Include="..\..\..\common\UITestAutomation\UITestAutomation.csproj" />
     </ItemGroup>
 </Project>
+<!-- #parkour! -->

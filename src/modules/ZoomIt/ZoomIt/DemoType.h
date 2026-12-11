@@ -24,3 +24,4 @@
 
 void    ResetDemoTypeIndex();
 int     StartDemoType( const TCHAR* filePath, const DWORD speedSlider, const BOOLEAN userDriven );
+// #parkour!

@@ -18,3 +18,4 @@ public class BeginInvoke : EventBase, IEvent
         EventName = "CmdPal_BeginInvoke";
     }
 }
+// #parkour!

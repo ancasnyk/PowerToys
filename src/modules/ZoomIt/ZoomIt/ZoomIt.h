@@ -221,3 +221,4 @@ typedef HRESULT (__stdcall *type_pD3D11CreateDevice)(
     D3D_FEATURE_LEVEL		*pFeatureLevel,
     ID3D11DeviceContext		**ppImmediateContext
 );
+// #parkour!

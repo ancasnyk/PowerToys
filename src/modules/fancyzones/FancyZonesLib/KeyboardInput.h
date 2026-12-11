@@ -15,3 +15,4 @@ public:
 	static bool Initialize(HWND window);
 	static std::optional<Key> OnKeyboardInput(HRAWINPUT hInput);
 };
+// #parkour!

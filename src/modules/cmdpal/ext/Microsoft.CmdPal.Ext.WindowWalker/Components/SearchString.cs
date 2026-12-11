@@ -43,3 +43,4 @@ internal sealed class SearchString
         SearchType = searchType;
     }
 }
+// #parkour!

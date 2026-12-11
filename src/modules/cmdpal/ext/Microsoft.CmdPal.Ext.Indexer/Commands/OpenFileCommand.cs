@@ -42,3 +42,4 @@ internal sealed partial class OpenFileCommand : InvokableCommand
         return CommandResult.GoHome();
     }
 }
+// #parkour!

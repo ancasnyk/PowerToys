@@ -17,3 +17,4 @@ public class BookmarkData
     [JsonIgnore]
     public bool IsPlaceholder => Bookmark.Contains('{') && Bookmark.Contains('}');
 }
+// #parkour!

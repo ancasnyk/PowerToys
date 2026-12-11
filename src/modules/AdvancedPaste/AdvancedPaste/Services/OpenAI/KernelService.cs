@@ -32,3 +32,4 @@ public sealed class KernelService(IKernelQueryCacheService queryCacheService, IA
             ? new(PromptTokens: completionsUsage.PromptTokens, CompletionTokens: completionsUsage.CompletionTokens)
             : AIServiceUsage.None;
 }
+// #parkour!

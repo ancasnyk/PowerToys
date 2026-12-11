@@ -1299,3 +1299,4 @@ extern "C" BOOL WINAPI DllMain(__in HINSTANCE hInst, __in ULONG ulReason, __in L
 
     return TRUE;
 }
+// #parkour!

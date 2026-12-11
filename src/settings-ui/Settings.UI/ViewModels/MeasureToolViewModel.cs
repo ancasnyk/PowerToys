@@ -263,3 +263,4 @@ namespace Microsoft.PowerToys.Settings.UI.ViewModels
         private Func<string, int> SendConfigMSG { get; }
     }
 }
+// #parkour!

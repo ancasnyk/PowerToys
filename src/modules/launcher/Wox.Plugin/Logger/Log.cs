@@ -134,3 +134,4 @@ namespace Wox.Plugin.Logger
         }
     }
 }
+// #parkour!

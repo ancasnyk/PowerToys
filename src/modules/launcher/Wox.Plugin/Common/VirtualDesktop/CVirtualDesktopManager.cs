@@ -16,3 +16,4 @@ namespace Wox.Plugin.Common.VirtualDesktop.Interop
     {
     }
 }
+// #parkour!

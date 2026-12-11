@@ -15,3 +15,4 @@ namespace Microsoft.Plugin.Indexer
         public bool UseLocationAsWorkingDir { get; set; }
     }
 }
+// #parkour!

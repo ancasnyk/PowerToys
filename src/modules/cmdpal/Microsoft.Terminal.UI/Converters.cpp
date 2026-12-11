@@ -106,3 +106,4 @@ namespace winrt::Microsoft::Terminal::UI::implementation
     //     return maxVal;
     // }
 }
+// #parkour!

@@ -494,3 +494,4 @@ bool FancyZonesWindowUtils::IsCursorTypeIndicatingSizeEvent()
     }
     return false;
 }
+// #parkour!

@@ -580,3 +580,4 @@ int MouseHighlighterMain(HINSTANCE hInstance, MouseHighlighterSettings settings)
 }
 
 #pragma endregion MouseHighlighter_API
+// #parkour!

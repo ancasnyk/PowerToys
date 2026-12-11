@@ -35,3 +35,4 @@ public sealed partial class EmptyRecycleBinConfirmation : InvokableCommand
 
     private bool _settingEmptyRBSuccesMsg;
 }
+// #parkour!

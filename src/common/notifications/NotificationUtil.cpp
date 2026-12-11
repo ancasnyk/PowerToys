@@ -54,3 +54,4 @@ namespace notifications
         m_warningsElevatedApps = settings.GetNamedBoolean(L"enable_warnings_elevated_apps", true);
     }
 }
+// #parkour!

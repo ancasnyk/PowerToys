@@ -45,3 +45,4 @@ void FindMyMouseDisable();
 bool FindMyMouseIsEnabled();
 void FindMyMouseApplySettings(const FindMyMouseSettings& settings);
 HWND GetSonarHwnd() noexcept;
+// #parkour!

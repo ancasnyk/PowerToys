@@ -159,3 +159,4 @@ internal sealed class SettingsHelper
         return previewStyle;
     }
 }
+// #parkour!

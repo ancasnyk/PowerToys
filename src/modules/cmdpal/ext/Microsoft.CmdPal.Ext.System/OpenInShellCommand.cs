@@ -31,3 +31,4 @@ public sealed partial class OpenInShellCommand : InvokableCommand
     private OpenInShellHelper.ShellRunAsType _runAs;
     private bool _runWithHiddenWindow;
 }
+// #parkour!

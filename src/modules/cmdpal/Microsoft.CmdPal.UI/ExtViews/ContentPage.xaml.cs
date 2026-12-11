@@ -70,3 +70,4 @@ public sealed partial class ContentPage : Page,
         ViewModel?.InvokeSecondaryCommandCommand?.Execute(ViewModel);
     }
 }
+// #parkour!

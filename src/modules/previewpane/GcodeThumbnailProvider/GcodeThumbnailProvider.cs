@@ -144,3 +144,4 @@ namespace Microsoft.PowerToys.ThumbnailHandler.Gcode
         }
     }
 }
+// #parkour!

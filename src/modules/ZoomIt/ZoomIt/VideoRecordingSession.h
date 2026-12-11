@@ -69,3 +69,4 @@ private:
     std::atomic<bool> m_isRecording = false;
     std::atomic<bool> m_closed = false;
 };
+// #parkour!

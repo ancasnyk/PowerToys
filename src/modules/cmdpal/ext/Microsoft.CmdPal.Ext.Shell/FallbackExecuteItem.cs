@@ -30,3 +30,4 @@ internal sealed partial class FallbackExecuteItem : FallbackCommandItem
         Title = query;
     }
 }
+// #parkour!

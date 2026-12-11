@@ -78,3 +78,4 @@ private:
     std::unique_ptr<FileWatcher> m_fileWatcher;
     TAppliedLayoutsMap m_layouts;
 };
+// #parkour!

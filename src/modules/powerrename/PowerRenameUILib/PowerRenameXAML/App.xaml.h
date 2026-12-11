@@ -14,3 +14,4 @@ namespace winrt::PowerRenameUI::implementation
         winrt::Microsoft::UI::Xaml::Window window{ nullptr };
     };
 }
+// #parkour!

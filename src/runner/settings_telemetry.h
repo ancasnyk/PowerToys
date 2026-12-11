@@ -5,3 +5,4 @@ namespace settings_telemetry
     static std::wstring last_send_option = L"last_send_time";
     void init();
 }
+// #parkour!

@@ -112,3 +112,4 @@ private:
     UINT milliseconds_press_time_for_global_windows_shortcuts = 900;
     UINT milliseconds_press_time_for_taskbar_icon_shortcuts = 900;
 };
+// #parkour!

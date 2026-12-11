@@ -13,3 +13,4 @@ namespace WorkspacesEditor.Utils
         public string MalformedData { get; } = data;
     }
 }
+// #parkour!

@@ -304,3 +304,4 @@ namespace Wox.Infrastructure.Image
         }
     }
 }
+// #parkour!

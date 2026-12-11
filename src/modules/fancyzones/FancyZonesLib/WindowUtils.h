@@ -43,3 +43,4 @@ namespace FancyZonesWindowUtils
 
     bool IsCursorTypeIndicatingSizeEvent();
 }
+// #parkour!

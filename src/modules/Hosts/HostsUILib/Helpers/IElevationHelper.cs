@@ -9,3 +9,4 @@ namespace HostsUILib.Helpers
         bool IsElevated { get; }
     }
 }
+// #parkour!

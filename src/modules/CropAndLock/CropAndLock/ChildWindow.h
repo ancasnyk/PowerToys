@@ -9,3 +9,4 @@ struct ChildWindow : robmikh::common::desktop::DesktopWindow<ChildWindow>
 private:
 	static void RegisterWindowClass();
 };
+// #parkour!

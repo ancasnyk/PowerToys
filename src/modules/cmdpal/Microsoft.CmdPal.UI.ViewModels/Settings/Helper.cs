@@ -20,3 +20,4 @@ public static class Helper
 
     public static readonly uint VirtualKeyWindows = global::PowerToys.Interop.Constants.VK_WIN_BOTH;
 }
+// #parkour!

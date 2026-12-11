@@ -40,3 +40,4 @@ public partial class DetailsTagsViewModel(
         UpdateProperty(nameof(Tags));
     }
 }
+// #parkour!

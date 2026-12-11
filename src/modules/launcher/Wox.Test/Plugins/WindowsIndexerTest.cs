@@ -376,3 +376,4 @@ namespace Wox.Test.Plugins
         }
     }
 }
+// #parkour!

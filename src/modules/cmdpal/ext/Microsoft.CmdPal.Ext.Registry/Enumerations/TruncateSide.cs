@@ -19,3 +19,4 @@ internal enum TruncateSide
     /// </summary>
     OnlyFromRight,
 }
+// #parkour!

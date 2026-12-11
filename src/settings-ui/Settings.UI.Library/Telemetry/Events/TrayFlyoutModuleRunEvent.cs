@@ -17,3 +17,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library.Telemetry.Events
         public PartA_PrivTags PartA_PrivTags => PartA_PrivTags.ProductAndServiceUsage;
     }
 }
+// #parkour!

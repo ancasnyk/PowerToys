@@ -8,3 +8,4 @@ public partial class NoOpCommand : InvokableCommand
 {
     public override ICommandResult Invoke() => CommandResult.KeepOpen();
 }
+// #parkour!

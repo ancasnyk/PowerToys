@@ -41,3 +41,4 @@ private:
 };
 
 CSettings& CSettingsInstance();
+// #parkour!

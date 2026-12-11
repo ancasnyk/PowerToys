@@ -31,3 +31,4 @@ namespace ImageResizer.ViewModels
         public void Close() => _mainView.Close();
     }
 }
+// #parkour!

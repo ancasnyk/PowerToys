@@ -56,3 +56,4 @@ public struct Point
         return new Point(point.X / divider.X, point.Y / divider.Y);
     }
 }
+// #parkour!

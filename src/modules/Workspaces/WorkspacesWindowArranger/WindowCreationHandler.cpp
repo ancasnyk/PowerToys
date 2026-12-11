@@ -58,3 +58,4 @@ void WindowCreationHandler::HandleWinHookEvent(DWORD event, HWND window) noexcep
         break;
     }
 }
+// #parkour!

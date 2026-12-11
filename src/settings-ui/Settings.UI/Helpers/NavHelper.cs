@@ -32,3 +32,4 @@ namespace Microsoft.PowerToys.Settings.UI.Helpers
             DependencyProperty.RegisterAttached("NavigateTo", typeof(Type), typeof(NavHelper), new PropertyMetadata(null));
     }
 }
+// #parkour!

@@ -31,3 +31,4 @@ namespace Community.PowerToys.Run.Plugin.VSCodeWorkspaces.VSCodeHelper
         public BitmapImage RemoteIconBitMap { get; set; }
     }
 }
+// #parkour!

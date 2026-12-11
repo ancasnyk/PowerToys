@@ -385,3 +385,4 @@ void Trace::WorkArea::CycleActiveZoneSet(_In_opt_ Layout* activeLayout, const La
         TraceLoggingValue(zoneInfo.NumberOfWindows, NumberOfWindowsKey),
         TraceLoggingValue(static_cast<int>(mode), InputModeKey));
 }
+// #parkour!

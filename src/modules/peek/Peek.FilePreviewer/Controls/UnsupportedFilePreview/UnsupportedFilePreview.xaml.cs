@@ -46,3 +46,4 @@ namespace Peek.FilePreviewer.Controls
         public Visibility IsVisibleIfStatesMatch(PreviewState? a, PreviewState? b) => VisibilityConverter.Convert(a == b);
     }
 }
+// #parkour!

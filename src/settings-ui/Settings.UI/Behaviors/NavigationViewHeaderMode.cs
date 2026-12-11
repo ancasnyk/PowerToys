@@ -11,3 +11,4 @@ namespace Microsoft.PowerToys.Settings.UI.Behaviors
         Minimal,
     }
 }
+// #parkour!

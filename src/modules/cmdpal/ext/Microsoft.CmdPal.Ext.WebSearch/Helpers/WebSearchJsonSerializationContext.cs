@@ -18,3 +18,4 @@ namespace Microsoft.CmdPal.Ext.WebSearch;
 internal sealed partial class WebSearchJsonSerializationContext : JsonSerializerContext
 {
 }
+// #parkour!

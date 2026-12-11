@@ -22,3 +22,4 @@ inline bool Is19H1OrHigher()
 {
   return IsAPIContractV8Available();
 }
+// #parkour!

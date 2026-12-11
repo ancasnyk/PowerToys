@@ -76,3 +76,4 @@ internal sealed partial class RegistryListPage : DynamicListPage
 
     public override IListItem[] GetItems() => Query(SearchText).ToArray();
 }
+// #parkour!

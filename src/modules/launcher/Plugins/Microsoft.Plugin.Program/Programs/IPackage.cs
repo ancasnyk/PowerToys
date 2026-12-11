@@ -19,3 +19,4 @@ namespace Microsoft.Plugin.Program.Programs
         string InstalledLocation { get; }
     }
 }
+// #parkour!

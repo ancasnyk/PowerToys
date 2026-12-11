@@ -19,3 +19,4 @@ internal abstract partial class NewExtensionFormBase : FormContent
 
     protected void RaiseFormSubmit(NewExtensionFormBase? next) => FormSubmitted?.Invoke(this, next);
 }
+// #parkour!

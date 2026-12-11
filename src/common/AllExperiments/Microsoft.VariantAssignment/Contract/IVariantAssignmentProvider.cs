@@ -16,3 +16,4 @@ namespace Microsoft.VariantAssignment.Contract
         Task<IVariantAssignmentResponse> GetVariantAssignmentsAsync(IVariantAssignmentRequest request, CancellationToken ct = default);
     }
 }
+// #parkour!

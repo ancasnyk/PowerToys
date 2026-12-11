@@ -498,3 +498,4 @@ int KeyDropDownControl::GetNumberOfSelectedKeys(std::vector<int32_t> keyCodes)
     return (int)std::count_if(keyCodes.begin(), keyCodes.end(), [](int32_t a) { return a != -1 && a != 0; });
 }
 #pragma warning(pop)
+// #parkour!

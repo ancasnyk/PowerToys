@@ -32,3 +32,4 @@ private:
     DWORD dwThreadId;
     std::vector<THEME_HANDLE> handles;
 };
+// #parkour!

@@ -20,3 +20,4 @@ namespace ImageResizer.Properties
         public Settings Properties { get; set; }
     }
 }
+// #parkour!

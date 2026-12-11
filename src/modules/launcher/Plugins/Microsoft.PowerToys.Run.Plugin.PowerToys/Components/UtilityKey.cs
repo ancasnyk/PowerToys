@@ -18,3 +18,4 @@ namespace Microsoft.PowerToys.Run.Plugin.PowerToys.Components
         Workspaces = 9,
     }
 }
+// #parkour!

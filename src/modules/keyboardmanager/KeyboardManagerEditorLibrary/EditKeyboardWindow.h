@@ -15,3 +15,4 @@ bool CheckEditKeyboardWindowActive();
 
 // Function to close any active Edit Keyboard window
 void CloseActiveEditKeyboardWindow();
+// #parkour!

@@ -29,3 +29,4 @@ internal sealed class Common
         return TypeParts(propertyInfo.Name).Any(word => word.Contains("Int", StringComparison.OrdinalIgnoreCase));
     }
 }
+// #parkour!

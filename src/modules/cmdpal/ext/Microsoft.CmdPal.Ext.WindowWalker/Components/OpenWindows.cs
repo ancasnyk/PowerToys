@@ -127,3 +127,4 @@ internal sealed class OpenWindows
         return true;
     }
 }
+// #parkour!

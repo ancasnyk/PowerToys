@@ -40,3 +40,4 @@ public partial class WebSearchCommandsProvider : CommandProvider
 
     public override IFallbackCommandItem[]? FallbackCommands() => [_openUrlFallbackItem, _fallbackItem];
 }
+// #parkour!

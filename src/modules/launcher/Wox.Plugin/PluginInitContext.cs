@@ -14,3 +14,4 @@ namespace Wox.Plugin
         public IPublicAPI API { get; set; }
     }
 }
+// #parkour!

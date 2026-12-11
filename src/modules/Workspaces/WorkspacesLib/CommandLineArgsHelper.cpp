@@ -39,3 +39,4 @@ std::wstring CommandLineArgsHelper::GetCommandLineArgs(DWORD processID) const
 
     return commandLineArgs;
 }
+// #parkour!

@@ -45,3 +45,4 @@ namespace Wox.Plugin.Common.Interfaces
         void Compare(IShellItem psi, uint hint, out int piOrder);
     }
 }
+// #parkour!

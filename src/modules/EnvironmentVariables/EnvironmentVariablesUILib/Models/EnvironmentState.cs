@@ -12,3 +12,4 @@ namespace EnvironmentVariablesUILib.Models
         ProfileNotApplicable,
     }
 }
+// #parkour!

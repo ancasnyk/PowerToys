@@ -40,3 +40,4 @@ namespace Microsoft.PowerToys.Settings.UI.Activation
         }
     }
 }
+// #parkour!

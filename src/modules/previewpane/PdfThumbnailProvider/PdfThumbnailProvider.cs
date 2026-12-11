@@ -101,3 +101,4 @@ namespace Microsoft.PowerToys.ThumbnailHandler.Pdf
         }
     }
 }
+// #parkour!

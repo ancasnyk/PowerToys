@@ -13,3 +13,4 @@ namespace Microsoft.Plugin.Folder.Sources.Result
         Wox.Plugin.Result Create(IPublicAPI contextApi);
     }
 }
+// #parkour!

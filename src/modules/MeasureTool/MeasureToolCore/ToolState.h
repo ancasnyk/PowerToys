@@ -105,3 +105,4 @@ struct MeasureToolState
 
     CommonState* commonState = nullptr; // required for WndProc
 };
+// #parkour!

@@ -49,3 +49,4 @@ private:
     THotkeyMap m_hotkeyMap;
     std::unique_ptr<FileWatcher> m_fileWatcher;
 };
+// #parkour!

@@ -74,3 +74,4 @@ namespace WorkspacesWindowProperties
         return guidString;
     }
 }
+// #parkour!

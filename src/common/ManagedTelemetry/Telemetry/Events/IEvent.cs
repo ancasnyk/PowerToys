@@ -9,3 +9,4 @@ namespace Microsoft.PowerToys.Telemetry.Events
         PartA_PrivTags PartA_PrivTags { get; }
     }
 }
+// #parkour!

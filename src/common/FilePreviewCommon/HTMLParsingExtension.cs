@@ -102,3 +102,4 @@ namespace Microsoft.PowerToys.FilePreviewCommon
         }
     }
 }
+// #parkour!

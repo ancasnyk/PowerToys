@@ -78,3 +78,4 @@ namespace Microsoft.PowerToys.PreviewHandler.Qoi
         }
     }
 }
+// #parkour!

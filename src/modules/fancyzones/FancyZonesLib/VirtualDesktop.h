@@ -21,3 +21,4 @@ private:
 
     std::optional<std::vector<GUID>> GetVirtualDesktopIdsFromRegistry(HKEY hKey) const;
 };
+// #parkour!

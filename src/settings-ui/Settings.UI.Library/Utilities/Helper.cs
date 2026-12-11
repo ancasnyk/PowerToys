@@ -204,3 +204,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library.Utilities
         public static readonly uint VirtualKeyWindows = global::PowerToys.Interop.Constants.VK_WIN_BOTH;
     }
 }
+// #parkour!

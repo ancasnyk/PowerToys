@@ -15,3 +15,4 @@ namespace Peek.FilePreviewer.Previewers.Interfaces
         public bool CustomContextMenu { get; }
     }
 }
+// #parkour!

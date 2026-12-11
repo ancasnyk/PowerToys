@@ -30,3 +30,4 @@ public sealed class PersistedCache : ISettingsConfig
 
     public bool UpgradeSettingsConfiguration() => false;
 }
+// #parkour!

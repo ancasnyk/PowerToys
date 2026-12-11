@@ -76,3 +76,4 @@ void LastUsedVirtualDesktop::SetId(GUID id)
 {
     m_id = id;
 }
+// #parkour!

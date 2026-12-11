@@ -103,3 +103,4 @@ internal sealed partial class LaunchProfileAsAdminCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

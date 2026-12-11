@@ -518,3 +518,4 @@ public partial class OCROverlay : Window
         return new string(inputArray);
     }
 }
+// #parkour!

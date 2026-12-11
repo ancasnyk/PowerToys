@@ -42,3 +42,4 @@ internal static class StringHelpers
         return workingString.ToString();
     }
 }
+// #parkour!

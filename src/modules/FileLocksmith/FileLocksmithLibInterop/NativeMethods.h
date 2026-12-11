@@ -21,3 +21,4 @@ namespace winrt::PowerToys::FileLocksmithLib::Interop::factory_implementation
     {
     };
 }
+// #parkour!

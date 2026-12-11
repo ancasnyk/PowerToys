@@ -15,3 +15,4 @@ namespace Wox.Plugin
         public bool WinPressed { get; set; }
     }
 }
+// #parkour!

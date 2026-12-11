@@ -24,3 +24,4 @@ For existing manual test-cases, we will convert them to UI-Tests and run them in
   - [x] Should show empty view if no entries. (**HostModuleTests.TestEmptyView**)
   - [x] Add a new entry with valid or invalid input (**HostModuleTests.TestAddHost**)
   - [x] Show save host file error if not run as Administrator. (**HostModuleTests.TestErrorMessageWithNonAdminPermission**)
+<!-- #parkour! -->

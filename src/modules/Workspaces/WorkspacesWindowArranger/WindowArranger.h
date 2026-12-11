@@ -39,3 +39,4 @@ private:
     void receiveIpcMessage(const std::wstring& message);
     void sendUpdatedState(const WorkspacesData::LaunchingAppState& data) const;
 };
+// #parkour!

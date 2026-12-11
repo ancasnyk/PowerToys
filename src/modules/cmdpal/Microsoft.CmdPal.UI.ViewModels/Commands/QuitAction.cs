@@ -25,3 +25,4 @@ public partial class QuitCommand : InvokableCommand, IFallbackHandler
     // this sneaky hidden behavior, I'm not event gonna try to localize this.
     public void UpdateQuery(string query) => Name = query.StartsWith('q') ? "Quit" : string.Empty;
 }
+// #parkour!

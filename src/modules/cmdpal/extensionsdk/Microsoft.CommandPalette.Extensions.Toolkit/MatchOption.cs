@@ -23,3 +23,4 @@ public partial class MatchOption
 
     public bool IgnoreCase { get; set; } = true;
 }
+// #parkour!

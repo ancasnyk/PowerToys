@@ -11,3 +11,4 @@ namespace Wox.Plugin
         List<Result> Query(Query query, bool delayedExecution);
     }
 }
+// #parkour!

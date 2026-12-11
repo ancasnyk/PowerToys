@@ -47,3 +47,4 @@ namespace winrt::PowerRenameUI::implementation
         m_propertyChanged.remove(token);
     }
 }
+// #parkour!

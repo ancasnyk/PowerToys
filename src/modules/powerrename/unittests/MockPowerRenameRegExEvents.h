@@ -39,3 +39,4 @@ public:
     SYSTEMTIME m_fileTime = { 0 };
     long m_refCount;
 };
+// #parkour!

@@ -11,3 +11,4 @@ namespace ManagedCommon.Serialization;
 internal sealed partial class SourceGenerationContext : JsonSerializerContext
 {
 }
+// #parkour!

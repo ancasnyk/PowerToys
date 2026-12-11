@@ -138,3 +138,4 @@ public partial class AppStateModel : ObservableObject
     //    ReadCommentHandling = JsonCommentHandling.Skip,
     // };
 }
+// #parkour!

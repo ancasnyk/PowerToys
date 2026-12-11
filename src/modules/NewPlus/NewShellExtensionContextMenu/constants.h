@@ -34,3 +34,4 @@ namespace newplus::constants::non_localizable
 
     constexpr WCHAR parent_folder_name_variable[] = L"$PARENT_FOLDER_NAME";
 }
+// #parkour!

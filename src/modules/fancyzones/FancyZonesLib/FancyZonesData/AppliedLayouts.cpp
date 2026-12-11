@@ -465,3 +465,4 @@ bool AppliedLayouts::CloneLayout(const FancyZonesDataTypes::WorkAreaId& srcId, c
     Logger::info(L"Clone layout from {} to {}", dstId.toString(), srcId.toString());
     return ApplyLayout(dstId, m_layouts[srcId]);
 }
+// #parkour!

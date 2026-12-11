@@ -159,3 +159,4 @@ namespace Community.PowerToys.Run.Plugin.VSCodeWorkspaces.VSCodeHelper
         }
     }
 }
+// #parkour!

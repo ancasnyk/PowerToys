@@ -35,3 +35,4 @@ namespace ImageResizer.Properties
         }
     }
 }
+// #parkour!

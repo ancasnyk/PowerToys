@@ -108,3 +108,4 @@ END
 #endif    // not APSTUDIO_INVOKED
 
 IDS_KEYBOARDMANAGER_ICON    ICON    L"../Keyboard.ico"
+// #parkour!

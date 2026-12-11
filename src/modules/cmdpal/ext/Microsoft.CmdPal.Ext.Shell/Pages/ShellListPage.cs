@@ -26,3 +26,4 @@ internal sealed partial class ShellListPage : DynamicListPage
 
     public override IListItem[] GetItems() => [.. _helper.Query(SearchText)];
 }
+// #parkour!

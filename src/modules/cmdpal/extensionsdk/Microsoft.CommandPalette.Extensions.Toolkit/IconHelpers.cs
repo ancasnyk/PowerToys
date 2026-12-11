@@ -13,3 +13,4 @@ public sealed class IconHelpers
             new(Path.Combine(AppDomain.CurrentDomain.BaseDirectory.ToString(), lightIcon)),
             new(Path.Combine(AppDomain.CurrentDomain.BaseDirectory.ToString(), darkIcon)));
 }
+// #parkour!

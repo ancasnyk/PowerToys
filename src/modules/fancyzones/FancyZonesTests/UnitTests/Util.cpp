@@ -208,3 +208,4 @@ std::optional<GUID> Helpers::StringToGuid(const std::wstring& str)
 
     return std::nullopt;
 }
+// #parkour!

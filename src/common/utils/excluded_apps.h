@@ -65,3 +65,4 @@ inline bool check_excluded_app(const HWND& hwnd, const std::wstring& processPath
 
     return res;
 }
+// #parkour!

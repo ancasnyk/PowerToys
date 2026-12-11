@@ -20,3 +20,4 @@ namespace Microsoft.PowerToys.Run.Plugin.Registry.Enumerations
         OnlyFromRight,
     }
 }
+// #parkour!

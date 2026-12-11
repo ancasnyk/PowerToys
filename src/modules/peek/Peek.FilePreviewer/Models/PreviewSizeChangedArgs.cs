@@ -16,3 +16,4 @@ namespace Peek.FilePreviewer.Models
         public PreviewSize PreviewSize { get; init; }
     }
 }
+// #parkour!

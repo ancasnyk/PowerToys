@@ -32,3 +32,4 @@ namespace ColorPicker.Settings
         void SendSettingsTelemetry();
     }
 }
+// #parkour!

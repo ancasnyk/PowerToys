@@ -121,3 +121,4 @@ namespace winrt::PowerRenameUI::implementation
         return static_cast<int32_t>(status);
     }
 }
+// #parkour!

@@ -62,3 +62,4 @@ namespace winrt::PowerToys::MeasureToolCore::factory_implementation
     {
     };
 }
+// #parkour!

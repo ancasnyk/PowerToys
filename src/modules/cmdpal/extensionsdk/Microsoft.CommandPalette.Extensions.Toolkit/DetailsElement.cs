@@ -10,3 +10,4 @@ public partial class DetailsElement : IDetailsElement
 
     public virtual IDetailsData? Data { get; set; }
 }
+// #parkour!

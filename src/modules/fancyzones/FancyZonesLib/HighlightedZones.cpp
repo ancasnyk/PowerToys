@@ -53,3 +53,4 @@ void HighlightedZones::Reset() noexcept
     m_highlightZone = {};
     m_initialHighlightZone = {};
 }
+// #parkour!

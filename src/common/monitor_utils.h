@@ -45,3 +45,4 @@ std::vector<std::pair<HMONITOR, MONITORINFOEX>> GetAllMonitorInfo()
     EnumDisplayMonitors(NULL, NULL, enumMonitors, reinterpret_cast<LPARAM>(&result));
     return result;
 }
+// #parkour!

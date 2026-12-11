@@ -117,3 +117,4 @@ namespace Microsoft.PowerToys.Settings.UI.UnitTests.BackwardsCompatibility
         }
     }
 }
+// #parkour!

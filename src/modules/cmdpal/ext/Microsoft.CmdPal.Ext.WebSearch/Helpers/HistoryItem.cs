@@ -15,3 +15,4 @@ public class HistoryItem(string searchString, DateTime timestamp)
 
     public string ToJson() => JsonSerializer.Serialize(this, WebSearchJsonSerializationContext.Default.HistoryItem);
 }
+// #parkour!

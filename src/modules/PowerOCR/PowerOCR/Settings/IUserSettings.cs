@@ -12,3 +12,4 @@ public interface IUserSettings
 
     void SendSettingsTelemetry();
 }
+// #parkour!

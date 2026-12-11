@@ -15,3 +15,4 @@ namespace Peek.Common.WIC
         void GetSize([Out] out int puiWidth, [Out] out int puiHeight);
     }
 }
+// #parkour!

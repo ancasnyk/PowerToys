@@ -30,3 +30,4 @@
 #define BUILD_WINDOWS_11_22H2           22621
 
 DWORD GetWindowsBuild( DWORD* revision );
+// #parkour!

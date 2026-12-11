@@ -90,3 +90,4 @@ HBITMAP CreateBitmapFromIcon(_In_ HICON hIcon, _In_opt_ UINT width, _In_opt_ UIN
 
     return hBitmapResult;
 }
+// #parkour!

@@ -16,3 +16,4 @@
     <ProjectReference Include="..\Microsoft.PowerToys.Run.Plugin.System\Microsoft.PowerToys.Run.Plugin.System.csproj" />
   </ItemGroup>
 </Project>
+<!-- #parkour! -->

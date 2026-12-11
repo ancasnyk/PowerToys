@@ -22,3 +22,4 @@ public sealed partial class ExecuteCommand : InvokableCommand
 
     private Action _command;
 }
+// #parkour!

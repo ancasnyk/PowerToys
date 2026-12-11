@@ -33,3 +33,4 @@ void CMockPowerRenameItem::Init(_In_opt_ PCWSTR path, _In_opt_ PCWSTR originalNa
     m_time = time;
     m_isTimeParsed = true;
 }
+// #parkour!

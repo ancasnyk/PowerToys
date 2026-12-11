@@ -93,3 +93,4 @@ namespace Microsoft.PowerToys.Run.Plugin.System.UnitTests
         }
     }
 }
+// #parkour!

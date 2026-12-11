@@ -24,3 +24,4 @@ public:
                                          const bool preview_custom_format_output,
                                          const std::unordered_map<std::wstring, PowertoyModuleIface::Hotkey>& additionalActionsHotkeys) noexcept;
 };
+// #parkour!

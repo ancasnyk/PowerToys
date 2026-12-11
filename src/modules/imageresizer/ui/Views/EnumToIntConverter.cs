@@ -21,3 +21,4 @@ namespace ImageResizer.Views
             => targetType.GetEnumValues().GetValue((int)value);
     }
 }
+// #parkour!

@@ -10,3 +10,4 @@ public interface IPackageManager
 {
     IEnumerable<IPackage> FindPackagesForCurrentUser();
 }
+// #parkour!

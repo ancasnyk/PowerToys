@@ -82,3 +82,4 @@ void DraggingState::SetShiftState(bool value) noexcept
     m_shift = value;
     m_keyUpdateCallback();
 }
+// #parkour!

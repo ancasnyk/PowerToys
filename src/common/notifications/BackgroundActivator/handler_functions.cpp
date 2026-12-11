@@ -25,3 +25,4 @@ void dispatch_to_background_handler(std::wstring_view argument)
     }
     found_handler->second(button_id);
 }
+// #parkour!

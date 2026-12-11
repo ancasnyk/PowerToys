@@ -28,3 +28,4 @@ struct WindowsColors
           desktop_fill_color = 0;
     bool light_mode = true;
 };
+// #parkour!

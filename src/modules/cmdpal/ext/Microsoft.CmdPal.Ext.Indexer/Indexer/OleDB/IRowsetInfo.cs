@@ -30,3 +30,4 @@ public interface IRowsetInfo
         [In] ref Guid riid,
         [Out, MarshalAs(UnmanagedType.Interface)] out object ppSpecification);
 }
+// #parkour!

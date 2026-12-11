@@ -12,3 +12,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
         EXPIRABLE = 3,
     }
 }
+// #parkour!

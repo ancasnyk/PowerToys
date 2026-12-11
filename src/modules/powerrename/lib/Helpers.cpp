@@ -708,3 +708,4 @@ std::wstring CreateGuidStringWithoutBrackets()
 
     return L"";
 }
+// #parkour!

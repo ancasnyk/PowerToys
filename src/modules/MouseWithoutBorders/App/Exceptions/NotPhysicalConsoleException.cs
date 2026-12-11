@@ -12,3 +12,4 @@ namespace MouseWithoutBorders.Exceptions
         }
     }
 }
+// #parkour!

@@ -58,3 +58,4 @@ public sealed class ToggleSetting : Setting<bool>
         return $"\"{Key}\": \"{adaptiveCardsUsesStringsForBools}\"";
     }
 }
+// #parkour!

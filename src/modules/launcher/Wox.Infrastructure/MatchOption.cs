@@ -26,3 +26,4 @@ namespace Wox.Infrastructure
         public bool IgnoreCase { get; set; } = true;
     }
 }
+// #parkour!

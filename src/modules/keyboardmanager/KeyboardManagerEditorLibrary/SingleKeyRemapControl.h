@@ -62,3 +62,4 @@ public:
     // Function to create the detect remap keys UI window
     void createDetectKeyWindow(winrt::Windows::Foundation::IInspectable const& sender, XamlRoot xamlRoot, KBMEditor::KeyboardManagerState& keyboardManagerState);
 };
+// #parkour!

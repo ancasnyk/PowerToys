@@ -33,3 +33,4 @@ private:
 	std::vector<HWND> m_windows;
 	std::function<bool(HWND)> m_filter = [](HWND) { return true; };
 };
+// #parkour!

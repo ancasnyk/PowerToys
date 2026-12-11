@@ -19,3 +19,4 @@ namespace Microsoft.Plugin.Program.Programs
         IAppxManifestReader CreateManifestReader(IStream inputStream);
     }
 }
+// #parkour!

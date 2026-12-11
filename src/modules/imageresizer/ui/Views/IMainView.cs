@@ -15,3 +15,4 @@ namespace ImageResizer.Views
         IEnumerable<string> OpenPictureFiles();
     }
 }
+// #parkour!

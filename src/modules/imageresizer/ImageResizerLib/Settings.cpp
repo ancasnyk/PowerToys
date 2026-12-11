@@ -146,3 +146,4 @@ CSettings& CSettingsInstance()
     static CSettings instance;
     return instance;
 }
+// #parkour!

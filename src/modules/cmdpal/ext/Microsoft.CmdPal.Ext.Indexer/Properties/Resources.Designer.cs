@@ -241,3 +241,4 @@ namespace Microsoft.CmdPal.Ext.Indexer.Properties {
         }
     }
 }
+// #parkour!

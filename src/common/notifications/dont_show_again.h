@@ -13,3 +13,4 @@ namespace notifications
     bool disable_toast(const wchar_t* registry_path);
     bool is_toast_disabled(const wchar_t* registry_path, const int64_t disable_interval_in_days);
 }
+// #parkour!

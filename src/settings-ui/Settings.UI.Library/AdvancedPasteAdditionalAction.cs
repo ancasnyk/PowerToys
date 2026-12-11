@@ -41,3 +41,4 @@ public sealed partial class AdvancedPasteAdditionalAction : Observable, IAdvance
     [JsonIgnore]
     public IEnumerable<IAdvancedPasteAction> SubActions => [];
 }
+// #parkour!

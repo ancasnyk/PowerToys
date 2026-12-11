@@ -12,3 +12,4 @@ void InitializeWinhookEventIds()
         WM_PRIV_SHORTCUT = RegisterWindowMessage(L"{1365FFC7-A44E-4171-9692-A3EEF378AE60}");
     });
 }
+// #parkour!

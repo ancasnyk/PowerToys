@@ -35,3 +35,4 @@ namespace KeyboardManagerEditorStrings
     // Function to return the error message
     winrt::hstring GetErrorMessage(ShortcutErrorType errorType);
 }
+// #parkour!

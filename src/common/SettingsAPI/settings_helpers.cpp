@@ -183,3 +183,4 @@ namespace PTSettingsHelper
         RegCloseKey(key);
     }
 }
+// #parkour!

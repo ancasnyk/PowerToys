@@ -1445,3 +1445,4 @@ int StartDemoType( const TCHAR* filePath, const DWORD speedSlider, const BOOLEAN
     std::thread( DemoTypeController ).detach();
     return 0;
 }
+// #parkour!

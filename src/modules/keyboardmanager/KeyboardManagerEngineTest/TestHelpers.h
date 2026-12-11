@@ -14,3 +14,4 @@ namespace TestHelpers
     // Function to return the index of the given key code from the drop down key list
     int GetDropDownIndexFromDropDownList(DWORD key, const std::vector<DWORD>& keyList);
 }
+// #parkour!

@@ -31,3 +31,4 @@ namespace Common.ComInterlop
         uint TranslateAccelerator(ref MSG pmsg);
     }
 }
+// #parkour!

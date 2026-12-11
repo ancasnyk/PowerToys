@@ -297,3 +297,4 @@ public sealed class SetAdditionalSettingsCommandLineCommand
         settingsUtils.SaveSettings(settingsConfig.ToJsonString(), settingsConfig.GetModuleName());
     }
 }
+// #parkour!

@@ -19,3 +19,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library.Utilities
         string ReadAllText(string path);
     }
 }
+// #parkour!

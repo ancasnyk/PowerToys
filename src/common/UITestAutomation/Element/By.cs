@@ -110,3 +110,4 @@ namespace Microsoft.PowerToys.UITest
         internal OpenQA.Selenium.By ToSeleniumBy() => by!;
     }
 }
+// #parkour!

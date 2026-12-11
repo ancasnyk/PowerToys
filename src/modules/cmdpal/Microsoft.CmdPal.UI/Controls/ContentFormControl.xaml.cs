@@ -104,3 +104,4 @@ public sealed partial class ContentFormControl : UserControl
     private void Rendered_Action(RenderedAdaptiveCard sender, AdaptiveActionEventArgs args) =>
         ViewModel?.HandleSubmit(args.Action, args.Inputs.AsJson());
 }
+// #parkour!

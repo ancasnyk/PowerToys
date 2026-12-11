@@ -12,3 +12,4 @@
     <WixCATargetsPath>$(WixSdkPath)\..\wix.ca.targets</WixCATargetsPath>
   </PropertyGroup>
 </Project>
+<!-- #parkour! -->

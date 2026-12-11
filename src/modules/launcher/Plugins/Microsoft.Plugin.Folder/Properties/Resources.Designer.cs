@@ -187,3 +187,4 @@ namespace Microsoft.Plugin.Folder.Properties {
         }
     }
 }
+// #parkour!

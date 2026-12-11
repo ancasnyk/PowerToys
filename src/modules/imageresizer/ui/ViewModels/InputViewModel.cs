@@ -104,3 +104,4 @@ namespace ImageResizer.ViewModels
             => _mainView.Close();
     }
 }
+// #parkour!

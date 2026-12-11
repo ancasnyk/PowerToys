@@ -18,3 +18,4 @@ namespace FancyZonesEditorCommon.Data
         public const int MaxZones = 128;
     }
 }
+// #parkour!

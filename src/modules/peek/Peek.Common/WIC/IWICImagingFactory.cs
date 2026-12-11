@@ -19,3 +19,4 @@ namespace Peek.Common.WIC
             [In] WICDecodeOptions metadataOptions);
     }
 }
+// #parkour!

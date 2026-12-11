@@ -11,3 +11,4 @@ public:
     // Log that the user activated the module by focusing the mouse pointer
     static void MousePointerFocused() noexcept;
 };
+// #parkour!

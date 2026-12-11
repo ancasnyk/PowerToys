@@ -139,3 +139,4 @@ HRESULT __stdcall PerGlyphOpacityTextRender::GetPixelsPerDip(void* /*clientDrawi
     _rt->GetDpi(pixelsPerDip, pixelsPerDip);
     return S_OK;
 }
+// #parkour!

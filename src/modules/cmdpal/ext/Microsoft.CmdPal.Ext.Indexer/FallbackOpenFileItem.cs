@@ -126,3 +126,4 @@ internal sealed partial class FallbackOpenFileItem : FallbackCommandItem, System
         GC.SuppressFinalize(this);
     }
 }
+// #parkour!

@@ -16,3 +16,4 @@
     <ProjectReference Include="..\Microsoft.PowerToys.Run.Plugin.TimeDate\Microsoft.PowerToys.Run.Plugin.TimeDate.csproj" />
   </ItemGroup>
 </Project>
+<!-- #parkour! -->

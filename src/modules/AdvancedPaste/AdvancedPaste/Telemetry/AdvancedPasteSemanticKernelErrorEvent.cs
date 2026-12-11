@@ -16,3 +16,4 @@ public class AdvancedPasteSemanticKernelErrorEvent(string error) : EventBase, IE
 
     public PartA_PrivTags PartA_PrivTags => PartA_PrivTags.ProductAndServiceUsage;
 }
+// #parkour!

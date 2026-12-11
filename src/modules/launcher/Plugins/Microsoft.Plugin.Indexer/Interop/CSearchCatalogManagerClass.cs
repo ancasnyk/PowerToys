@@ -130,3 +130,4 @@ namespace Microsoft.Plugin.Indexer.Interop
         public virtual extern object GetCrawlScopeManager();
     }
 }
+// #parkour!

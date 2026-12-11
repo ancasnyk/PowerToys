@@ -35,3 +35,4 @@ private:
     void handleWindowArrangerMessage(const std::wstring& msg);
     void handleUIMessage(const std::wstring& msg);
 };
+// #parkour!

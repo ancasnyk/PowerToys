@@ -21,3 +21,4 @@ namespace WorkspacesEditor.Models
         public Rect MonitorDpiAwareBounds { get; private set; } = dpiAwareBounds;
     }
 }
+// #parkour!

@@ -13,3 +13,4 @@ There are samples of just about everything you can do in [the samples project].
 Head over there to see basic usage of the APIs.
 
 [the samples project]: https://github.com/microsoft/PowerToys/tree/main/src/modules/cmdpal/Exts/SamplePagesExtension 
+<!-- #parkour! -->

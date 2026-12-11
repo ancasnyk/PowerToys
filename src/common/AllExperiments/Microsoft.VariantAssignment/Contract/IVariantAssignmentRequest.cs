@@ -13,3 +13,4 @@ namespace Microsoft.VariantAssignment.Contract
         IReadOnlyCollection<(string Key, string Value)> Parameters { get; }
     }
 }
+// #parkour!

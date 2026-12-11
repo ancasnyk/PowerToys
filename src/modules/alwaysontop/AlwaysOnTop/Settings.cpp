@@ -227,3 +227,4 @@ void AlwaysOnTopSettings::NotifyObservers(SettingId id) const
         }
     }
 }
+// #parkour!

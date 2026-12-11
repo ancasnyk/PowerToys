@@ -220,3 +220,4 @@ void LastRunSettings::Save()
     const auto lastRunSettingsFilePath = PTSettingsHelper::get_module_save_folder_location(PowerRenameConstants::ModuleKey) + c_powerRenameLastRunFilePath;
     json::to_file(lastRunSettingsFilePath, json);
 }
+// #parkour!

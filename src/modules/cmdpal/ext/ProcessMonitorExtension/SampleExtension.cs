@@ -39,3 +39,4 @@ public sealed partial class SampleExtension : IExtension, IDisposable
         this._extensionDisposedEvent.Set();
     }
 }
+// #parkour!

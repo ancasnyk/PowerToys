@@ -13,3 +13,4 @@ public class TopLevelHotkey(HotkeySettings? hotkey, string commandId)
 
     public HotkeySettings? Hotkey { get; set; } = hotkey;
 }
+// #parkour!

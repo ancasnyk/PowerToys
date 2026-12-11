@@ -78,3 +78,4 @@ private:
     HANDLE exitThreadEvent = nullptr;
     HANDLE waitingEvent = nullptr;
 };
+// #parkour!

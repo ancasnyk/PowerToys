@@ -55,3 +55,4 @@ public partial class IconInfoViewModel : ObservableObject, IIconInfo
         Dark.InitializeProperties();
     }
 }
+// #parkour!

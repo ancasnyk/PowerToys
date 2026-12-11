@@ -11,3 +11,4 @@ namespace Peek.Common.Constants
         public const double MinWindowWidth = 500;
     }
 }
+// #parkour!

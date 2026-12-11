@@ -18,3 +18,4 @@ bool CheckIfRemappingsAreValid()
 
     return result == ShortcutErrorType::NoError;
 }
+// #parkour!

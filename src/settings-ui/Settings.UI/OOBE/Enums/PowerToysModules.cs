@@ -37,3 +37,4 @@ namespace Microsoft.PowerToys.Settings.UI.OOBE.Enums
         ZoomIt,
     }
 }
+// #parkour!

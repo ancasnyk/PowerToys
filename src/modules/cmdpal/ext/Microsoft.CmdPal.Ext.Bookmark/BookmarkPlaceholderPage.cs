@@ -25,3 +25,4 @@ internal sealed partial class BookmarkPlaceholderPage : ContentPage
         _bookmarkPlaceholder = new BookmarkPlaceholderForm(name, url, type);
     }
 }
+// #parkour!

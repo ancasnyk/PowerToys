@@ -25,3 +25,4 @@ public interface IAppxManifestReader
 
     IAppxManifestApplicationsEnumerator GetApplications();
 }
+// #parkour!

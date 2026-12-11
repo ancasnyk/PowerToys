@@ -11,3 +11,4 @@ namespace Microsoft.PowerToys.Run.Plugin.Service
         Restart,
     }
 }
+// #parkour!

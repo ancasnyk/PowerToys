@@ -36,3 +36,4 @@ public partial class SettingsForm : FormContent
         return CommandResult.GoHome();
     }
 }
+// #parkour!

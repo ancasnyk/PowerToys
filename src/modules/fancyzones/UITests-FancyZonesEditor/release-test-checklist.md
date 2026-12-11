@@ -106,3 +106,4 @@ For existing manual test-cases, we will convert them to UI-Tests and run them in
 - [ ] applied-layouts.json keeps info about other virtual desktops
 
 - [ ] first launch without custom-layouts.json, default-layouts.json, layout-hotkeys.json and layout-templates.json
+<!-- #parkour! -->

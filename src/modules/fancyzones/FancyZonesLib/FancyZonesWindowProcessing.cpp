@@ -90,3 +90,4 @@ bool FancyZonesWindowProcessing::IsProcessableManually(HWND window) noexcept
     auto type = DefineWindowType(window);
     return type == ProcessabilityType::Processable;
 }
+// #parkour!

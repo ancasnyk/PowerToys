@@ -13,3 +13,4 @@ namespace Microsoft.Plugin.Program
         bool TryParse(Query query, out string program, out string programArguments);
     }
 }
+// #parkour!

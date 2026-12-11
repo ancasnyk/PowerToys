@@ -7,3 +7,4 @@ namespace Microsoft.CmdPal.UI.ViewModels.Messages;
 public record NavigateBackMessage(bool FromBackspace = false)
 {
 }
+// #parkour!

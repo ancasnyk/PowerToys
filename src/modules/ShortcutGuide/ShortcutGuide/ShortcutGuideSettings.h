@@ -11,3 +11,4 @@ struct ShortcutGuideSettings
     int windowsKeyPressTimeForGlobalWindowsShortcuts = 900;
     int windowsKeyPressTimeForTaskbarIconShortcuts = 900;
 };
+// #parkour!

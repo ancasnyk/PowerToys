@@ -168,3 +168,4 @@ namespace AdvancedPaste.Helpers
         internal static extern HResult AssocQueryString(AssocF flags, AssocStr str, string pszAssoc, string pszExtra, [Out] StringBuilder pszOut, [In][Out] ref uint pcchOut);
     }
 }
+// #parkour!

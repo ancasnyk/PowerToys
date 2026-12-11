@@ -44,3 +44,4 @@ public partial class WinGetExtensionCommandsProvider : CommandProvider
 
     public void SetAllLookup(Func<string, ICommandItem?> callback) => WinGetStatics.AppSearchCallback = callback;
 }
+// #parkour!

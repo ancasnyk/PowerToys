@@ -11,3 +11,4 @@ void newplus::utilities::set_saved_number_of_templates(size_t templates)
 {
     saved_number_of_templates = templates;
 }
+// #parkour!

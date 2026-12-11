@@ -380,3 +380,4 @@ namespace PowerToysSettings
         m_json.SetNamedValue(L"version", json::value(m_version));
     }
 }
+// #parkour!

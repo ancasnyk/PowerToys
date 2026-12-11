@@ -13,3 +13,4 @@ namespace Peek.FilePreviewer.Previewers.Interfaces
         public void Clear();
     }
 }
+// #parkour!

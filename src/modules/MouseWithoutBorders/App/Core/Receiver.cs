@@ -427,3 +427,4 @@ internal static class Receiver
         Common.SetToggleIcon(new int[Common.TOGGLE_ICONS_SIZE] { Common.ICON_BIG_CLIPBOARD, -1, Common.ICON_BIG_CLIPBOARD, -1 });
     }
 }
+// #parkour!

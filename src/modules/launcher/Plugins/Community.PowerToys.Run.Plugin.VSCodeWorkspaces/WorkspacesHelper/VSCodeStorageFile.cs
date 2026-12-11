@@ -12,3 +12,4 @@ namespace Community.PowerToys.Run.Plugin.VSCodeWorkspaces.WorkspacesHelper
         public OpenedPathsList OpenedPathsList { get; set; }
     }
 }
+// #parkour!

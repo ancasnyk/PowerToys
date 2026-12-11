@@ -166,3 +166,4 @@ void AudioSampleGenerator::OnAudioQuantumStarted(winrt::AudioGraph const& sender
     }
     m_audioEvent.SetEvent();
 }
+// #parkour!

@@ -266,3 +266,4 @@ namespace FancyZonesUtils
         SendInput(1, inputKey, sizeof(INPUT));
     }
 }
+// #parkour!

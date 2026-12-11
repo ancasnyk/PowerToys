@@ -32,3 +32,4 @@ internal sealed partial class CopyPathCommand : InvokableCommand
         return CommandResult.KeepOpen();
     }
 }
+// #parkour!

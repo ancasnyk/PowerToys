@@ -31,3 +31,4 @@ namespace FancyZonesWindowProperties
     bool IsLaunchedByWorkspaces(HWND window);
 }
 
+// #parkour!

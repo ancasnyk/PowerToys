@@ -18,3 +18,4 @@ extern UINT WM_PRIV_QUICK_LAYOUT_KEY; // Scheduled when we receive a key down pr
 extern UINT WM_PRIV_SETTINGS_CHANGED; // Scheduled when a watched settings file is updated
 
 void InitializeWinhookEventIds();
+// #parkour!

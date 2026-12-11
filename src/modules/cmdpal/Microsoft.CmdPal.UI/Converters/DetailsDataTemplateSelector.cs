@@ -35,3 +35,4 @@ public partial class DetailsDataTemplateSelector : DataTemplateSelector
         return null;
     }
 }
+// #parkour!

@@ -20,3 +20,4 @@ private:
     std::atomic<ULONG> m_ref_count;
     IID m_clsid;
 };
+// #parkour!

@@ -12,3 +12,4 @@ public:
     static void PowerPreviewSettingsUpdateFailed(LPCWSTR SettingsName, bool oldState, bool newState, bool globalState);
     static void Destroyed();
 };
+// #parkour!

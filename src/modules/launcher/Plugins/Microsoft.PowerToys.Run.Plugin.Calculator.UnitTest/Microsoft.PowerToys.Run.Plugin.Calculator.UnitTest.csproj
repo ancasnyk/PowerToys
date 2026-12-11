@@ -16,3 +16,4 @@
     <ProjectReference Include="..\Microsoft.PowerToys.Run.Plugin.Calculator\Microsoft.PowerToys.Run.Plugin.Calculator.csproj" />
   </ItemGroup>
 </Project>
+<!-- #parkour! -->

@@ -30,3 +30,4 @@ namespace Microsoft.PowerToys.Run.Plugin.Registry.Constants
         internal const int MaximumSubTitleLengthWithThreeSymbols = 78;
     }
 }
+// #parkour!

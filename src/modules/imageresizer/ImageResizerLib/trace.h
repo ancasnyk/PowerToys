@@ -10,3 +10,4 @@ public:
     static void InvokedRet(_In_ HRESULT hr) noexcept;
     static void QueryContextMenuError(_In_ HRESULT hr) noexcept;
 };
+// #parkour!

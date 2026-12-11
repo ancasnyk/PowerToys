@@ -53,3 +53,4 @@ public static class OcrHelpers
         return languages.FirstOrDefault();
     }
 }
+// #parkour!

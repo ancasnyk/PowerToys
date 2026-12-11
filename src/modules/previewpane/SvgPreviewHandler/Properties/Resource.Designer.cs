@@ -88,3 +88,4 @@ namespace Microsoft.PowerToys.PreviewHandler.Svg.Properties {
         }
     }
 }
+// #parkour!

@@ -557,3 +557,4 @@ void AlwaysOnTop::RefreshBorders()
         }
     }
 }
+// #parkour!

@@ -31,3 +31,4 @@ namespace Utils
         std::map<std::wstring, std::wstring> m_pwaAppIdsToAppNames;
     };
 }
+// #parkour!

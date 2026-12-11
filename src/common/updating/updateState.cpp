@@ -95,3 +95,4 @@ void UpdateState::store(std::function<void(UpdateState&)> stateModifier)
         json::to_file(filename, *json);
     }
 }
+// #parkour!

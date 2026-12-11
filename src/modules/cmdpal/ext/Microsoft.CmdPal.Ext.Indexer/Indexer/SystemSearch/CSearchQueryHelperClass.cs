@@ -132,3 +132,4 @@ public class CSearchQueryHelperClass : ISearchQueryHelper, CSearchQueryHelper
         get;
     }
 }
+// #parkour!

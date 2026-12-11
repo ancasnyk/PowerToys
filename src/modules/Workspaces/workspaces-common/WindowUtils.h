@@ -129,3 +129,4 @@ namespace WindowUtils
         return WindowUtils::HasStyle(style, WS_THICKFRAME);
     }
 }
+// #parkour!

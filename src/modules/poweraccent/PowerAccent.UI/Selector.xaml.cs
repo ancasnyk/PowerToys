@@ -105,3 +105,4 @@ public partial class Selector : FluentWindow, IDisposable, INotifyPropertyChange
         GC.SuppressFinalize(this);
     }
 }
+// #parkour!

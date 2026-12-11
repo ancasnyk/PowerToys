@@ -31,3 +31,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
             where T2 : ISettingsConfig, new();
     }
 }
+// #parkour!

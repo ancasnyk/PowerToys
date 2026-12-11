@@ -61,3 +61,4 @@ public partial class DetailsViewModel(IDetails _details, WeakReference<IPageCont
         }
     }
 }
+// #parkour!

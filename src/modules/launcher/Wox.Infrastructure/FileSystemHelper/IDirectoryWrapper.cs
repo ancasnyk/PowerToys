@@ -9,3 +9,4 @@ namespace Wox.Infrastructure.FileSystemHelper
         bool Exists(string path);
     }
 }
+// #parkour!

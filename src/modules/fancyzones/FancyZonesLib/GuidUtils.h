@@ -46,3 +46,4 @@ inline bool operator<(const GUID& guid1, const GUID& guid2)
     }
     return false;
 }
+// #parkour!

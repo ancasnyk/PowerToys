@@ -72,3 +72,4 @@ HMODULE LoadLibrarySafe(LPCTSTR libraryName, DLL_LOAD_LOCATION location)
 
     return hMod;
 }
+// #parkour!

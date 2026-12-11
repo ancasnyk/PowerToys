@@ -42,3 +42,4 @@ public partial class ConfirmResultViewModel(IConfirmationArgs _args, WeakReferen
         UpdateProperty(nameof(PrimaryCommand));
     }
 }
+// #parkour!

@@ -14,3 +14,4 @@ public sealed class ColorHelpers
 
     public static OptionalColor NoColor() => new(false, new(0, 0, 0, 0));
 }
+// #parkour!

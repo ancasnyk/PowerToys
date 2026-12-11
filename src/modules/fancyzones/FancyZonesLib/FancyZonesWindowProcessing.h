@@ -20,3 +20,4 @@ namespace FancyZonesWindowProcessing
     bool IsProcessableAutomatically(HWND window) noexcept;
     bool IsProcessableManually(HWND window) noexcept;
 }
+// #parkour!

@@ -25,3 +25,4 @@ namespace AdvancedPaste.Settings
         public event EventHandler Changed;
     }
 }
+// #parkour!

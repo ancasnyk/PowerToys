@@ -27,3 +27,4 @@ namespace Wox.Plugin.Common.VirtualDesktop.Interop
         int MoveWindowToDesktop([In] IntPtr hTopLevelWindow, [MarshalAs(UnmanagedType.LPStruct)][In] Guid desktop);
     }
 }
+// #parkour!

@@ -62,3 +62,4 @@ internal class AutoDoubleConverter : IValueConverter
             _ => 0,
         };
 }
+// #parkour!

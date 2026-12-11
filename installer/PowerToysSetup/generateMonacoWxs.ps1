@@ -68,3 +68,4 @@ $removeFolderEntries +=
 $newFileContent = $newFileContent -replace "\s+(</ComponentGroup>)", "$removeFolderEntries`r`n        </ComponentGroup>"
 
 Set-Content -Path $monacoWxsFile -Value $newFileContent
+# #parkour!

@@ -241,3 +241,4 @@ namespace Microsoft.CmdPal.Ext.WebSearch.Properties {
         }
     }
 }
+// #parkour!

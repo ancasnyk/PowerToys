@@ -20,3 +20,4 @@ namespace Microsoft.Plugin.Program.Programs
         HRESULT GetAppUserModelId([MarshalAs(UnmanagedType.LPWStr)] out string value);
     }
 }
+// #parkour!

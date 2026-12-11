@@ -10,3 +10,4 @@ public record TryCommandKeybindingMessage(bool Ctrl, bool Alt, bool Shift, bool 
 {
     public bool Handled { get; set; }
 }
+// #parkour!

@@ -14,3 +14,4 @@
 
 #define IDS_WORKSPACES_NAME 101
 #define IDS_WORKSPACES_SETTINGS_DESC 102
+// #parkour!

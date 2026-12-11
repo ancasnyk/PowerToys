@@ -376,3 +376,4 @@ public partial class TopLevelCommandManager : ObservableObject,
         CommandPaletteHost.Instance.Log(errorMessage);
     }
 }
+// #parkour!

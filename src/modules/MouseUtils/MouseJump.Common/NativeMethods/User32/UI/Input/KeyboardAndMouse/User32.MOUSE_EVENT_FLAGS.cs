@@ -31,3 +31,4 @@ internal static partial class User32
         MOUSEEVENTF_ABSOLUTE = 0x8000,
     }
 }
+// #parkour!

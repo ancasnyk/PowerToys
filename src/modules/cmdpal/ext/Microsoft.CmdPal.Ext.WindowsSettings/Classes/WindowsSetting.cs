@@ -84,3 +84,4 @@ internal sealed class WindowsSetting
     public string? JoinedFullSettingsPath { get; set; }
 #pragma warning restore CS8632
 }
+// #parkour!

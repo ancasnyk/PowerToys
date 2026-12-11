@@ -5,3 +5,4 @@ $helpers = Join-Path $gitRoot "x64\Debug\Microsoft.CommandPalette.Extensions.Too
 
 Remove-Item -Path $api -Recurse -Force | Out-Null
 Remove-Item -Path $helpers -Recurse -Force | Out-Null
+# #parkour!

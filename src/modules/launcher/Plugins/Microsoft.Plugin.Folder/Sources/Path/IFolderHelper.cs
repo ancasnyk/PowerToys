@@ -9,3 +9,4 @@ namespace Microsoft.Plugin.Folder.Sources
         bool IsDriveOrSharedFolder(string search);
     }
 }
+// #parkour!

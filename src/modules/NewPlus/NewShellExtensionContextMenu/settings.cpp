@@ -245,3 +245,4 @@ NewSettings& NewSettingsInstance()
 
     return instance;
 }
+// #parkour!

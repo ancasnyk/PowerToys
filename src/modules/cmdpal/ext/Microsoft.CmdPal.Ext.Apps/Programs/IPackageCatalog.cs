@@ -15,3 +15,4 @@ internal interface IPackageCatalog
 
     event TypedEventHandler<PackageCatalog, PackageUpdatingEventArgs> PackageUpdating;
 }
+// #parkour!

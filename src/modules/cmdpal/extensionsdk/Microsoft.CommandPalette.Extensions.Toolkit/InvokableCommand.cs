@@ -10,3 +10,4 @@ public abstract partial class InvokableCommand : Command, IInvokableCommand
 
     public virtual ICommandResult Invoke(object? sender) => Invoke();
 }
+// #parkour!

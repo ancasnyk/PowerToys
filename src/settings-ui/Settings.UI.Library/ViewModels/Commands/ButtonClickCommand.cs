@@ -34,3 +34,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library.ViewModels.Commands
         public void OnCanExecuteChanged() => CanExecuteChanged?.Invoke(this, EventArgs.Empty);
     }
 }
+// #parkour!

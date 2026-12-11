@@ -45,3 +45,4 @@ namespace Peek.Common.WIC
         public const string IWICStream = "135ff860-22b7-4ddf-b0f6-218f4f299a43";
     }
 }
+// #parkour!

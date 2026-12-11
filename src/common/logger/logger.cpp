@@ -116,3 +116,4 @@ void Logger::init(std::vector<spdlog::sink_ptr> sinks)
 
     Logger::logger = init_logger;
 }
+// #parkour!

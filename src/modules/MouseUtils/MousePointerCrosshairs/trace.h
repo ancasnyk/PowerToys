@@ -11,3 +11,4 @@ public:
     // Log that the user activated the module by having the crosshairs be drawn
     static void StartDrawingCrosshairs() noexcept;
 };
+// #parkour!

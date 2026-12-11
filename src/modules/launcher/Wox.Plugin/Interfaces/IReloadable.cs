@@ -20,3 +20,4 @@ namespace Wox.Plugin
         void ReloadData();
     }
 }
+// #parkour!

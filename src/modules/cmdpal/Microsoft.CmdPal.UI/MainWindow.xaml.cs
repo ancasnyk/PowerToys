@@ -703,3 +703,4 @@ public sealed partial class MainWindow : WindowEx,
         return largeIcon;
     }
 }
+// #parkour!

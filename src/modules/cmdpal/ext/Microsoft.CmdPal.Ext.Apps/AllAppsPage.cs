@@ -123,3 +123,4 @@ public sealed partial class AllAppsPage : ListPage
         return item;
     }
 }
+// #parkour!

@@ -13,3 +13,4 @@ public partial class ToastViewModel : ObservableObject
     [ObservableProperty]
     public partial string ToastMessage { get; set; } = string.Empty;
 }
+// #parkour!

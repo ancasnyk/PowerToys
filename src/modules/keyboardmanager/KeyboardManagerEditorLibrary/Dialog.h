@@ -17,3 +17,4 @@ namespace Dialog
 {
     winrt::Windows::Foundation::IAsyncOperation<bool> PartialRemappingConfirmationDialog(winrt::Windows::UI::Xaml::XamlRoot root, std::wstring dialogTitle);
 };
+// #parkour!

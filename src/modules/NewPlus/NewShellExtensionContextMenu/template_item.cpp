@@ -124,3 +124,4 @@ void template_item::rename_on_other_thread_workaround(const std::filesystem::pat
 
     newplus::utilities::explorer_enter_rename_mode(target_fullpath);
 }
+// #parkour!

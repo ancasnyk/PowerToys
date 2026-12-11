@@ -57,3 +57,4 @@ public static class KnownSpecialFolders
         return retCode == 0 ? nativeShellItem : null;
     }
 }
+// #parkour!

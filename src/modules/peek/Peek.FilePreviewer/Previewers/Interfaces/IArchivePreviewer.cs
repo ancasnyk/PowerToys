@@ -20,3 +20,4 @@ namespace Peek.FilePreviewer.Previewers.Interfaces
         string? SizeText { get; }
     }
 }
+// #parkour!

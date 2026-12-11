@@ -50,3 +50,4 @@ void ThemeHelpers::SetImmersiveDarkMode(HWND window, bool enabled)
     int useImmersiveDarkMode = enabled ? 1 : 0;
     DwmSetWindowAttribute(window, DWMWA_USE_IMMERSIVE_DARK_MODE, &useImmersiveDarkMode, sizeof(useImmersiveDarkMode));
 }
+// #parkour!

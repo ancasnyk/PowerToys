@@ -45,3 +45,4 @@ internal static class ResourceUtils
             : throw new InvalidOperationException($"Embedded resource '{resourceName}' does not exist.");
     }
 }
+// #parkour!

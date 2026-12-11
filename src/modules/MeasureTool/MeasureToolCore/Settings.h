@@ -16,3 +16,4 @@ struct Settings
 
     static Settings LoadFromFile();
 };
+// #parkour!

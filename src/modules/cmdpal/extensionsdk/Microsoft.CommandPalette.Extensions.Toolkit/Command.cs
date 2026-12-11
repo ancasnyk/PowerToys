@@ -34,3 +34,4 @@ public partial class Command : BaseObservable, ICommand
 
     IIconInfo ICommand.Icon => Icon;
 }
+// #parkour!

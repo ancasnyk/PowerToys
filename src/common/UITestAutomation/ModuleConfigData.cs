@@ -70,3 +70,4 @@ namespace Microsoft.PowerToys.UITest
         public string GetModuleWindowName(PowerToysModule scope) => ModuleWindowName[scope];
     }
 }
+// #parkour!

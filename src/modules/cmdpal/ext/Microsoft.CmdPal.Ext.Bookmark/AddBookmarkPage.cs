@@ -32,3 +32,4 @@ internal sealed partial class AddBookmarkPage : ContentPage
         _addBookmark = new(bookmark);
     }
 }
+// #parkour!

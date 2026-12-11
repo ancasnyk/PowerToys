@@ -22,3 +22,4 @@ internal static partial class User32
         INPUT_HARDWARE = 2,
     }
 }
+// #parkour!

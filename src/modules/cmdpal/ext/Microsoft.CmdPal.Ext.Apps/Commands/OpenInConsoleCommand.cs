@@ -53,3 +53,4 @@ internal sealed partial class OpenInConsoleCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

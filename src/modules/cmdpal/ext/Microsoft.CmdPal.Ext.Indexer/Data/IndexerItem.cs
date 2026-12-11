@@ -25,3 +25,4 @@ internal sealed class IndexerItem
         return (attr & FileAttributes.Directory) == FileAttributes.Directory;
     }
 }
+// #parkour!

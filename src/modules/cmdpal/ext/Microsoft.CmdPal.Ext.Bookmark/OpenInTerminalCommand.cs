@@ -41,3 +41,4 @@ internal sealed partial class OpenInTerminalCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

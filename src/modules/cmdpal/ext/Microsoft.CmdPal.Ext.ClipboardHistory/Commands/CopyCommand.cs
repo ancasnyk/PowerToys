@@ -33,3 +33,4 @@ internal sealed partial class CopyCommand : InvokableCommand
         return CommandResult.ShowToast("Copied to clipboard");
     }
 }
+// #parkour!

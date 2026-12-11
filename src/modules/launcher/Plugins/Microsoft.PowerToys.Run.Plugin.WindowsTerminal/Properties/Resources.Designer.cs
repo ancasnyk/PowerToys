@@ -133,3 +133,4 @@ namespace Microsoft.PowerToys.Run.Plugin.WindowsTerminal.Properties {
         }
     }
 }
+// #parkour!

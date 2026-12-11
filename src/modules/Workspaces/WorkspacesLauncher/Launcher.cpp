@@ -200,3 +200,4 @@ void Launcher::handleUIMessage(const std::wstring& msg) // UI IPC thread
         m_launchingStatus.Cancel();
     }
 }
+// #parkour!

@@ -20,3 +20,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
         public static readonly bool DefaultFancyzonesDisplayOrWorkAreaChangeMoveWindows = true;
     }
 }
+// #parkour!

@@ -38,3 +38,4 @@ internal static partial class User32
             Marshal.SizeOf(typeof(MONITORINFO));
     }
 }
+// #parkour!

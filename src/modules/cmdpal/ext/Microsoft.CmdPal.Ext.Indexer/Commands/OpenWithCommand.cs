@@ -60,3 +60,4 @@ internal sealed partial class OpenWithCommand : InvokableCommand
         return CommandResult.GoHome();
     }
 }
+// #parkour!

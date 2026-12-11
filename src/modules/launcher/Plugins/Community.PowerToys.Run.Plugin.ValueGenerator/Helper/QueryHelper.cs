@@ -178,3 +178,4 @@ namespace Community.PowerToys.Run.Plugin.ValueGenerator.Helper
         ];
     }
 }
+// #parkour!

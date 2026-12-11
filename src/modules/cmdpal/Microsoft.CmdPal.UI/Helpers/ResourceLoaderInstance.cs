@@ -16,3 +16,4 @@ internal static class ResourceLoaderInstance
 
     internal static string GetString(string resourceId) => ResourceLoader.GetString(resourceId);
 }
+// #parkour!

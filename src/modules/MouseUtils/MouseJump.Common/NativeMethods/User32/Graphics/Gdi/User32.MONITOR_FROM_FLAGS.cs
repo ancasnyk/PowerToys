@@ -22,3 +22,4 @@ internal static partial class User32
         MONITOR_DEFAULTTONEAREST = 0x00000002,
     }
 }
+// #parkour!

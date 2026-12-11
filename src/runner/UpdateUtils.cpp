@@ -293,3 +293,4 @@ void CheckForUpdatesCallback()
         Logger::error("CheckForUpdatesCallback: error while processing version info");
     }
 }
+// #parkour!

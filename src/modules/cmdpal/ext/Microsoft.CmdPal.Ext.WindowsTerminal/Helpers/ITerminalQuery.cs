@@ -10,3 +10,4 @@ public interface ITerminalQuery
 {
     IEnumerable<TerminalProfile> GetProfiles();
 }
+// #parkour!

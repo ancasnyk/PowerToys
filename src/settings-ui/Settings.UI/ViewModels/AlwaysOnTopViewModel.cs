@@ -310,3 +310,4 @@ namespace Microsoft.PowerToys.Settings.UI.ViewModels
         private bool _windows11;
     }
 }
+// #parkour!

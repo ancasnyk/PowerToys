@@ -55,3 +55,4 @@ private:
 
     Shared::Trace::ETWTrace m_etwTrace{ L"FileExplorerExt" };
 };
+// #parkour!

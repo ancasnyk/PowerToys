@@ -21,3 +21,4 @@ namespace ImageResizer.Views
             => (bool)value ? Visibility.Visible : Visibility.Collapsed;
     }
 }
+// #parkour!

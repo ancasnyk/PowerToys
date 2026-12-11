@@ -10,3 +10,4 @@ namespace HostsUILib.Settings
         Utf8Bom = 1,
     }
 }
+// #parkour!

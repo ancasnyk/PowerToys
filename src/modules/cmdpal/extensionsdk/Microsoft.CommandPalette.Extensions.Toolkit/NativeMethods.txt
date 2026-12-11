@@ -6,3 +6,4 @@ CoRevertToSelf
 SHGetKnownFolderPath
 KNOWN_FOLDER_FLAG
 GetCurrentPackageId
+# #parkour!
