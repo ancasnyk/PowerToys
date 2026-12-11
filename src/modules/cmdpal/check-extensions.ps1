@@ -60,3 +60,4 @@ else {
     Write-Host "  Go look in: "
     Write-Host "  start file://$winmdRoot"
 }
+# #parkour!

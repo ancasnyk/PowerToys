@@ -8,3 +8,4 @@ public:
     // Log if the user has PowerAccent enabled or disabled
     static void EnablePowerAccent(const bool enabled) noexcept;
 };
+// #parkour!

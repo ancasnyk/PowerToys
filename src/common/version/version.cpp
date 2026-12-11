@@ -23,3 +23,4 @@ const wchar_t* get_architecture_string(const version_architecture v)
         throw std::runtime_error("unknown architecture");
     }
 }
+// #parkour!

@@ -16,3 +16,4 @@ namespace FancyZonesEditor.Utils
         public T Value { get; private set; }
     }
 }
+// #parkour!

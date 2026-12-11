@@ -22,3 +22,4 @@ namespace Awake.Core.Models
         PowerSystemMaximum = 7,
     }
 }
+// #parkour!

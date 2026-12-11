@@ -45,3 +45,4 @@ public sealed class AdvancedPasteTranscodeAction : Observable, IAdvancedPasteAct
     [JsonIgnore]
     public IEnumerable<IAdvancedPasteAction> SubActions => [TranscodeToMp3, TranscodeToMp4];
 }
+// #parkour!

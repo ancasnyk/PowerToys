@@ -57,3 +57,4 @@ namespace Community.PowerToys.Run.Plugin.ValueGenerator.Uri
         }
     }
 }
+// #parkour!

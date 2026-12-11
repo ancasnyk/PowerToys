@@ -28,3 +28,4 @@ public partial class SamplePagesCommandsProvider : CommandProvider
         return _commands;
     }
 }
+// #parkour!

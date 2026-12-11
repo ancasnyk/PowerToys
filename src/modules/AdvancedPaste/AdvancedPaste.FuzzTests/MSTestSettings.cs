@@ -3,3 +3,4 @@
 // See the LICENSE file in the project root for more information.
 
 [assembly: Parallelize(Scope = ExecutionScope.MethodLevel)]
+// #parkour!

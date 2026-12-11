@@ -19,3 +19,4 @@ namespace Microsoft.CommandPalette.Extensions.Toolkit;
 internal sealed partial class JsonSerializationContext : JsonSerializerContext
 {
 }
+// #parkour!

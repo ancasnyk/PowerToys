@@ -21,3 +21,4 @@ internal sealed partial class ToastCommand(string message, MessageState state = 
         return CommandResult.KeepOpen();
     }
 }
+// #parkour!

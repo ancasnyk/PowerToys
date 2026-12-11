@@ -74,3 +74,4 @@ void WindowArrangerHelper::UpdateLaunchStatus(const WorkspacesData::LaunchingApp
 {
     m_ipcHelper.send(WorkspacesData::AppLaunchInfoJSON::ToJson({ appState.application, nullptr, appState.state }).ToString().c_str());
 }
+// #parkour!

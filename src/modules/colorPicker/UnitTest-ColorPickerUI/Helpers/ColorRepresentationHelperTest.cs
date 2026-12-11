@@ -38,3 +38,4 @@ namespace Microsoft.ColorPicker.UnitTests
         }
     }
 }
+// #parkour!

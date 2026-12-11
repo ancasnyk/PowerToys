@@ -9,3 +9,4 @@ namespace PowerOCR.Models;
 public class NullWaitHandle : WaitHandle
 {
 }
+// #parkour!

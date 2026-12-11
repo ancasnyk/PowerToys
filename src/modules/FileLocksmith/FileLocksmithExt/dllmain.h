@@ -8,3 +8,4 @@ namespace globals
     extern std::atomic<ULONG> ref_count;
     extern std::atomic<bool> enabled;
 }
+// #parkour!

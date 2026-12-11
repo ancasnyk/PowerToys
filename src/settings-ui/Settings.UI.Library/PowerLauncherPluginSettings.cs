@@ -39,3 +39,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
         public IEnumerable<PluginAdditionalOption> AdditionalOptions { get; set; }
     }
 }
+// #parkour!

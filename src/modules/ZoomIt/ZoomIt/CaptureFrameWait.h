@@ -140,3 +140,4 @@ private:
 
     winrt::Direct3D11CaptureFrame m_currentFrame{ nullptr };
 };
+// #parkour!

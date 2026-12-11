@@ -111,3 +111,4 @@ namespace Microsoft.PowerToys.PreviewHandler.Pdf.Properties
         }
     }
 }
+// #parkour!

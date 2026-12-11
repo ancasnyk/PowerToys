@@ -85,3 +85,4 @@ RECT DetectEdges(const BGRATextureView& texture,
 
     return function(texture, centerPoint, tolerance);
 }
+// #parkour!

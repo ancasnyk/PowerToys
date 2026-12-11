@@ -5,3 +5,4 @@ namespace winrt::Windows::UI::Xaml
 }
 
 winrt::Windows::UI::Xaml::Style AccentButtonStyle();
+// #parkour!

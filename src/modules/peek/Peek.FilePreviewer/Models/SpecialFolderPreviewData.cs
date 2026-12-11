@@ -24,3 +24,4 @@ public partial class SpecialFolderPreviewData : ObservableObject
     [ObservableProperty]
     private string? dateModified;
 }
+// #parkour!

@@ -15,3 +15,4 @@ public partial class LoadingPageViewModel : PageViewModel
         IsInitialized = false;
     }
 }
+// #parkour!

@@ -32,3 +32,4 @@ public sealed partial class TemplateCmdPalExtension : IExtension, IDisposable
 
     public void Dispose() => this._extensionDisposedEvent.Set();
 }
+// #parkour!

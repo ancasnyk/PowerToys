@@ -136,3 +136,4 @@ public sealed class AdvancedPasteCustomAction : Observable, IAdvancedPasteAction
         IsValid = !string.IsNullOrWhiteSpace(Name) && !string.IsNullOrWhiteSpace(Prompt);
     }
 }
+// #parkour!

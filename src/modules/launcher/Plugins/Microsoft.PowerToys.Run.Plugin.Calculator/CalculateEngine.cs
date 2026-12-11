@@ -126,3 +126,4 @@ namespace Microsoft.PowerToys.Run.Plugin.Calculator
         }
     }
 }
+// #parkour!

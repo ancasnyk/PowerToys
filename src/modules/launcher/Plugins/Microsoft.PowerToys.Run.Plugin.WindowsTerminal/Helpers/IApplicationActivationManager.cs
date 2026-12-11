@@ -30,3 +30,4 @@ namespace Microsoft.PowerToys.Run.Plugin.WindowsTerminal.Helpers
         IntPtr ActivateForProtocol([In] string appUserModelId, [In] IntPtr /* IShellItemArray* */itemArray, [Out] out uint processId);
     }
 }
+// #parkour!

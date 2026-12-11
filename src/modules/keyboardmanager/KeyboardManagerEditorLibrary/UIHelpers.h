@@ -41,3 +41,4 @@ namespace UIHelpers
     std::vector<std::wstring> GetChildrenNames(StackPanel& s);
 #endif
 }
+// #parkour!

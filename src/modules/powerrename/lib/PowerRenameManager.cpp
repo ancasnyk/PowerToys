@@ -1180,3 +1180,4 @@ void CPowerRenameManager::_Cleanup()
     _ClearEventHandlers();
     _ClearPowerRenameItems();
 }
+// #parkour!

@@ -942,3 +942,4 @@ int Shortcut::GetCommonModifiersCount(const Shortcut& input) const
 
     return commonElements;
 }
+// #parkour!

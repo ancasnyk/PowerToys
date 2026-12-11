@@ -55,3 +55,4 @@ public static class Win32Helpers
         return Marshal.GetExceptionForHR(hr)?.Message ?? string.Empty;
     }
 }
+// #parkour!

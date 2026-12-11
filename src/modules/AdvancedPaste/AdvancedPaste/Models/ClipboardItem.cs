@@ -20,3 +20,4 @@ public class ClipboardItem
                                  Image is not null ? ResourceLoaderInstance.ResourceLoader.GetString("ClipboardHistoryImage") :
                                  string.Empty;
 }
+// #parkour!

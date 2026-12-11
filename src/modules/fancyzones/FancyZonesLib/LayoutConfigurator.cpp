@@ -446,3 +446,4 @@ ZonesMap LayoutConfigurator::Custom(FancyZonesUtils::Rect workArea, HMONITOR mon
 
     return {};
 }
+// #parkour!

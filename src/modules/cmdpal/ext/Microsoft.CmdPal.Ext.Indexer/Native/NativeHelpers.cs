@@ -23,3 +23,4 @@ internal sealed class NativeHelpers
         public static readonly Guid DbGuidDefault = new("C8B521FB-5CF3-11CE-ADE5-00AA0044773D");
     }
 }
+// #parkour!

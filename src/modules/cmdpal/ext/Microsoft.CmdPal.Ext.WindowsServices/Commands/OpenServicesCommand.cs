@@ -35,3 +35,4 @@ internal sealed partial class OpenServicesCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

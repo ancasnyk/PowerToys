@@ -17,3 +17,4 @@ namespace Peek.FilePreviewer.Models
         public bool SourceCodeMinimap { get; }
     }
 }
+// #parkour!

@@ -31,3 +31,4 @@ namespace ColorPicker.ViewModelContracts
         void RegisterWindowHandle(System.Windows.Interop.HwndSource hwndSource);
     }
 }
+// #parkour!

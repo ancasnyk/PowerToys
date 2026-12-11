@@ -278,3 +278,4 @@ inline void InitUnhandledExceptionHandler(void)
         Logger::error("Failed to init global unhandled exception handler");
     }
 }
+// #parkour!

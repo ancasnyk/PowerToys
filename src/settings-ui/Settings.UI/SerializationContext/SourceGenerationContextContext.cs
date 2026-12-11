@@ -33,3 +33,4 @@ namespace Microsoft.PowerToys.Settings.UI.SerializationContext;
 public sealed partial class SourceGenerationContextContext : JsonSerializerContext
 {
 }
+// #parkour!

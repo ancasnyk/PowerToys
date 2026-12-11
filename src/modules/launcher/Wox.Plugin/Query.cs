@@ -168,3 +168,4 @@ namespace Wox.Plugin
         public string GetAllRemainingParameter() => Search;
     }
 }
+// #parkour!

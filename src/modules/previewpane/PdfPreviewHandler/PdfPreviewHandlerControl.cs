@@ -309,3 +309,4 @@ namespace Microsoft.PowerToys.PreviewHandler.Pdf
         }
     }
 }
+// #parkour!

@@ -19,3 +19,4 @@ namespace Wox.Plugin
         public Query Query { get; set; }
     }
 }
+// #parkour!

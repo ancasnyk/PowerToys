@@ -199,3 +199,4 @@ namespace PowerLauncher.Helper
         void OnSecondAppStarted();
     }
 }
+// #parkour!

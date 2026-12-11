@@ -7,3 +7,4 @@ namespace PowerRenameConstants
     inline const std::wstring ModuleKey = L"PowerRename";
     inline const std::wstring ModulePackageDisplayName = L"PowerRenameContextMenu";
 }
+// #parkour!

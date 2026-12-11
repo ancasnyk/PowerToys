@@ -53,3 +53,4 @@ std::vector<RandomizerOptions> parseRandomizerOptions(const std::wstring& replac
 
     return options;
 }
+// #parkour!

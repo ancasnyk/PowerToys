@@ -14,3 +14,4 @@ namespace PreviewHandlerCommonUnitTests
         internal static extern IntPtr GetAncestor(IntPtr hWnd, uint gaFlags);
     }
 }
+// #parkour!

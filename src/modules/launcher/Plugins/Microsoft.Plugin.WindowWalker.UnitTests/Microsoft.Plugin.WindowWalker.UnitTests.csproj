@@ -16,3 +16,4 @@
     <ProjectReference Include="..\Microsoft.Plugin.WindowWalker\Microsoft.Plugin.WindowWalker.csproj" />
   </ItemGroup>
 </Project>
+<!-- #parkour! -->

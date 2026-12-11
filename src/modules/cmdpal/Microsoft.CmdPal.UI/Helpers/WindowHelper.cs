@@ -26,3 +26,4 @@ internal sealed partial class WindowHelper
         return false;
     }
 }
+// #parkour!

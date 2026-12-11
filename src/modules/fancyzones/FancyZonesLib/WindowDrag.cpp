@@ -239,3 +239,4 @@ void WindowDrag::ResetWindowTransparency()
         m_windowProperties.transparencySet = !reset;
     }
 }
+// #parkour!

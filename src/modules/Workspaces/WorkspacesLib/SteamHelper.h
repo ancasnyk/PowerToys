@@ -22,3 +22,4 @@ namespace Utils
         std::wstring GetGameIdFromUrlProtocolPath(const std::wstring& urlPath);
     }
 }
+// #parkour!

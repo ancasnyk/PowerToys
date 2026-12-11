@@ -71,3 +71,4 @@ void BGRATextureView::SaveAsBitmap(const char* filename) const
     GlobalFree(hDib);
 }
 #endif
+// #parkour!

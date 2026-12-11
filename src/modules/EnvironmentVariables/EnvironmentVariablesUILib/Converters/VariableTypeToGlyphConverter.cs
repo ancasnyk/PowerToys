@@ -30,3 +30,4 @@ public partial class VariableTypeToGlyphConverter : IValueConverter
         throw new NotImplementedException();
     }
 }
+// #parkour!

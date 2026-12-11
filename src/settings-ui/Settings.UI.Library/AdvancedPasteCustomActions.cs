@@ -24,3 +24,4 @@ public sealed class AdvancedPasteCustomActions
 
     public string ToJsonString() => JsonSerializer.Serialize(this, _serializerOptions);
 }
+// #parkour!

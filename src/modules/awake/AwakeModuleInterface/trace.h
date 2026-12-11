@@ -8,3 +8,4 @@ public:
     // Log if the user has Awake enabled or disabled
     static void EnableAwake(const bool enabled) noexcept;
 };
+// #parkour!

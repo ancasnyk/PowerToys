@@ -43,3 +43,4 @@ public partial class HotkeyManager : ObservableObject
         _commandHotkeys.Add(new(hotkey, commandId));
     }
 }
+// #parkour!

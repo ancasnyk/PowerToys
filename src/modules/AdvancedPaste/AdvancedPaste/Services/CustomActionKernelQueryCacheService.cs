@@ -150,3 +150,4 @@ public sealed class CustomActionKernelQueryCacheService : IKernelQueryCacheServi
         await Task.CompletedTask; // Async placeholder until _settingsUtil.SaveSettings has an async implementation
     }
 }
+// #parkour!

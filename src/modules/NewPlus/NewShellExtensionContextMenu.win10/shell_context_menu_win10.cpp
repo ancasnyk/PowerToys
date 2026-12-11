@@ -278,3 +278,4 @@ IFACEMETHODIMP shell_context_menu_win10::GetSite(_In_ REFIID riid, _COM_Outptr_ 
 }
 #pragma endregion
 
+// #parkour!

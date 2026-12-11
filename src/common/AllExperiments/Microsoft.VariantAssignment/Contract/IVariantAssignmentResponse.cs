@@ -46,3 +46,4 @@ namespace Microsoft.VariantAssignment.Contract
         IFeatureVariable GetFeatureVariable(IReadOnlyList<string> path);
     }
 }
+// #parkour!

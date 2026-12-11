@@ -27,3 +27,4 @@ protected:
     template_folder* templates;
     ComPtr<IUnknown> site_of_folder;
 };
+// #parkour!

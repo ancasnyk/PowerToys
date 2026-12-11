@@ -260,3 +260,4 @@ internal static class ClipboardHelper
         return null;
     }
 }
+// #parkour!

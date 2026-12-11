@@ -43,3 +43,4 @@ namespace Microsoft.PowerToys.ThumbnailHandler.Svg
         }
     }
 }
+// #parkour!

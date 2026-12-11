@@ -188,3 +188,4 @@ LayoutData DefaultLayouts::GetDefaultLayout(MonitorConfigurationType type) const
 
     return LayoutData{};
 }
+// #parkour!

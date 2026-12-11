@@ -108,3 +108,4 @@ public sealed partial class ToastWindow : WindowEx,
         DispatcherQueue.TryEnqueue(() => Close());
     }
 }
+// #parkour!

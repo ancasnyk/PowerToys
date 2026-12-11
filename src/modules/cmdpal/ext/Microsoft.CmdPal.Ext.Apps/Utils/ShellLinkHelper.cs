@@ -187,3 +187,4 @@ public class ShellLinkHelper : IShellLinkHelper
         return target;
     }
 }
+// #parkour!

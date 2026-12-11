@@ -77,3 +77,4 @@ public:
 protected:
     CSRWLock *m_pSRWLock;
 };
+// #parkour!

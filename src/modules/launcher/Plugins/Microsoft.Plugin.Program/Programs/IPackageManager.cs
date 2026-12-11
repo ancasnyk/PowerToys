@@ -11,3 +11,4 @@ namespace Microsoft.Plugin.Program.Programs
         IEnumerable<IPackage> FindPackagesForCurrentUser();
     }
 }
+// #parkour!

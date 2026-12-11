@@ -62,3 +62,4 @@ void Trace::Error(const DWORD errorCode, std::wstring errorMessage, std::wstring
         TraceLoggingValue(errorCode, "ErrorCode"),
         TraceLoggingValue(errorMessage.c_str(), "ErrorMessage"));
 }
+// #parkour!

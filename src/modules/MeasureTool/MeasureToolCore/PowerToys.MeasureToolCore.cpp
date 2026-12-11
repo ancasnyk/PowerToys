@@ -200,3 +200,4 @@ namespace winrt::PowerToys::MeasureToolCore::implementation
         return static_cast<float>(dpi) / DPIAware::DEFAULT_DPI;
     }
 }
+// #parkour!

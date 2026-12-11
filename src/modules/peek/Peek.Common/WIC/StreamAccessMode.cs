@@ -13,3 +13,4 @@ namespace Peek.Common.WIC
         GENERIC_READ = unchecked((int)0x80000000U),
     }
 }
+// #parkour!

@@ -26,3 +26,4 @@ namespace Microsoft.PowerToys.Run.Plugin.WindowsSettings
         public IEnumerable<WindowsSetting> Settings { get; set; }
     }
 }
+// #parkour!

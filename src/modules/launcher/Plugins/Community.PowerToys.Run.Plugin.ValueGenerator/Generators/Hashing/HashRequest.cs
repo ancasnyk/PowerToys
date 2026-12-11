@@ -80,3 +80,4 @@ namespace Community.PowerToys.Run.Plugin.ValueGenerator.Hashing
         }
     }
 }
+// #parkour!

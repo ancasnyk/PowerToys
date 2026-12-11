@@ -44,3 +44,4 @@ private:
     // Stores the xaml framework view for the UI thread
     FrameworkView frameworkView;
 };
+// #parkour!

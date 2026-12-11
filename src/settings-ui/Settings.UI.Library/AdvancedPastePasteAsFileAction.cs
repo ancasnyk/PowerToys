@@ -54,3 +54,4 @@ public sealed class AdvancedPastePasteAsFileAction : Observable, IAdvancedPasteA
     [JsonIgnore]
     public IEnumerable<IAdvancedPasteAction> SubActions => [PasteAsTxtFile, PasteAsPngFile, PasteAsHtmlFile];
 }
+// #parkour!

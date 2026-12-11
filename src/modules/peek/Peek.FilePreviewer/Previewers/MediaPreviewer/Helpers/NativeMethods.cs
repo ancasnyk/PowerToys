@@ -36,3 +36,4 @@ namespace Peek.Common
         internal static extern IntPtr SHGetFileInfo(string pszPath, uint dwFileAttributes, ref SHFILEINFO psfi, uint cbFileInfo, uint uFlags);
     }
 }
+// #parkour!

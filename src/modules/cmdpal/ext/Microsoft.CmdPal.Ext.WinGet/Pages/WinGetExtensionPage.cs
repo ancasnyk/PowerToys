@@ -283,3 +283,4 @@ public sealed class PackageIdCompare : IEqualityComparer<CatalogPackage>
 
     public int GetHashCode([DisallowNull] CatalogPackage obj) => obj.Id.GetHashCode();
 }
+// #parkour!

@@ -47,3 +47,4 @@ public partial class TagViewModel(ITag _tag, WeakReference<IPageContext> context
         UpdateProperty(nameof(Icon));
     }
 }
+// #parkour!

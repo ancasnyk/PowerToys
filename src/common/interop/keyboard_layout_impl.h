@@ -46,3 +46,4 @@ public:
     // Function to return the list of key name pairs in the order for the drop down based on the key codes
     std::vector<std::pair<DWORD, std::wstring>> GetKeyNameList(const bool isShortcut);
 };
+// #parkour!

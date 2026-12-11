@@ -57,3 +57,4 @@ internal sealed partial class SampleSettingsPage : ContentPage
         ExtensionHost.LogMessage(new LogMessage() { Message = $"SampleSettingsPage: Changed the value of onOff to {onOff}" });
     }
 }
+// #parkour!

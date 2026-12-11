@@ -354,3 +354,4 @@ void OverlayWindow::OnMouseMove(int x, int y)
         m_selectionVisual.Size(size);
     }
 }
+// #parkour!

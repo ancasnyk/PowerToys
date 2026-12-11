@@ -77,3 +77,4 @@ public sealed class IconCacheService(DispatcherQueue dispatcherQueue)
         return bitmapImage;
     }
 }
+// #parkour!

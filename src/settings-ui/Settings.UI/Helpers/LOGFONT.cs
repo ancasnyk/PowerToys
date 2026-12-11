@@ -123,3 +123,4 @@ namespace Microsoft.PowerToys.Settings.UI.Helpers
         FF_DECORATIVE = 5 << 4,
     }
 }
+// #parkour!

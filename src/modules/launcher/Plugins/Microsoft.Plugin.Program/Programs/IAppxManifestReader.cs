@@ -24,3 +24,4 @@ namespace Microsoft.Plugin.Program.Programs
         IAppxManifestApplicationsEnumerator GetApplications();
     }
 }
+// #parkour!

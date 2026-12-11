@@ -15,3 +15,4 @@ namespace HostsUILib.Helpers
         void CheckDuplicates(string address, string[] hosts);
     }
 }
+// #parkour!

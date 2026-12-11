@@ -18,3 +18,4 @@ internal sealed class Icons
 
     internal static IconInfo FolderOpen { get; } = new("\uE838"); // FolderOpen
 }
+// #parkour!

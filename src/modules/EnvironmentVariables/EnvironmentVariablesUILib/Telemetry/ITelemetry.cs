@@ -13,3 +13,4 @@ namespace EnvironmentVariablesUILib.Telemetry
         abstract void LogEnvironmentVariablesVariableChangedEvent(VariablesSetType type);
     }
 }
+// #parkour!

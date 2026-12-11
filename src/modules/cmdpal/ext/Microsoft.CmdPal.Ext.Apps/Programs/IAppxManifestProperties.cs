@@ -17,3 +17,4 @@ public interface IAppxManifestProperties
     [PreserveSig]
     HRESULT GetStringValue([MarshalAs(UnmanagedType.LPWStr)] string name, [MarshalAs(UnmanagedType.LPWStr)] out string value);
 }
+// #parkour!

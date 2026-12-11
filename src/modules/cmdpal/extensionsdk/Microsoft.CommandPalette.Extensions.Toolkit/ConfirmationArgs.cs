@@ -14,3 +14,4 @@ public partial class ConfirmationArgs : IConfirmationArgs
 
     public virtual bool IsPrimaryCommandCritical { get; set; }
 }
+// #parkour!

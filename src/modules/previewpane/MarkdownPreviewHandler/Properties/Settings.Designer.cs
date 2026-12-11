@@ -24,3 +24,4 @@ namespace Microsoft.PowerToys.PreviewHandler.Markdown.Properties {
         }
     }
 }
+// #parkour!

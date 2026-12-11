@@ -16,3 +16,4 @@ namespace Peek.FilePreviewer.Previewers.Interfaces
         public Size MaxImageSize { get; set; }
     }
 }
+// #parkour!

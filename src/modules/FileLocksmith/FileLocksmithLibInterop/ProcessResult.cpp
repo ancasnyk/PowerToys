@@ -27,3 +27,4 @@ namespace winrt::PowerToys::FileLocksmithLib::Interop::implementation
         return winrt::com_array<hstring>{ _files.begin(), _files.end() };
     }
 }
+// #parkour!

@@ -11,3 +11,4 @@ namespace Peek.FilePreviewer.Previewers.Interfaces
         public AudioPreviewData? Preview { get; }
     }
 }
+// #parkour!

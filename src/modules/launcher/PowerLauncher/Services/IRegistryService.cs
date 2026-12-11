@@ -80,3 +80,4 @@ public interface IRegistryService
     /// it is a root-level node, or the key has not been opened with write access.</exception>
     void SetValue(string keyName, string? valueName, object value, RegistryValueKind valueKind);
 }
+// #parkour!

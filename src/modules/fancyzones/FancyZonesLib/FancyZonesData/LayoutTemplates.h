@@ -45,3 +45,4 @@ private:
     std::unique_ptr<FileWatcher> m_fileWatcher;
     std::vector<LayoutData> m_layouts;
 };
+// #parkour!

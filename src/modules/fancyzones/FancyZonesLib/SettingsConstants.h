@@ -35,3 +35,4 @@ enum class SettingId
     AllowSnapChildWindows,
     DisableRoundCornersOnSnapping,
 };
+// #parkour!

@@ -37,3 +37,4 @@ internal sealed class QueryStringBuilder
         return queryHelper.GenerateSQLFromUserQuery(searchText);
     }
 }
+// #parkour!

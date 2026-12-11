@@ -212,3 +212,4 @@ public sealed class CommandProviderWrapper
         // retrieve the new items.
         this.CommandsChanged?.Invoke(this, args);
 }
+// #parkour!

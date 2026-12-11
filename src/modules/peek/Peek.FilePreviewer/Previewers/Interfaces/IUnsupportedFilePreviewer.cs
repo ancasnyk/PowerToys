@@ -12,3 +12,4 @@ namespace Peek.FilePreviewer.Previewers
         public UnsupportedFilePreviewData? Preview { get; }
     }
 }
+// #parkour!

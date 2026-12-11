@@ -128,3 +128,4 @@ namespace Microsoft.PowerToys.PreviewHandler.Monaco.Properties {
         }
     }
 }
+// #parkour!

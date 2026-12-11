@@ -64,3 +64,4 @@ protected:
     winrt::com_ptr<ID2D1Device5> d2d_device;
     winrt::com_ptr<ID2D1DeviceContext5> d2d_dc;
 };
+// #parkour!

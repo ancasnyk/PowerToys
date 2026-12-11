@@ -32,3 +32,4 @@ namespace ColorPicker.Telemetry
         public PartA_PrivTags PartA_PrivTags => PartA_PrivTags.ProductAndServiceUsage;
     }
 }
+// #parkour!

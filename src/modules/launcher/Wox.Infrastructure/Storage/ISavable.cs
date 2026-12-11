@@ -13,3 +13,4 @@ namespace Wox.Infrastructure.Storage
         void Save();
     }
 }
+// #parkour!

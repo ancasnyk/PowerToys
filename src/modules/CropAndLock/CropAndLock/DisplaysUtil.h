@@ -23,3 +23,4 @@ inline RECT ComputeAllDisplaysUnion()
     auto infos = robmikh::common::desktop::DisplayInfo::GetAllDisplays();
     return ComputeAllDisplaysUnion(infos);
 }
+// #parkour!

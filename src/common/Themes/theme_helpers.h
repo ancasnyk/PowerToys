@@ -16,3 +16,4 @@ struct ThemeHelpers
 protected:
     static Theme ThemeRegistryHelper(LPCWSTR theme_key);
 };
+// #parkour!

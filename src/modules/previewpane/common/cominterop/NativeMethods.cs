@@ -42,3 +42,4 @@ namespace PreviewHandlerCommon.ComInterop
         public static extern bool IsWindow(IntPtr hWnd);
     }
 }
+// #parkour!

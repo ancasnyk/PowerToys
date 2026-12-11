@@ -10,3 +10,4 @@ public partial class ToastArgs : IToastArgs
 
     public ICommandResult? Result { get; set; } = CommandResult.Dismiss();
 }
+// #parkour!

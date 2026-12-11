@@ -23,3 +23,4 @@ internal sealed partial class TemplateCmdPalExtensionPage : ListPage
         ];
     }
 }
+// #parkour!

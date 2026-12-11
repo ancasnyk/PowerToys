@@ -49,3 +49,4 @@ namespace Microsoft.PowerToys.Run.Plugin.Calculator.UnitTests
         }
     }
 }
+// #parkour!

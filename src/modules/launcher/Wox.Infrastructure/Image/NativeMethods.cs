@@ -21,3 +21,4 @@ namespace Wox.Infrastructure.Image
         internal static extern bool DeleteObject(IntPtr hObject);
     }
 }
+// #parkour!

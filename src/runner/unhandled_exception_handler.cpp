@@ -180,3 +180,4 @@ void init_global_error_handlers()
     signal(SIGABRT, &AbortHandler);
 }
 #endif
+// #parkour!

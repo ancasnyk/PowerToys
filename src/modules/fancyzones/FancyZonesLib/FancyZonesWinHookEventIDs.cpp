@@ -42,3 +42,4 @@ void InitializeWinhookEventIds()
         WM_PRIV_SETTINGS_CHANGED = RegisterWindowMessage(L"{89ca3Daa-bf2d-4e73-9f3f-c60716364e27}");
     });
 }
+// #parkour!

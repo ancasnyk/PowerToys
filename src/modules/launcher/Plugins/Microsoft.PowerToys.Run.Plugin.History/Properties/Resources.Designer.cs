@@ -88,3 +88,4 @@ namespace Microsoft.PowerToys.Run.Plugin.History.Properties {
         }
     }
 }
+// #parkour!

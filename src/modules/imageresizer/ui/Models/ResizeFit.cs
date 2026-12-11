@@ -14,3 +14,4 @@ namespace ImageResizer.Models
         Stretch,
     }
 }
+// #parkour!

@@ -25,3 +25,4 @@
         <controls:FailedFallbackPreviewControl x:Name="FailedFallbackPreview" Visibility="{x:Bind IsVisibleIfStatesMatch(LoadingState, prev:PreviewState.Error), Mode=OneWay}" />
     </Grid>
 </UserControl>
+<!-- #parkour! -->

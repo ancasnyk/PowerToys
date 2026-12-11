@@ -52,3 +52,4 @@ public sealed class SetSettingCommandLineCommand
         settingsUtils.SaveSettings(settingsConfig.ToJsonString(), settingsConfig.GetModuleName());
     }
 }
+// #parkour!

@@ -30,3 +30,4 @@ public sealed class PasteFormatMetadataAttribute : Attribute
 
     public bool RequiresPrompt { get; init; }
 }
+// #parkour!

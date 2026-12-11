@@ -22,3 +22,4 @@ bool is_start_visible()
     auto result = app_visibility->IsLauncherVisible(&visible);
     return SUCCEEDED(result) && visible;
 }
+// #parkour!

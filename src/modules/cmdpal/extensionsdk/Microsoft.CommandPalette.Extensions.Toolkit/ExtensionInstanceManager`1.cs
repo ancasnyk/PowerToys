@@ -127,3 +127,4 @@ internal partial interface IClassFactory
 
     void LockServer([MarshalAs(UnmanagedType.Bool)] bool fLock);
 }
+// #parkour!

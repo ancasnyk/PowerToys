@@ -844,3 +844,4 @@ namespace Microsoft.FancyZonesEditor.UITests
         }
     }
 }
+// #parkour!

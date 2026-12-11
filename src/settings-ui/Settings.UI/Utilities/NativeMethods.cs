@@ -30,3 +30,4 @@ namespace Microsoft.PowerToys.Settings.Utilities
         public const int SPI_GETCLIENTAREAANIMATION = 0x1042;
     }
 }
+// #parkour!

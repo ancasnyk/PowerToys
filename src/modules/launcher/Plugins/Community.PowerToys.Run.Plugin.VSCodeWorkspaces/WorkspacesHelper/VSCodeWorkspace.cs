@@ -55,3 +55,4 @@ namespace Community.PowerToys.Run.Plugin.VSCodeWorkspaces.WorkspacesHelper
         WorkspaceFile = 2,
     }
 }
+// #parkour!

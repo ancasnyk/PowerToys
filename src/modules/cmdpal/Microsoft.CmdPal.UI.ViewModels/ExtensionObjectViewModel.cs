@@ -88,3 +88,4 @@ public abstract partial class ExtensionObjectViewModel : ObservableObject
         }
     }
 }
+// #parkour!

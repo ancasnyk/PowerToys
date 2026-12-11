@@ -46,3 +46,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
         public BoolProperty UseBoostLib { get; set; }
     }
 }
+// #parkour!

@@ -15,3 +15,4 @@ winrt::Windows::Foundation::IAsyncOperation<bool> Dialog::PartialRemappingConfir
     ContentDialogResult res = co_await confirmationDialog.ShowAsync();
     co_return res == ContentDialogResult::Primary;
 }
+// #parkour!

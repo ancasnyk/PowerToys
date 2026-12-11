@@ -45,3 +45,4 @@ namespace PowerLauncher.ViewModel
         }
     }
 }
+// #parkour!

@@ -87,3 +87,4 @@ namespace winrt::PowerToys::Interop::implementation
         return handle;
     }
 }
+// #parkour!

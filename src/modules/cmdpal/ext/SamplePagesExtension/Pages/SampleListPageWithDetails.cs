@@ -143,3 +143,4 @@ internal sealed partial class SampleListPageWithDetails : ListPage
         return ColorHelpers.FromRgb(b[0], b[1], b[2]);
     }
 }
+// #parkour!

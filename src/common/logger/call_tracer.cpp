@@ -53,3 +53,4 @@ CallTracer::~CallTracer()
     Unindent();
     Logger::trace((GetIndentation() + functionName + exiting).c_str());
 }
+// #parkour!

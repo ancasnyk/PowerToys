@@ -45,3 +45,4 @@ public partial class KeyChordToStringConverter : IValueConverter
         throw new NotImplementedException();
     }
 }
+// #parkour!

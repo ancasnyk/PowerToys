@@ -37,3 +37,4 @@ namespace constants::nonlocalizable
  
 // Description of the registry key
 #define REGISTRY_CONTEXT_MENU_KEY  L"FileLocksmithExt"
+// #parkour!

@@ -92,3 +92,4 @@ internal sealed partial class MainForm
     private PictureBox Thumbnail;
 
 }
+// #parkour!

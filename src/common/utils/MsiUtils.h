@@ -95,3 +95,4 @@ std::wstring GetMsiPackagePath()
 
     return package_path;
 }
+// #parkour!

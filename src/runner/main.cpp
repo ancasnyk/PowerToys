@@ -517,3 +517,4 @@ int WINAPI WinMain(HINSTANCE /*hInstance*/, HINSTANCE /*hPrevInstance*/, LPSTR l
     stop_tray_icon();
     return result;
 }
+// #parkour!

@@ -24,3 +24,4 @@ struct UpdateState
     static void store(std::function<void(UpdateState&)> stateModifier);
     static UpdateState read();
 };
+// #parkour!

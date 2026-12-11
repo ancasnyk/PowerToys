@@ -118,3 +118,4 @@ D2D1_RECT_F D2DSVG::rescale(D2D1_RECT_F rect)
     dst[1] = src[1] * transform;
     return result;
 }
+// #parkour!

@@ -20,3 +20,4 @@ namespace EnvironmentVariablesUILib.Helpers
         public static IElevationHelper ElevationHelperInstance { get; set; }
     }
 }
+// #parkour!

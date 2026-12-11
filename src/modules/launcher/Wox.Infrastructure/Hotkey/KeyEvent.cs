@@ -27,3 +27,4 @@ namespace Wox.Infrastructure.Hotkey
         WMSYSKEYDOWN = 260,
     }
 }
+// #parkour!

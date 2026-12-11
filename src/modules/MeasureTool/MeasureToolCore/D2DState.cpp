@@ -176,3 +176,4 @@ void D2DState::ToggleAliasedLinesMode(const bool enabled) const
         dxgiWindowState.rt->SetAntialiasMode(D2D1_ANTIALIAS_MODE_PER_PRIMITIVE);
     }
 }
+// #parkour!

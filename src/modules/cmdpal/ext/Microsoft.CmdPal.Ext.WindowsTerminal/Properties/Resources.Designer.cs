@@ -178,3 +178,4 @@ namespace Microsoft.CmdPal.Ext.WindowsTerminal.Properties {
         }
     }
 }
+// #parkour!

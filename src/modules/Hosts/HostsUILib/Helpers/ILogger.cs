@@ -21,3 +21,4 @@ namespace HostsUILib.Helpers
         public void LogTrace();
     }
 }
+// #parkour!

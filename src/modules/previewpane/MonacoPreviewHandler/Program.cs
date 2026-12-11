@@ -74,3 +74,4 @@ namespace Microsoft.PowerToys.PreviewHandler.Monaco
         }
     }
 }
+// #parkour!

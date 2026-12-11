@@ -97,3 +97,4 @@ namespace LoggerHelpers
         delete_other_versions_log_folders(rootFolder.wstring(), currentFolder); 
     }
 }
+// #parkour!

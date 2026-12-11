@@ -101,3 +101,4 @@ void PowertoyModule::UpdateHotkeyEx()
         CentralizedKeyboardHook::AddPressedKeyAction(pt_module->get_key(), VK_RWIN, pt_module->milliseconds_win_key_must_be_pressed(), action);
     }
 }
+// #parkour!

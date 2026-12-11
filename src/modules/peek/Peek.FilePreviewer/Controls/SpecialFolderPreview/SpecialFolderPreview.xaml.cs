@@ -45,3 +45,4 @@ public sealed partial class SpecialFolderPreview : UserControl
 
     public Visibility IsVisibleIfStatesMatch(PreviewState? a, PreviewState? b) => VisibilityConverter.Convert(a == b);
 }
+// #parkour!

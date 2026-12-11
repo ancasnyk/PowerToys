@@ -15,3 +15,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
         string GetSettingsPath(string powertoy, string fileName);
     }
 }
+// #parkour!

@@ -16,3 +16,4 @@ internal sealed class NoOpKernelQueryCacheService : IKernelQueryCacheService
 
     public Task WriteAsync(CacheKey cacheKey, CacheValue actionChain) => Task.CompletedTask;
 }
+// #parkour!

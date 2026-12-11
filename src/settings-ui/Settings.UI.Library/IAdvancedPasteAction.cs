@@ -13,3 +13,4 @@ public interface IAdvancedPasteAction : INotifyPropertyChanged
 
     public IEnumerable<IAdvancedPasteAction> SubActions { get; }
 }
+// #parkour!

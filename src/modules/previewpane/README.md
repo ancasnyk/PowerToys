@@ -52,3 +52,4 @@ Since in-process preview handlers run under a surrogate hosting process (prevhos
 After successful integration, your preview handler should appear in the PowerToys settings UI under the `File Explorer Preview` Tab. In here you should be able to enable and disable all the preview handles.
 
 <img src="../../../doc/images/settingsv2/file-explorer.png" alt="Settings UI - File Explorer Preview Tab" >
+<!-- #parkour! -->

@@ -133,3 +133,4 @@ namespace PowerOCR.Properties {
         }
     }
 }
+// #parkour!

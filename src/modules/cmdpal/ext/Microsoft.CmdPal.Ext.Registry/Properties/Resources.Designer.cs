@@ -250,3 +250,4 @@ namespace Microsoft.CmdPal.Ext.Registry.Properties {
         }
     }
 }
+// #parkour!

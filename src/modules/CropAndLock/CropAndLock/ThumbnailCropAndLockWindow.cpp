@@ -179,3 +179,4 @@ void ThumbnailCropAndLockWindow::DisconnectTarget()
         m_currentTarget = nullptr;
     }
 }
+// #parkour!

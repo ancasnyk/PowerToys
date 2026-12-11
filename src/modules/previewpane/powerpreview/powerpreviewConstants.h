@@ -12,3 +12,4 @@ namespace powerpreviewConstants
     // Light theme background color
     const COLORREF LIGHT_THEME_COLOR = RGB(0xff, 0xff, 0xff);
 }
+// #parkour!

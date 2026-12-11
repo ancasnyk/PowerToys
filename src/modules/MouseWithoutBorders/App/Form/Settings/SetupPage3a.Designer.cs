@@ -123,3 +123,4 @@ namespace MouseWithoutBorders
         private System.Windows.Forms.Label labelStatus;
     }
 }
+// #parkour!

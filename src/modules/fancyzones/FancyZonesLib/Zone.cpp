@@ -43,3 +43,4 @@ bool Zone::isValid() const noexcept
            m_rect.bottom >= ZoneConstants::MAX_NEGATIVE_SPACING &&
            width >= 0 && height >= 0;
 }
+// #parkour!

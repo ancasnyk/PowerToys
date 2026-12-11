@@ -16,3 +16,4 @@
     mc:Ignorable="d">
     <pages:ShellPage x:Name="RootShellPage" />
 </winuiex:WindowEx>
+<!-- #parkour! -->

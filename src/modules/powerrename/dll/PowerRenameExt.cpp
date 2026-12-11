@@ -335,3 +335,4 @@ HRESULT __stdcall CPowerRenameMenu::EnumSubCommands(IEnumExplorerCommand** ppEnu
     *ppEnum = nullptr;
     return E_NOTIMPL;
 }
+// #parkour!

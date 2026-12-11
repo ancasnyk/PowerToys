@@ -42,3 +42,4 @@ public class FileVersionInfoWrapper : IFileVersionInfoWrapper
 
     public string FileDescription { get; set; } = string.Empty;
 }
+// #parkour!

@@ -27,3 +27,4 @@
     <ProjectReference Include="..\PowerToys.Interop.vcxproj" />
   </ItemGroup>
 </Project>
+<!-- #parkour! -->

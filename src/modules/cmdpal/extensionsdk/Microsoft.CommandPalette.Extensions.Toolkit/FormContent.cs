@@ -46,3 +46,4 @@ public partial class FormContent : BaseObservable, IFormContent
 
     public virtual ICommandResult SubmitForm(string inputs) => CommandResult.KeepOpen();
 }
+// #parkour!

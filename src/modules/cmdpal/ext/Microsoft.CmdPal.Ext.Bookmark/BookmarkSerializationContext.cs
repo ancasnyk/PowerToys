@@ -18,3 +18,4 @@ namespace Microsoft.CmdPal.Ext.Bookmarks;
 internal sealed partial class BookmarkSerializationContext : JsonSerializerContext
 {
 }
+// #parkour!

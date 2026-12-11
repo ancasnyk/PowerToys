@@ -36,3 +36,4 @@ namespace PowerToys.FileLocksmithUI.Views
         }
     }
 }
+// #parkour!

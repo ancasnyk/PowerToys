@@ -441,3 +441,4 @@ void SingleKeyRemapControl::createDetectKeyWindow(winrt::Windows::Foundation::II
     // Show the dialog
     detectRemapKeyBox.ShowAsync();
 }
+// #parkour!

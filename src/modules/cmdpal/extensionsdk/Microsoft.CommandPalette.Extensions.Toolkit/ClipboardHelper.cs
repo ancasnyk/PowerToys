@@ -299,3 +299,4 @@ public static partial class ClipboardHelper
         }
     }
 }
+// #parkour!

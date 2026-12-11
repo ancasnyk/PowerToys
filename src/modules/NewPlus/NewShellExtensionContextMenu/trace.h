@@ -14,3 +14,4 @@ public:
     static void EventCopyTemplateResult(_In_ const HRESULT hr) noexcept;
     static void EventOpenTemplates() noexcept;
 };
+// #parkour!

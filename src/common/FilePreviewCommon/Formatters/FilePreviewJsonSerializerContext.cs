@@ -11,3 +11,4 @@ namespace Microsoft.PowerToys.FilePreviewCommon.Monaco.Formatters;
 internal sealed partial class FilePreviewJsonSerializerContext : JsonSerializerContext
 {
 }
+// #parkour!

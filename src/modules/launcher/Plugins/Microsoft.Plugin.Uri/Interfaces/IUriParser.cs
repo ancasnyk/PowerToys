@@ -9,3 +9,4 @@ namespace Microsoft.Plugin.Uri.Interfaces
         bool TryParse(string input, out System.Uri webUri, out System.Uri systemUri);
     }
 }
+// #parkour!

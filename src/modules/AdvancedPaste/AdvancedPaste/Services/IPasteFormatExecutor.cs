@@ -15,3 +15,4 @@ public interface IPasteFormatExecutor
 {
     Task<DataPackage> ExecutePasteFormatAsync(PasteFormat pasteFormat, PasteActionSource source, CancellationToken cancellationToken, IProgress<double> progress);
 }
+// #parkour!

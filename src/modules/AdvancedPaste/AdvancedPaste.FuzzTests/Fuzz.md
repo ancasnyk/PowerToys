@@ -43,3 +43,4 @@ The OIP tool helps prepare data for ingestion and fuzz testing. Learn more about
 
 The CLI provides commands to manage and execute fuzzing jobs. Download and set up the CLI by following this [guide](https://eng.ms/docs/cloud-ai-platform/azure-edge-platform-aep/aep-security/epsf-edge-and-platform-security-fundamentals/the-onefuzz-service/onefuzz/howto/downloading-cli).
 
+<!-- #parkour! -->

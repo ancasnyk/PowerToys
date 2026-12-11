@@ -22,3 +22,4 @@ public sealed class CacheKey : IEquatable<CacheKey>
 
     public override int GetHashCode() => PromptComparer.GetHashCode(Prompt) ^ AvailableFormats.GetHashCode();
 }
+// #parkour!

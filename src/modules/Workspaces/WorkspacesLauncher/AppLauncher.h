@@ -14,3 +14,4 @@ namespace AppLauncher
     bool Launch(const WorkspacesData::WorkspacesProject::Application& app, ErrorList& launchErrors);
     Result<SHELLEXECUTEINFO, std::wstring> LaunchApp(const std::wstring& appPath, const std::wstring& commandLineArgs, bool elevated);
 }
+// #parkour!

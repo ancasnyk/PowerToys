@@ -59,3 +59,4 @@ internal sealed partial class RunAsAdminCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

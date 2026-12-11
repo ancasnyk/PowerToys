@@ -1122,3 +1122,4 @@ HWND GetSonarHwnd() noexcept
 }
 
 #pragma endregion Super_Sonar_API
+// #parkour!

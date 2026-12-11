@@ -21,3 +21,4 @@ public sealed class PasteActionModeratedException : PasteActionException
     /// </summary>
     public const string ErrorDescription = "Paste operation moderated";
 }
+// #parkour!

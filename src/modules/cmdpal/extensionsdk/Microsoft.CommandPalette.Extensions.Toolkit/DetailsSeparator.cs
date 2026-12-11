@@ -7,3 +7,4 @@ namespace Microsoft.CommandPalette.Extensions.Toolkit;
 public partial class DetailsSeparator : IDetailsSeparator
 {
 }
+// #parkour!

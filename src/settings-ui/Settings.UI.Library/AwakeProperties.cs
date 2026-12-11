@@ -42,3 +42,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
         public Dictionary<string, uint> CustomTrayTimes { get; set; }
     }
 }
+// #parkour!

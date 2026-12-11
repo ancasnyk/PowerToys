@@ -248,3 +248,4 @@ namespace Wox.Plugin
         private Assembly _assembly;
     }
 }
+// #parkour!

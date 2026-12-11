@@ -16,3 +16,4 @@ public partial class SelfImmolateCommand : InvokableCommand
         return CommandResult.KeepOpen();
     }
 }
+// #parkour!

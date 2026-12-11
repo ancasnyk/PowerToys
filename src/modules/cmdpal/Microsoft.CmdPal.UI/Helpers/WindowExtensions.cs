@@ -18,3 +18,4 @@ public static class WindowExtensions
         appWindow.SetIcon(@"Assets\icon.ico");
     }
 }
+// #parkour!

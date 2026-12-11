@@ -11,3 +11,4 @@ inline bool GetAnimationsEnabled()
     }
     return enabled;
 }
+// #parkour!

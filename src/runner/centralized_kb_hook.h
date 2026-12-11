@@ -13,3 +13,4 @@ namespace CentralizedKeyboardHook
     void ClearModuleHotkeys(const std::wstring& moduleName) noexcept;
     void RegisterWindow(HWND hwnd) noexcept;
 };
+// #parkour!

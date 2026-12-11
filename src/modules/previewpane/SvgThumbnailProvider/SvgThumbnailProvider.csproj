@@ -43,3 +43,4 @@
     <ProjectReference Include="..\..\..\common\Common.UI\Common.UI.csproj" />
   </ItemGroup>
 </Project>
+<!-- #parkour! -->

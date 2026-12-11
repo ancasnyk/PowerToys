@@ -16,3 +16,4 @@ namespace Microsoft.Plugin.Program.Programs
         event TypedEventHandler<PackageCatalog, PackageUpdatingEventArgs> PackageUpdating;
     }
 }
+// #parkour!

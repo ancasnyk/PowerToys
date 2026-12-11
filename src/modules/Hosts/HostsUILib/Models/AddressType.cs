@@ -11,3 +11,4 @@ namespace HostsUILib.Models
         IPv6 = 2,
     }
 }
+// #parkour!

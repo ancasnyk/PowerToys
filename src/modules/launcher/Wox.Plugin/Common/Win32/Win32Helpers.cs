@@ -56,3 +56,4 @@ namespace Wox.Plugin.Common.Win32
         }
     }
 }
+// #parkour!

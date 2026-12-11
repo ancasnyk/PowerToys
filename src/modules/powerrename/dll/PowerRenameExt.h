@@ -75,3 +75,4 @@ private:
 
     Shared::Trace::ETWTrace m_etwTrace{ L"PowerRenameExt" };
 };
+// #parkour!

@@ -24,3 +24,4 @@ Disables all PowerToys utilities.
 ### [configureLauncherPlugins.winget](./configureLauncherPlugins.winget)
 
 Enables PowerToys Run and all its plugins and changes action keyword and global state for the Program plugin.
+<!-- #parkour! -->

@@ -97,3 +97,4 @@ namespace KeyboardManagerConstants
     // String constant to represent no activated application in app-specific shortcuts
     inline const std::wstring NoActivatedApp = L"";
 }
+// #parkour!

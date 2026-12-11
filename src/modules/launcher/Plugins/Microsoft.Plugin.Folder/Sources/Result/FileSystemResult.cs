@@ -33,3 +33,4 @@ namespace Microsoft.Plugin.Folder.Sources.Result
         public bool HasException() => Exception != null;
     }
 }
+// #parkour!

@@ -3,3 +3,4 @@
     <CmdPalSDKPackageDir>$([MSBuild]::NormalizeDirectory('$(MSBuildThisFileDirectory)', '..'))</CmdPalSDKPackageDir>
   </PropertyGroup>
 </Project>
+<!-- #parkour! -->

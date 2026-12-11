@@ -199,3 +199,4 @@ internal sealed partial class NewExtensionForm : NewExtensionFormBase
         // Escape the string for JSON
         JsonSerializer.Serialize(str, JsonSerializationContext.Default.String);
 }
+// #parkour!

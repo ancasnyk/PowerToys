@@ -40,3 +40,4 @@ public:
         static void CycleActiveZoneSet(_In_opt_ Layout* activeLayout, const LayoutAssignedWindows& layoutWindows, InputMode mode) noexcept;
     };
 };
+// #parkour!

@@ -49,3 +49,4 @@ namespace Community.PowerToys.Run.Plugin.ValueGenerator.Base64
         }
     }
 }
+// #parkour!

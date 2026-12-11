@@ -34,3 +34,4 @@ inline std::wstring CreateGuidString()
 
     return L"";
 }
+// #parkour!

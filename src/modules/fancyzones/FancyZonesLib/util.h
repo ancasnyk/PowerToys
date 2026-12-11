@@ -222,3 +222,4 @@ namespace FancyZonesUtils
 
     void SwallowKey(const WORD key) noexcept;
 }
+// #parkour!

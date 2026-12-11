@@ -23,3 +23,4 @@ namespace PowerLauncher.Telemetry.Events
         public PartA_PrivTags PartA_PrivTags => PartA_PrivTags.ProductAndServiceUsage;
     }
 }
+// #parkour!

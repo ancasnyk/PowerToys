@@ -35,3 +35,4 @@ internal sealed partial class OpenURLCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

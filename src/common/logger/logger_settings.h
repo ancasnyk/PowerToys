@@ -84,3 +84,4 @@ struct LogSettings
 
 // Get log settings from file. File with default options is created if it does not exist
 LogSettings get_log_settings(std::wstring_view file_name);
+// #parkour!

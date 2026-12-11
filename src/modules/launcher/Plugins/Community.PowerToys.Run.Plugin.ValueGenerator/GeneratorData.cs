@@ -13,3 +13,4 @@ namespace Community.PowerToys.Run.Plugin.ValueGenerator
         public string Example { get; set; }
     }
 }
+// #parkour!

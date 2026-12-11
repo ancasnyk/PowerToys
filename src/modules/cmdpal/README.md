@@ -44,3 +44,4 @@ Projects of interest are:
 [real extensions that we've "shipped" already]: https://github.com/zadjii/CmdPalExtensions/blob/main/src/extensions
 
 
+<!-- #parkour! -->

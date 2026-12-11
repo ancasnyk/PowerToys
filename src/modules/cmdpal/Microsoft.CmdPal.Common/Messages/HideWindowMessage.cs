@@ -7,3 +7,4 @@ namespace Microsoft.CmdPal.Common.Messages;
 public partial record HideWindowMessage()
 {
 }
+// #parkour!

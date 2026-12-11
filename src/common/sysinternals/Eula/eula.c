@@ -700,3 +700,4 @@ BOOL IsEulaAccepted(const TCHAR * ToolName, int *argc, PTCHAR argv[])
 {
     return IsEulaRegkeyAdded(ToolName) || IsEulaSwitchAppended(argc, argv);
 }
+// #parkour!

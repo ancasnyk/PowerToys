@@ -13,3 +13,4 @@ public:
 private:
     std::unique_ptr<WbemHelper> m_wbemHelper;
 };
+// #parkour!

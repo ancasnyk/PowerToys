@@ -56,3 +56,4 @@ public:
 private:
     std::unordered_map<HMONITOR, std::unique_ptr<WorkArea>> m_workAreaMap;
 };
+// #parkour!

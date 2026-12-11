@@ -23,3 +23,4 @@ public sealed partial class SystemCommandPage : ListPage
 
     public override IListItem[] GetItems() => Commands.GetAllCommands(_settingsManager).ToArray();
 }
+// #parkour!

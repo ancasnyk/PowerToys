@@ -20,3 +20,4 @@ namespace Awake.Core.Models
         public string SzTip;
     }
 }
+// #parkour!

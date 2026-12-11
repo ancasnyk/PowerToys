@@ -74,3 +74,4 @@ LRESULT XamlBridge2::MessageHandler(UINT const message, WPARAM const wParam, LPA
 
     return DefWindowProc(parentWindow, message, wParam, lParam);
 }
+// #parkour!

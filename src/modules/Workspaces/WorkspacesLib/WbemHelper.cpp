@@ -118,3 +118,4 @@ std::wstring WbemHelper::Query(const std::wstring& query, const std::wstring& pr
 
     return result;
 }
+// #parkour!

@@ -120,3 +120,4 @@ public sealed class DesktopImageRegionCopyService : IImageRegionCopyService
         graphicsHdc = HDC.Null;
     }
 }
+// #parkour!

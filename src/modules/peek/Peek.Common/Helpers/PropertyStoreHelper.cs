@@ -112,3 +112,4 @@ namespace Peek.Common.Helpers
             [Out][MarshalAs(UnmanagedType.Interface, IidParameterIndex = 2)] out IShellItem2 ppv);
     }
 }
+// #parkour!

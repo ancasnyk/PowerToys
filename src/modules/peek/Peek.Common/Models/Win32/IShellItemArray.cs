@@ -37,3 +37,4 @@ namespace Peek.Common.Models
         void EnumItems([MarshalAs(UnmanagedType.Interface)] out IntPtr ppenumShellItems);
     }
 }
+// #parkour!

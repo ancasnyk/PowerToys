@@ -17,3 +17,4 @@ float ScalingUtils::ScalingFactor(HWND window) noexcept
 
     return dpi / 96.0f;
 }
+// #parkour!

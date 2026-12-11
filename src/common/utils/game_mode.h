@@ -10,3 +10,4 @@ inline bool detect_game_mode()
     }
     return (notification_state == QUNS_RUNNING_D3D_FULL_SCREEN);
 }
+// #parkour!

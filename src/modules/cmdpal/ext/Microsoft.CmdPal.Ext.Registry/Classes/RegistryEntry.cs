@@ -114,3 +114,4 @@ internal sealed class RegistryEntry
         return ValueHelper.GetValue(Key, ValueName);
     }
 }
+// #parkour!

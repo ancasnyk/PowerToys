@@ -509,3 +509,4 @@ public sealed partial class ShortcutControl : UserControl, IDisposable, IRecipie
         GC.SuppressFinalize(this);
     }
 }
+// #parkour!

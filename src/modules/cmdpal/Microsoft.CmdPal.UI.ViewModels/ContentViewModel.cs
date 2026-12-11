@@ -8,3 +8,4 @@ public abstract partial class ContentViewModel(WeakReference<IPageContext> conte
     ExtensionObjectViewModel(context)
 {
 }
+// #parkour!

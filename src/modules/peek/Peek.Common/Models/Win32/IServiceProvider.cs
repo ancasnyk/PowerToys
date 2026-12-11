@@ -15,3 +15,4 @@ namespace Peek.Common.Models
         object QueryService([MarshalAs(UnmanagedType.LPStruct)] Guid service, [MarshalAs(UnmanagedType.LPStruct)] Guid riid);
     }
 }
+// #parkour!

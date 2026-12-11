@@ -477,3 +477,4 @@ internal sealed partial class SearchQuery : IDisposable
         queryCompletedEvent?.Dispose();
     }
 }
+// #parkour!

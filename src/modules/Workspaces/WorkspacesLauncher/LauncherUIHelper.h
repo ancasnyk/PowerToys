@@ -16,3 +16,4 @@ private:
     DWORD m_processId;
     IPCHelper m_ipcHelper;
 };
+// #parkour!

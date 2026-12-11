@@ -736,3 +736,4 @@ namespace ColorPicker.Properties {
         }
     }
 }
+// #parkour!

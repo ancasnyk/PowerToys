@@ -80,3 +80,4 @@ void Trace::SettingsChanged() noexcept
         TraceLoggingBoolean(CSettingsInstance().GetUseBoostLib(), "UseBoostLib"),
         TraceLoggingUInt64(CSettingsInstance().GetFlags(), "Flags"));
 }
+// #parkour!

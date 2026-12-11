@@ -145,3 +145,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
 #pragma warning restore SA1623 // Property summary documentation should match accessors
     }
 }
+// #parkour!

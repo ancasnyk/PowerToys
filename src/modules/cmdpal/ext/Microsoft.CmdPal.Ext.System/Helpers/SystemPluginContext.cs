@@ -28,3 +28,4 @@ internal enum ResultContextType
     NetworkAdapterInfo,
     RecycleBinCommand,
 }
+// #parkour!

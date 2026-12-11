@@ -4,3 +4,4 @@ namespace ScalingUtils
 {
     float ScalingFactor(HWND window) noexcept;
 };
+// #parkour!

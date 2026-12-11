@@ -487,3 +487,4 @@ bool WindowKeyboardSnap::Extend(HWND window, RECT windowRect, DWORD vkCode, Work
 
     return success;
 }
+// #parkour!

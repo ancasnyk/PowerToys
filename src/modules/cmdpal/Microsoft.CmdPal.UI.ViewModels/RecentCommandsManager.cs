@@ -72,3 +72,4 @@ public partial class RecentCommandsManager : ObservableObject
         }
     }
 }
+// #parkour!

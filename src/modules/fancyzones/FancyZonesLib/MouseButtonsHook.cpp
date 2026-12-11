@@ -58,3 +58,4 @@ LRESULT CALLBACK MouseButtonsHook::MouseButtonsProc(int nCode, WPARAM wParam, LP
 }
 
 #pragma endregion
+// #parkour!

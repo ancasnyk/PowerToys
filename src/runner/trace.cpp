@@ -55,3 +55,4 @@ void Trace::SettingsChanged(const GeneralSettings& settings)
         TraceLoggingBoolean(TRUE, "UTCReplace_AppSessionGuid"),
         TraceLoggingKeyword(PROJECT_KEYWORD_MEASURE));
 }
+// #parkour!

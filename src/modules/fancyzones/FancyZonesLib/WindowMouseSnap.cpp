@@ -240,3 +240,4 @@ void WindowMouseSnap::ResetWindowTransparency()
         m_windowProperties.transparencySet = !reset;
     }
 }
+// #parkour!

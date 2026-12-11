@@ -32,3 +32,4 @@ public partial class LogMessageViewModel : ExtensionObjectViewModel
         Message = model.Message;
     }
 }
+// #parkour!

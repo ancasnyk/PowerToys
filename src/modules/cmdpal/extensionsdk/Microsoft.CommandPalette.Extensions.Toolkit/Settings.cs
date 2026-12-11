@@ -129,3 +129,4 @@ public sealed partial class Settings : ICommandSettings
 
     public IContent[] ToContent() => [new SettingsForm(this)];
 }
+// #parkour!

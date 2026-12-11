@@ -124,3 +124,4 @@ IFACEMETHODIMP template_folder_context_menu_item::Invoke(_In_opt_ IShellItemArra
 {
     return newplus::utilities::open_template_folder(shell_template_folder);
 }
+// #parkour!

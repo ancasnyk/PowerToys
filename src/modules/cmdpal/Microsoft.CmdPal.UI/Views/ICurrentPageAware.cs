@@ -10,3 +10,4 @@ public interface ICurrentPageAware
 {
     public PageViewModel? CurrentPageViewModel { get; set; }
 }
+// #parkour!

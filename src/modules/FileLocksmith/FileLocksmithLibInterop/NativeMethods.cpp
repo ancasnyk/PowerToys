@@ -206,3 +206,4 @@ namespace winrt::PowerToys::FileLocksmithLib::Interop::implementation
         return elevated;
     }
 }
+// #parkour!

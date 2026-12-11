@@ -6,3 +6,4 @@
 #pragma warning(disable : 26466)
 #include "CppUnitTest.h"
 #pragma warning(pop)
+// #parkour!

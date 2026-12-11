@@ -55,3 +55,4 @@ public static class CursorClipper
         return OSInterop.ClipCursor(IntPtr.Zero);
     }
 }
+// #parkour!

@@ -39,3 +39,4 @@ public sealed partial class SpecialFolderInformationalPreviewControl : UserContr
         return string.IsNullOrWhiteSpace(fieldValue) ? string.Empty : ReadableStringHelper.FormatResourceString(resourceId, fieldValue);
     }
 }
+// #parkour!

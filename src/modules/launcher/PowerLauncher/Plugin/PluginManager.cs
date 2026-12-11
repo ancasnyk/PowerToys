@@ -336,3 +336,4 @@ namespace PowerLauncher.Plugin
         }
     }
 }
+// #parkour!

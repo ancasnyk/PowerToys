@@ -3,3 +3,4 @@
 // See the LICENSE file in the project root for more information.
 
 global using Microsoft.VisualStudio.TestTools.UnitTesting;
+// #parkour!

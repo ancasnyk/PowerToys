@@ -12,3 +12,4 @@ public enum ClsidContext
     // Development CLSID Guids
     Dev,
 }
+// #parkour!

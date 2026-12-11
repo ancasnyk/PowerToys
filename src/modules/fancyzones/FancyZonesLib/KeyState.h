@@ -50,3 +50,4 @@ private:
     GenericKeyHook<keys...> m_hook;
     std::function<void()> m_updateCallback;
 };
+// #parkour!

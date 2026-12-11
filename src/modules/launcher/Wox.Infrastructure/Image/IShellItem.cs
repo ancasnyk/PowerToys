@@ -39,3 +39,4 @@ namespace Wox.Infrastructure.Image
         void Compare(IShellItem psi, uint hint, out int piOrder);
     }
 }
+// #parkour!

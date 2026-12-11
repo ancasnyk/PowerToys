@@ -61,3 +61,4 @@ namespace notifications
     void remove_toasts_by_tag(std::wstring_view tag);
     void remove_all_scheduled_toasts();
 }
+// #parkour!

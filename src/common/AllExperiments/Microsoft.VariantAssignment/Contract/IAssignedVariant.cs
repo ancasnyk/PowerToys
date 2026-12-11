@@ -9,3 +9,4 @@ namespace Microsoft.VariantAssignment.Contract
     {
     }
 }
+// #parkour!

@@ -27,3 +27,4 @@ private:
     std::mutex ipcMutex;
     std::function<void(const std::wstring&)> callback;
 };
+// #parkour!

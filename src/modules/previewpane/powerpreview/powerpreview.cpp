@@ -274,3 +274,4 @@ void PowerPreviewModule::apply_settings(const PowerToysSettings::PowerToyValues&
         SHChangeNotify(SHCNE_ASSOCCHANGED, SHCNF_IDLIST, NULL, NULL);
     }
 }
+// #parkour!

@@ -79,3 +79,4 @@ LogSettings get_log_settings(std::wstring_view file_name)
 
     return to_settings(jobject.value());
 }
+// #parkour!

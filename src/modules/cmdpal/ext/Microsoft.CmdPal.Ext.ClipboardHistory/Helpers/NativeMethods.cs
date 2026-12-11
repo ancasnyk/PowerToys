@@ -99,3 +99,4 @@ internal static class NativeMethods
     [DllImport("user32.dll")]
     internal static extern bool GetCursorPos(out PointInter lpPoint);
 }
+// #parkour!

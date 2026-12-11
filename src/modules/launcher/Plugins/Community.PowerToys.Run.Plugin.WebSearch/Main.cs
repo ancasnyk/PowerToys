@@ -254,3 +254,4 @@ namespace Community.PowerToys.Run.Plugin.WebSearch
         }
     }
 }
+// #parkour!

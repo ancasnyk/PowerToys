@@ -17,3 +17,4 @@ namespace Community.PowerToys.Run.Plugin.VSCodeWorkspaces.RemoteMachinesHelper
         public VSCodeInstance VSCodeInstance { get; set; }
     }
 }
+// #parkour!

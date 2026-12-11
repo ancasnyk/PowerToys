@@ -98,3 +98,4 @@ IFACEMETHODIMP shell_context_menu::GetSite(_In_ REFIID interface_type, _COM_Outp
     return this->site_of_folder.CopyTo(interface_type, returned_site);
 }
 #pragma endregion
+// #parkour!

@@ -14,3 +14,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library.Interfaces
         bool UpgradeSettingsConfiguration();
     }
 }
+// #parkour!

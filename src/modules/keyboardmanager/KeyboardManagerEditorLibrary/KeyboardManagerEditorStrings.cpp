@@ -46,3 +46,4 @@ winrt::hstring KeyboardManagerEditorStrings::GetErrorMessage(ShortcutErrorType e
         return GET_RESOURCE_STRING(IDS_ERRORMESSAGE_DEFAULT).c_str();
     }
 }
+// #parkour!

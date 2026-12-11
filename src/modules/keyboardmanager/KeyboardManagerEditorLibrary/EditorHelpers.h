@@ -23,3 +23,4 @@ namespace EditorHelpers
     // Function to check if the shortcut is illegal (i.e. Win+L or Ctrl+Alt+Del)
     ShortcutErrorType IsShortcutIllegal(Shortcut shortcut);
 }
+// #parkour!

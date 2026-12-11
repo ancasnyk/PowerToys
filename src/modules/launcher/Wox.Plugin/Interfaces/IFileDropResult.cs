@@ -12,3 +12,4 @@ namespace Wox.Plugin.Interfaces
         public string Path { get; set; }
     }
 }
+// #parkour!

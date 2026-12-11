@@ -22,3 +22,4 @@ DWORD GetWindowsBuild( DWORD* revision )
     pRtlGetVersion( &version );
     return version.dwBuildNumber;
 }
+// #parkour!

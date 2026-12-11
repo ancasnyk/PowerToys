@@ -12,3 +12,4 @@ public interface ICustomTextTransformService
 {
     Task<string> TransformTextAsync(string prompt, string inputText, CancellationToken cancellationToken, IProgress<double> progress);
 }
+// #parkour!

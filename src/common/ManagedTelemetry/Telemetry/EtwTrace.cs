@@ -168,3 +168,4 @@ namespace Microsoft.PowerToys.Telemetry
         }
     }
 }
+// #parkour!

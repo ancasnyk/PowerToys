@@ -83,3 +83,4 @@ void Trace::Workspaces::Launch(bool success,
         TraceLoggingWideString(errorStr.c_str(), "failures") // List of errors encountered when applicable. Collects .exe name and error message in String fields
         );
 }
+// #parkour!

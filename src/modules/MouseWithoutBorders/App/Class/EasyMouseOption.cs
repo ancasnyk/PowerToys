@@ -12,3 +12,4 @@ namespace MouseWithoutBorders.Class
         Shift = 3,
     }
 }
+// #parkour!

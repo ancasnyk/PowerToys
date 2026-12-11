@@ -59,3 +59,4 @@ namespace ImageResizer.Views
             => Dispatcher.Invoke((Action)Close);
     }
 }
+// #parkour!

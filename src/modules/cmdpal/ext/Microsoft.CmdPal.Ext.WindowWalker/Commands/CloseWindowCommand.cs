@@ -36,3 +36,4 @@ internal sealed partial class CloseWindowCommand : InvokableCommand
         return CommandResult.Dismiss();
     }
 }
+// #parkour!

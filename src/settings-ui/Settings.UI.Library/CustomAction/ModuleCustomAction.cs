@@ -9,3 +9,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library.CustomAction
         public CustomActionDataModel ModuleAction { get; set; }
     }
 }
+// #parkour!

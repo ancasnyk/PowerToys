@@ -142,3 +142,4 @@ public static class MouseHelper
         return (y * 65535) / User32.GetSystemMetrics(SYSTEM_METRICS_INDEX.SM_CYSCREEN);
     }
 }
+// #parkour!

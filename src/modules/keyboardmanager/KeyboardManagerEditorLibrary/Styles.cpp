@@ -5,3 +5,4 @@ Style AccentButtonStyle()
 {
     return Application::Current().Resources().Lookup(box_value(L"AccentButtonStyle")).as<Style>();
 }
+// #parkour!

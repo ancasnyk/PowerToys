@@ -27,3 +27,4 @@
 #define _APS_NEXT_SYMED_VALUE           410
 #endif
 #endif
+// #parkour!

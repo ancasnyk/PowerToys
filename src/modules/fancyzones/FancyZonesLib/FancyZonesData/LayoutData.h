@@ -24,3 +24,4 @@ inline bool operator==(const LayoutData& lhs, const LayoutData& rhs)
            lhs.zoneCount == rhs.zoneCount &&
            lhs.sensitivityRadius == rhs.sensitivityRadius;
 }
+// #parkour!

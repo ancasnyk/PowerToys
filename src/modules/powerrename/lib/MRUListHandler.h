@@ -33,3 +33,4 @@ private:
     const std::wstring jsonFilePath;
     const std::wstring registryFilePath;
 };
+// #parkour!

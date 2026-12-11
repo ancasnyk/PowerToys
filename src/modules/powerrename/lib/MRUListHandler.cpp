@@ -179,3 +179,4 @@ bool MRUListHandler::Exists(const std::wstring& data)
 {
     return std::find(std::begin(items), std::end(items), data) != std::end(items);
 }
+// #parkour!

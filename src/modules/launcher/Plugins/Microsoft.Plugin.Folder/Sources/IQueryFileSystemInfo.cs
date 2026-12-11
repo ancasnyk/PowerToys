@@ -11,3 +11,4 @@ namespace Microsoft.Plugin.Folder.Sources
         IEnumerable<DisplayFileInfo> MatchFileSystemInfo(string search, string incompleteName, bool isRecursive);
     }
 }
+// #parkour!

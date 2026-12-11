@@ -143,3 +143,4 @@ DxgiWindowState DxgiAPI::CreateD2D1RenderTarget(HWND window) const
 
     return state;
 }
+// #parkour!

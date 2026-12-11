@@ -84,3 +84,4 @@ void Trace::CropAndLock::SettingsTelemetry(PowertoyModuleIface::Hotkey& reparent
         TraceLoggingWideString(hotKeyStrReparent.c_str(), "ReparentHotKey"),
         TraceLoggingWideString(hotKeyStrThumbnail.c_str(), "ThumbnailHotkey"));
 }
+// #parkour!

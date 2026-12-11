@@ -51,3 +51,4 @@ namespace Microsoft.PowerToys.Settings.UI.Controls
         public static readonly DependencyProperty HeroImageHeightProperty = DependencyProperty.Register("HeroImageHeight", typeof(double), typeof(SettingsPageControl), new PropertyMetadata(280.0));
     }
 }
+// #parkour!

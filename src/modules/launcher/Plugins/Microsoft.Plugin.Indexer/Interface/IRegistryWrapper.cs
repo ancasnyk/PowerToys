@@ -9,3 +9,4 @@ namespace Microsoft.Plugin.Indexer
         int GetHKLMRegistryValue(string registryLocation, string valueName);
     }
 }
+// #parkour!

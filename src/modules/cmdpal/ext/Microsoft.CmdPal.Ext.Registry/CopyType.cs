@@ -10,3 +10,4 @@ public enum CopyType
     ValueData,
     ValueName,
 }
+// #parkour!

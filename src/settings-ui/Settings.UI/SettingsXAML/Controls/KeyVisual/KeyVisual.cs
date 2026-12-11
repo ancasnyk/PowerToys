@@ -189,3 +189,4 @@ namespace Microsoft.PowerToys.Settings.UI.Controls
         Large,
     }
 }
+// #parkour!

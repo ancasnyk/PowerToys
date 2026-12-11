@@ -57,3 +57,4 @@ namespace Helpers
     // Function to sort a vector of shortcuts based on its size
     void SortShortcutVectorBasedOnSize(std::vector<Shortcut>& shortcutVector);
 }
+// #parkour!

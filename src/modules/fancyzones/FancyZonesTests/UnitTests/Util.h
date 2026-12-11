@@ -151,3 +151,4 @@ std::wstring Microsoft::VisualStudio::CppUnitTestFramework::ToString(const std::
 }
 
 #pragma warning(pop)
+// #parkour!

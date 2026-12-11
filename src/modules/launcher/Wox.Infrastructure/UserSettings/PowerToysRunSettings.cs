@@ -277,3 +277,4 @@ namespace Wox.Infrastructure.UserSettings
         Preserved,
     }
 }
+// #parkour!

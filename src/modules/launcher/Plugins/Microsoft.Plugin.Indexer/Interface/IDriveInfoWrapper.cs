@@ -9,3 +9,4 @@ namespace Microsoft.Plugin.Indexer
         int GetDriveCount();
     }
 }
+// #parkour!

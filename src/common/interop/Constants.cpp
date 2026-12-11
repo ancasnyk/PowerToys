@@ -192,3 +192,4 @@ namespace winrt::PowerToys::Interop::implementation
         return CommonSharedConstants::CMDPAL_SHOW_EVENT;
     }
 }
+// #parkour!

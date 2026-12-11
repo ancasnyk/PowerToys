@@ -58,3 +58,4 @@ namespace EditorConstants
     inline const long MinShortcutSize = 2; // 1 modifier key
     inline const long MaxShortcutSize = 5; // 4 modifier keys
 }
+// #parkour!

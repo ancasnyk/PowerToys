@@ -10,3 +10,4 @@ namespace Microsoft.CmdPal.UI.ViewModels.Messages;
 public record HandleCommandResultMessage(ExtensionObject<ICommandResult> Result)
 {
 }
+// #parkour!

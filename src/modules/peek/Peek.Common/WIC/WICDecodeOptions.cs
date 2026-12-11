@@ -10,3 +10,4 @@ namespace Peek.Common.WIC
         WICDecodeMetadataCacheOnLoad = 0x00000001,
     }
 }
+// #parkour!

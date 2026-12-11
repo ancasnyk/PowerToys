@@ -11,3 +11,4 @@ namespace ColorPicker.Helpers
         void ScheduleAction(Action action, int milliseconds);
     }
 }
+// #parkour!

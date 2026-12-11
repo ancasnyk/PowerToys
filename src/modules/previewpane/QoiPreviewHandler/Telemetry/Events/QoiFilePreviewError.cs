@@ -24,3 +24,4 @@ namespace Microsoft.PowerToys.PreviewHandler.Qoi.Telemetry.Events
         public PartA_PrivTags PartA_PrivTags => PartA_PrivTags.ProductAndServicePerformance;
     }
 }
+// #parkour!

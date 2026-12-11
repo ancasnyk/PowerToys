@@ -43,3 +43,4 @@ internal sealed partial class ServiceCommand : InvokableCommand
         return CommandResult.KeepOpen();
     }
 }
+// #parkour!

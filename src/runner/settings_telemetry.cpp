@@ -91,3 +91,4 @@ void settings_telemetry::init()
         }
     }).detach();
 }
+// #parkour!

@@ -54,3 +54,4 @@ public partial class Details : BaseObservable, IDetails
 
 = [];
 }
+// #parkour!

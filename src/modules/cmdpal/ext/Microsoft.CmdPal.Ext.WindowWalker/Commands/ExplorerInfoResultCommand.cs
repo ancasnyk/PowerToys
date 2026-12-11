@@ -65,3 +65,4 @@ internal sealed partial class ExplorerInfoResultCommand : InvokableCommand
         OtherUser,
     }
 }
+// #parkour!

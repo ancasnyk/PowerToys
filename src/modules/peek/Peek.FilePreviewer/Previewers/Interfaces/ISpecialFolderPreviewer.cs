@@ -10,3 +10,4 @@ public interface ISpecialFolderPreviewer : IPreviewer
 {
     public SpecialFolderPreviewData? Preview { get; }
 }
+// #parkour!

@@ -342,3 +342,4 @@ RECT Layout::GetCombinedZonesRect(const ZoneIndexSet& zones)
 
     return size;
 }
+// #parkour!

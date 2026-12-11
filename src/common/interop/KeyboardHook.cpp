@@ -97,3 +97,4 @@ namespace winrt::PowerToys::Interop::implementation
         return CallNextHookEx(NULL, nCode, wParam, lParam);
     }
 }
+// #parkour!

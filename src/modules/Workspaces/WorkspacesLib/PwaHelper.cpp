@@ -338,3 +338,4 @@ namespace Utils
         return std::wstring(appModelId.data());
     }
 }
+// #parkour!

@@ -13,3 +13,4 @@ namespace Microsoft.PowerToys.Settings.UI.Controls
         public Uri Link { get; set; }
     }
 }
+// #parkour!

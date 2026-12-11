@@ -10,3 +10,4 @@ namespace FancyZonesEditor.Models
         Vertical,
     }
 }
+// #parkour!

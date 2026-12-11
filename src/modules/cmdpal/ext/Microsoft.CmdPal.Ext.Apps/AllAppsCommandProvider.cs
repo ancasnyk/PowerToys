@@ -61,3 +61,4 @@ public partial class AllAppsCommandProvider : CommandProvider
         return null;
     }
 }
+// #parkour!

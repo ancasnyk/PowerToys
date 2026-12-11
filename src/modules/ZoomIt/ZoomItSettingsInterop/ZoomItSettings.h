@@ -18,3 +18,4 @@ namespace winrt::PowerToys::ZoomItSettingsInterop::factory_implementation
     {
     };
 }
+// #parkour!

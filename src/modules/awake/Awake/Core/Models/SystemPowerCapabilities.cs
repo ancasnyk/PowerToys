@@ -111,3 +111,4 @@ namespace Awake.Core.Models
         public SystemPowerState DefaultLowLatencyWake;
     }
 }
+// #parkour!

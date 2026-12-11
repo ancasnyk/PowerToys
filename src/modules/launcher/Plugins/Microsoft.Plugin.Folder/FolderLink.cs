@@ -19,3 +19,4 @@ namespace Microsoft.Plugin.Folder
            + " (" + System.IO.Path.GetDirectoryName(Path) + ")";
     }
 }
+// #parkour!

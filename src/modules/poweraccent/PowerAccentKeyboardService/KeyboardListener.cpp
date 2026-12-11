@@ -317,3 +317,4 @@ namespace winrt::PowerToys::PowerAccentKeyboardService::implementation
         return CallNextHookEx(NULL, nCode, wParam, lParam);
     }
 }
+// #parkour!

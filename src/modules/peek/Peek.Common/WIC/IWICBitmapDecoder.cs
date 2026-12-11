@@ -19,3 +19,4 @@ namespace Peek.Common.WIC
         IWICBitmapFrameDecode GetFrame([In] int index);
     }
 }
+// #parkour!

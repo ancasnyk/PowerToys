@@ -10,3 +10,4 @@ public enum PreviewType
     Compact = 1,
     Bezelled = 2,
 }
+// #parkour!

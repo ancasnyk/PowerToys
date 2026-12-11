@@ -10,3 +10,4 @@ public class PasteActionException(string message, Exception innerException, stri
 {
     public string AIServiceMessage { get; } = aiServiceMessage;
 }
+// #parkour!

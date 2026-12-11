@@ -16,3 +16,4 @@ namespace MouseWithoutBorders.Form.Settings
         }
     }
 }
+// #parkour!

@@ -485,3 +485,4 @@ class {{module.Name}} {
         """;
     }
 }
+// #parkour!

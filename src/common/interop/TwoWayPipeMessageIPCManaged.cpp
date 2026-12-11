@@ -35,3 +35,4 @@ namespace winrt::PowerToys::Interop::implementation
         delete _pipe;
     }
 }
+// #parkour!

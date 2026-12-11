@@ -24,3 +24,4 @@ internal static partial class User32
     internal static partial BOOL GetCursorPos(
         LPPOINT lpPoint);
 }
+// #parkour!

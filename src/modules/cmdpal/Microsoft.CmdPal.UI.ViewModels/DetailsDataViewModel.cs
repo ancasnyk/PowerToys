@@ -10,3 +10,4 @@ namespace Microsoft.CmdPal.UI.ViewModels;
 public abstract partial class DetailsDataViewModel(IPageContext context) : ExtensionObjectViewModel(context)
 {
 }
+// #parkour!

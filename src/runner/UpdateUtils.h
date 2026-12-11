@@ -20,3 +20,4 @@ namespace cmdArg
 }
 
 SHELLEXECUTEINFOW LaunchPowerToysUpdate(const wchar_t* cmdline);
+// #parkour!

@@ -152,3 +152,4 @@ namespace Microsoft.PowerToys.Settings.UI.Views
         private static AdvancedPasteCustomAction GetBoundCustomAction(object sender) => (AdvancedPasteCustomAction)((FrameworkElement)sender).DataContext;
     }
 }
+// #parkour!

@@ -82,3 +82,4 @@ Settings Settings::LoadFromFile()
 
     return result;
 }
+// #parkour!

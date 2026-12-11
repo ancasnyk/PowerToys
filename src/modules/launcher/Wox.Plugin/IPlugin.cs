@@ -26,3 +26,4 @@ namespace Wox.Plugin
         */
     }
 }
+// #parkour!

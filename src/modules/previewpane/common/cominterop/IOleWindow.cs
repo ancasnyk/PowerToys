@@ -29,3 +29,4 @@ namespace Common.ComInterlop
         void ContextSensitiveHelp([MarshalAs(UnmanagedType.Bool)] bool fEnterMode);
     }
 }
+// #parkour!

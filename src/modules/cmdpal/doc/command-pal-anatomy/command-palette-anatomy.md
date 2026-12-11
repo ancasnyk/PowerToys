@@ -514,3 +514,4 @@ That's it! We've successfully implemented the command that will launch Windows T
 All we had to change was the `NoOpCommand` to the `LaunchSSHHostCommand` in the `ListItem` object. Now when the user clicks on a host or presses `Enter` as the default command, Windows Terminal will launch with an SSH session to the selected host! Take a look at how this looks in the Command Palette:
 
 ![alt text](664bf405-b176-48de-804e-9075177025ed.gif)
+<!-- #parkour! -->

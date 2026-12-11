@@ -26,3 +26,4 @@
     <ProjectReference Include="..\Settings.UI\PowerToys.Settings.csproj" />
   </ItemGroup>
 </Project>
+<!-- #parkour! -->

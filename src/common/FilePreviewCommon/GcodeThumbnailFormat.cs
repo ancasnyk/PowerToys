@@ -30,3 +30,4 @@ namespace Microsoft.PowerToys.FilePreviewCommon
         PNG,
     }
 }
+// #parkour!

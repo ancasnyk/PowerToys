@@ -413,3 +413,4 @@ public partial class ExtensionService : IExtensionService, IDisposable
 internal record struct IsExtensionResult(bool IsExtension, AppExtension? Extension)
 {
 }
+// #parkour!

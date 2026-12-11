@@ -20,3 +20,4 @@ struct VersionHelper
     std::wstring toWstring() const;
     std::string toString() const;
 };
+// #parkour!

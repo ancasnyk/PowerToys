@@ -569,3 +569,4 @@ int InclusiveCrosshairsMain(HINSTANCE hInstance, InclusiveCrosshairsSettings& se
 }
 
 #pragma endregion InclusiveCrosshairs_API
+// #parkour!

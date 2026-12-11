@@ -27,3 +27,4 @@ namespace Microsoft.PowerToys.Settings.UI.Helpers
         public string ReleaseNotes { get; set; }
     }
 }
+// #parkour!

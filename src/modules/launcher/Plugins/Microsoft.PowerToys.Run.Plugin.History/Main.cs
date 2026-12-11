@@ -252,3 +252,4 @@ namespace Microsoft.PowerToys.Run.Plugin.History
         }
     }
 }
+// #parkour!

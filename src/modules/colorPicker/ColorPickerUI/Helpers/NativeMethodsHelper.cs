@@ -32,3 +32,4 @@ namespace ColorPicker.Helpers
         internal static extern bool GetCursorPos(out POINT lpPoint);
     }
 }
+// #parkour!

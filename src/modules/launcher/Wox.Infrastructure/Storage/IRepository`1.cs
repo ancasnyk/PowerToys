@@ -19,3 +19,4 @@ namespace Wox.Infrastructure.Storage
         bool Any();
     }
 }
+// #parkour!

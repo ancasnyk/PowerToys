@@ -14,3 +14,4 @@ namespace ImageResizer.Utilities
             => Math.Min(Math.Max(value, min), max);
     }
 }
+// #parkour!

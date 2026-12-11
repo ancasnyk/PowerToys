@@ -20,3 +20,4 @@ namespace notifications
         void ReadSettings();
     };
 }
+// #parkour!

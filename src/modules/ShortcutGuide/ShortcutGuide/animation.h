@@ -32,3 +32,4 @@ private:
     std::chrono::high_resolution_clock::time_point start;
     double start_value, end_value, duration;
 };
+// #parkour!

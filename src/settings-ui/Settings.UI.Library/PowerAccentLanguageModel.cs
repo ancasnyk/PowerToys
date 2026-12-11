@@ -9,3 +9,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
         public string Language { get; set; }
     }
 }
+// #parkour!

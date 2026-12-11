@@ -107,3 +107,4 @@ namespace ImageResizer.Models
         }
     }
 }
+// #parkour!

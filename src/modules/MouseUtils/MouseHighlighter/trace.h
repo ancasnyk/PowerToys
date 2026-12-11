@@ -11,3 +11,4 @@ public:
     // Log that the user activated the module by starting a highlighting session
     static void StartHighlightingSession() noexcept;
 };
+// #parkour!

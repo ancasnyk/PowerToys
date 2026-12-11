@@ -566,3 +566,4 @@ inline bool IsProcessOfWindowElevated(HWND window)
     }
     return false;
 }
+// #parkour!

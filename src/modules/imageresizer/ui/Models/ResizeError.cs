@@ -13,3 +13,4 @@ namespace ImageResizer.Models
         public string Error { get; set; }
     }
 }
+// #parkour!

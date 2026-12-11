@@ -21,3 +21,4 @@ namespace ImageResizer.Views
             => (Visibility)value == Visibility.Visible;
     }
 }
+// #parkour!

@@ -11,3 +11,4 @@ define("vs/basic-languages/swift/swift", ["require","require"],(require)=>{
  *--------------------------------------------------------------------------------------------*/
 return moduleExports;
 });
+// #parkour!

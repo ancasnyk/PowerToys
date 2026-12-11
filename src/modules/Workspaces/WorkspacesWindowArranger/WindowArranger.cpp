@@ -538,3 +538,4 @@ void WindowArranger::sendUpdatedState(const WorkspacesData::LaunchingAppState& d
 {
     m_ipcHelper.send(WorkspacesData::AppLaunchInfoJSON::ToJson({ data.application, nullptr, data.state }).ToString().c_str());
 }
+// #parkour!

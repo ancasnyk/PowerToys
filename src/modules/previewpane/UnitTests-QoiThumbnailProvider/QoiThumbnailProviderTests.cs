@@ -59,3 +59,4 @@ namespace QoiThumbnailProviderUnitTests
         }
     }
 }
+// #parkour!

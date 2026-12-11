@@ -40,3 +40,4 @@ private:
     void start_named_pipe_server(HANDLE token);
     void consume_input_queue_thread();
 };
+// #parkour!

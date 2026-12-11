@@ -114,3 +114,4 @@ internal static partial class QueryHelper
         return registryKey;
     }
 }
+// #parkour!

@@ -188,3 +188,4 @@ intptr_t FancyZonesApp::HandleKeyboardHookEvent(LowlevelKeyboardEvent* data) noe
 {
     return m_app.as<IFancyZonesCallback>()->OnKeyDown(data->lParam);
 }
+// #parkour!

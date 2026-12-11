@@ -5,3 +5,4 @@
 #include <keyboardmanager/common/MappingConfiguration.h>
 
 extern "C" __declspec(dllexport) bool CheckIfRemappingsAreValid();
+// #parkour!

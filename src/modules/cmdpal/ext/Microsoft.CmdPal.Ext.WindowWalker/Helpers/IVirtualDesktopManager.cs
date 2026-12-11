@@ -26,3 +26,4 @@ internal interface IVirtualDesktopManager
     [PreserveSig]
     int MoveWindowToDesktop([In] IntPtr hTopLevelWindow, [MarshalAs(UnmanagedType.LPStruct)][In] Guid desktop);
 }
+// #parkour!

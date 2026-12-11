@@ -28,3 +28,4 @@ namespace Wox.Plugin
 
     public delegate void ResultUpdatedEventHandler(IResultUpdated sender, ResultUpdatedEventArgs e);
 }
+// #parkour!

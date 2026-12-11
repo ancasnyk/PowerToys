@@ -49,3 +49,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
         public override string ToString() => JsonSerializer.Serialize(this);
     }
 }
+// #parkour!

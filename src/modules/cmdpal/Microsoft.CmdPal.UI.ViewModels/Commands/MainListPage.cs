@@ -281,3 +281,4 @@ public partial class MainListPage : DynamicListPage,
 
     private void HotReloadSettings(SettingsModel settings) => ShowDetails = settings.ShowAppDetails;
 }
+// #parkour!

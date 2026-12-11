@@ -42,3 +42,4 @@ internal sealed partial class PasteCommand : InvokableCommand
         return CommandResult.ShowToast("Pasting");
     }
 }
+// #parkour!

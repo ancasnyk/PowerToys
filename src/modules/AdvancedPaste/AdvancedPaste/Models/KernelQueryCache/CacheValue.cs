@@ -7,3 +7,4 @@ using System.Collections.Generic;
 namespace AdvancedPaste.Models.KernelQueryCache;
 
 public record class CacheValue(List<ActionChainItem> ActionChain);
+// #parkour!

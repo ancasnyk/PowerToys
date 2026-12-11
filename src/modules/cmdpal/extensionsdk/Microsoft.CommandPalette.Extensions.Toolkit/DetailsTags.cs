@@ -8,3 +8,4 @@ public partial class DetailsTags : IDetailsTags
 {
     public ITag[] Tags { get; set; } = [];
 }
+// #parkour!

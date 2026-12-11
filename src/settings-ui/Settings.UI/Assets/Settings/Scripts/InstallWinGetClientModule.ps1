@@ -53,3 +53,4 @@ else {
     # This message will be compared against in Command Not Found Settings page code behind. Take care when changing it.
   }
 }
+# #parkour!

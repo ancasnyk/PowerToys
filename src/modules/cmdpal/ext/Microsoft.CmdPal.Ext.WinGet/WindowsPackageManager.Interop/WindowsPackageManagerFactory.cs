@@ -57,3 +57,4 @@ public abstract class WindowsPackageManagerFactory
         return CreateInstance<T>(clsid, iid);
     }
 }
+// #parkour!

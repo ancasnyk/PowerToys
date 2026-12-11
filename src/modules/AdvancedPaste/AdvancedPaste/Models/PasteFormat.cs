@@ -67,3 +67,4 @@ public sealed class PasteFormat
 
     public bool SupportsClipboardFormats(ClipboardFormat clipboardFormats) => SupportsClipboardFormats(Format, clipboardFormats);
 }
+// #parkour!

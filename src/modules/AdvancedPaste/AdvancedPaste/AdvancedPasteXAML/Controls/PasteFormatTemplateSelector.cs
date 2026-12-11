@@ -27,3 +27,4 @@ public sealed partial class PasteFormatTemplateSelector : DataTemplateSelector
         return isEnabled ? ItemTemplate : ItemTemplateDisabled;
     }
 }
+// #parkour!

@@ -59,3 +59,4 @@ NTSTATUS Ntdll::NtQueryObject(
 {
     return m_NtQueryObject(ObjectHandle, ObjectInformationClass, ObjectInformation, ObjectInformationLength, ReturnLength);
 }
+// #parkour!

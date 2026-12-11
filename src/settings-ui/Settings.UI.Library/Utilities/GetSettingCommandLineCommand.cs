@@ -77,3 +77,4 @@ public sealed class GetSettingCommandLineCommand
         return JsonSerializer.Serialize(modulesSettings, _serializerOptions);
     }
 }
+// #parkour!

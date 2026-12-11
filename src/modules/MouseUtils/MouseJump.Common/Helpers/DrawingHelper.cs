@@ -248,3 +248,4 @@ public static class DrawingHelper
         return backgroundBrush;
     }
 }
+// #parkour!

@@ -9,3 +9,4 @@ namespace Microsoft.Plugin.Uri
         public bool ShowBrowserIcon { get; set; } = true;
     }
 }
+// #parkour!

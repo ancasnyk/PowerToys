@@ -8,3 +8,4 @@ namespace Microsoft.Terminal.UI
         Boolean OnDirectKeyEvent(UInt32 vkey, UInt8 scanCode, Boolean down);
     }
 }
+// #parkour!

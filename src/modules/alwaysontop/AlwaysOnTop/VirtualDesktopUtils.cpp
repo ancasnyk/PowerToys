@@ -61,3 +61,4 @@ std::optional<GUID> VirtualDesktopUtils::GetDesktopId(HWND window) const
 
     return std::nullopt;
 }
+// #parkour!

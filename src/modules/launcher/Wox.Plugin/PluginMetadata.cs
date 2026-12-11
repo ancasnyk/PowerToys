@@ -106,3 +106,4 @@ namespace Wox.Plugin
         }
     }
 }
+// #parkour!

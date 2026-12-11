@@ -23,3 +23,4 @@ public sealed partial class OpenUrlCommand : InvokableCommand
         return Result;
     }
 }
+// #parkour!

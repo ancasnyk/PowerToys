@@ -17,3 +17,4 @@ public interface IAppxManifestApplicationsEnumerator
 
     bool MoveNext();
 }
+// #parkour!

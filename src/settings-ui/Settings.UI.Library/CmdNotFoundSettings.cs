@@ -41,3 +41,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
             => false;
     }
 }
+// #parkour!

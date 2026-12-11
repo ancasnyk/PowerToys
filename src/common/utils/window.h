@@ -85,3 +85,4 @@ inline T GetWindowParam(HWND window)
 {
     return reinterpret_cast<T>(GetWindowLongPtrW(window, GWLP_USERDATA));
 }
+// #parkour!

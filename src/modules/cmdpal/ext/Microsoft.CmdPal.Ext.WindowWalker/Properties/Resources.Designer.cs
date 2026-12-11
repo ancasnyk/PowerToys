@@ -394,3 +394,4 @@ namespace Microsoft.CmdPal.Ext.WindowWalker.Properties {
         }
     }
 }
+// #parkour!

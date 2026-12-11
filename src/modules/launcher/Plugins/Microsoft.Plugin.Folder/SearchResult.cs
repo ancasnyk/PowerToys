@@ -13,3 +13,4 @@ namespace Microsoft.Plugin.Folder
         public ResultType Type { get; set; }
     }
 }
+// #parkour!

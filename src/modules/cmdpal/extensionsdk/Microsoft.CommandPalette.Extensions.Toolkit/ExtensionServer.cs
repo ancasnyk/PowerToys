@@ -99,3 +99,4 @@ public sealed partial class ExtensionServer : IDisposable
         public static extern int CoRevokeClassObject(int register);
     }
 }
+// #parkour!

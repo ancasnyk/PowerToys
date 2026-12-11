@@ -67,3 +67,4 @@ internal static class JsonSettingsListHelper
         return settings ?? new Classes.WindowsSettings();
     }
 }
+// #parkour!

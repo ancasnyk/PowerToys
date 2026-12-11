@@ -8,3 +8,4 @@ namespace BackgroundActivator
         void Run(Windows.ApplicationModel.Background.IBackgroundTaskInstance taskInstance);
     }
 }
+// #parkour!

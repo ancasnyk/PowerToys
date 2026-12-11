@@ -19,3 +19,4 @@ internal struct DBPROP
     public PROPVARIANT vValue;
 #pragma warning restore SA1307 // Accessible fields should begin with upper-case letter
 }
+// #parkour!

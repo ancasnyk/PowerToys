@@ -42,3 +42,4 @@ public:
     bool m_closeUIWindowAfterRenaming = false;
     long m_refCount = 0;
 };
+// #parkour!

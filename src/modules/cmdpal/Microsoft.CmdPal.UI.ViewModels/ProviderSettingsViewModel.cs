@@ -167,3 +167,4 @@ public partial class ProviderSettingsViewModel(
         OnPropertyChanged(nameof(TopLevelCommands));
     }
 }
+// #parkour!

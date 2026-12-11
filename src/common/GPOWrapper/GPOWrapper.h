@@ -75,3 +75,4 @@ namespace winrt::PowerToys::GPOWrapper::factory_implementation
     {
     };
 }
+// #parkour!

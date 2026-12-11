@@ -116,3 +116,4 @@ internal sealed class GlobalKeyboardHook : IDisposable
         return fEatKeyStroke ? (IntPtr)1 : CallNextHookEx(IntPtr.Zero, nCode, wParam, lParam);
     }
 }
+// #parkour!

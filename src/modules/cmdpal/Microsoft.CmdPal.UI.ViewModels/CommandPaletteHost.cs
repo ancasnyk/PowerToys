@@ -190,3 +190,4 @@ public sealed partial class CommandPaletteHost : IExtensionHost
         this.ProcessLogMessage(new LogMessage(message));
     }
 }
+// #parkour!

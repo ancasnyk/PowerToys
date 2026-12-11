@@ -16,3 +16,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library.Enumerations
         OpenOnlyColorPicker,
     }
 }
+// #parkour!

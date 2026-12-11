@@ -10,3 +10,4 @@ using namespace Windows::UI::Xaml;
 namespace winrt::PowerRenameUI::implementation
 {
 }
+// #parkour!

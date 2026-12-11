@@ -189,3 +189,4 @@
     <Move SourceFiles="$(OutDir)\Microsoft.UI.Xaml.pri" DestinationFiles="$(OutDir)\resources.pri" />
   </Target>
 </Project>
+<!-- #parkour! -->

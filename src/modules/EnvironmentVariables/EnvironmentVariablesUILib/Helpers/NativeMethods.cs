@@ -52,3 +52,4 @@ namespace EnvironmentVariablesUILib.Helpers.Win32
         }
     }
 }
+// #parkour!

@@ -133,3 +133,4 @@ internal static class ClipboardHelper
         _ = NativeMethods.SendInput(1, inputs, NativeMethods.INPUT.Size);
     }
 }
+// #parkour!

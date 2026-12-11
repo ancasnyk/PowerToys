@@ -22,3 +22,4 @@ enum class ShortcutErrorType
     ShortcutMaxShortcutSizeOneActionKey,
     ShortcutDisableAsActionKey
 };
+// #parkour!

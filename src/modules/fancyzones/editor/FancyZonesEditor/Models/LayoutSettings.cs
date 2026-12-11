@@ -22,3 +22,4 @@ namespace FancyZonesEditor
         public int SensitivityRadius { get; set; } = LayoutDefaultSettings.DefaultSensitivityRadius;
     }
 }
+// #parkour!

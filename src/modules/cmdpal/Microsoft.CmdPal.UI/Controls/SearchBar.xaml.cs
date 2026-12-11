@@ -295,3 +295,4 @@ public sealed partial class SearchBar : UserControl,
 
     public void Receive(FocusSearchBoxMessage message) => FilterBox.Focus(Microsoft.UI.Xaml.FocusState.Programmatic);
 }
+// #parkour!

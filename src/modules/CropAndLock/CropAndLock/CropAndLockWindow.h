@@ -8,3 +8,4 @@ struct CropAndLockWindow
 	virtual void CropAndLock(HWND windowToCrop, RECT cropRect) = 0;
 	virtual void OnClosed(std::function<void(HWND)> callback) = 0;
 };
+// #parkour!

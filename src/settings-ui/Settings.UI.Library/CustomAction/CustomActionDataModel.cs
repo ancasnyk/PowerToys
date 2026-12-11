@@ -15,3 +15,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library.CustomAction
         public string Value { get; set; }
     }
 }
+// #parkour!

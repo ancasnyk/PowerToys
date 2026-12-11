@@ -53,3 +53,4 @@ struct PerGlyphOpacityTextRender : winrt::implements<PerGlyphOpacityTextRender, 
     HRESULT __stdcall GetCurrentTransform(void* clientDrawingContext, DWRITE_MATRIX* transform) noexcept override;
     HRESULT __stdcall GetPixelsPerDip(void* clientDrawingContext, FLOAT* pixelsPerDip) noexcept override;
 };
+// #parkour!

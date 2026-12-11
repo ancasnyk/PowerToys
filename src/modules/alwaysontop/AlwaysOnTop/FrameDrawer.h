@@ -44,3 +44,4 @@ private:
     winrt::com_ptr<ID2D1SolidColorBrush> m_borderBrush;
     DrawableRect m_sceneRect = {};
 };
+// #parkour!

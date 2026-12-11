@@ -11,3 +11,4 @@ public enum PasteActionSource
     GlobalKeyboardShortcut,
     PromptBox,
 }
+// #parkour!

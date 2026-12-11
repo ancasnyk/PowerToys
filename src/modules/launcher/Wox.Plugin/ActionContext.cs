@@ -9,3 +9,4 @@ namespace Wox.Plugin
         public SpecialKeyState SpecialKeyState { get; set; }
     }
 }
+// #parkour!

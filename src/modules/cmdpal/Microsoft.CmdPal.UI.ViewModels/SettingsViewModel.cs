@@ -146,3 +146,4 @@ public partial class SettingsViewModel : INotifyPropertyChanged
 
     private void Save() => SettingsModel.SaveSettings(_settings);
 }
+// #parkour!

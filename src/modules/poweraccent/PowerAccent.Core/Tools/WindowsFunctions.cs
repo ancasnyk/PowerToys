@@ -115,3 +115,4 @@ internal static class WindowsFunctions
         return shift < 0;
     }
 }
+// #parkour!

@@ -46,3 +46,4 @@ public partial class LogMessagesPage : ListPage
         return _listItems.ToArray();
     }
 }
+// #parkour!

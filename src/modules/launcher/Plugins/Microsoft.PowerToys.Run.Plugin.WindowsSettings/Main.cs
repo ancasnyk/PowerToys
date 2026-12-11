@@ -242,3 +242,4 @@ namespace Microsoft.PowerToys.Run.Plugin.WindowsSettings
         }
     }
 }
+// #parkour!

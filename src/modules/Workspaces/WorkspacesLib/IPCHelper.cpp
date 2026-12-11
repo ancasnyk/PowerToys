@@ -40,3 +40,4 @@ void IPCHelper::receive(const std::wstring& msg)
         callback(msg);
     }
 }
+// #parkour!

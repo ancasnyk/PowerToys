@@ -56,3 +56,4 @@ private:
 	wil::unique_hcursor m_standardCursor;
 	wil::unique_hcursor m_crosshairCursor;
 };
+// #parkour!

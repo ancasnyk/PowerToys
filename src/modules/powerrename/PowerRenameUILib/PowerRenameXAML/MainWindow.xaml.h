@@ -179,3 +179,4 @@ namespace winrt::PowerRenameUI::factory_implementation
     {
     };
 }
+// #parkour!

@@ -300,3 +300,4 @@ inline std::vector<registry::ChangeSet> getAllModulesChangeSets(const std::wstri
              getRegistryPreviewChangeSet(installationDir, PER_USER),
              getRegistryPreviewSetDefaultAppChangeSet(installationDir, PER_USER) };
 }
+// #parkour!

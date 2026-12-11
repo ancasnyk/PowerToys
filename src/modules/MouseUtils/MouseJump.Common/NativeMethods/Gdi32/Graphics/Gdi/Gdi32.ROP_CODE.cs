@@ -35,3 +35,4 @@ internal static partial class Gdi32
         WHITENESS = 0x00FF0062,
     }
 }
+// #parkour!

@@ -122,3 +122,4 @@ namespace ImageResizer.Models
             => new ResizeOperation(file, DestinationDirectory, Settings.Default).Execute();
     }
 }
+// #parkour!

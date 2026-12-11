@@ -23,3 +23,4 @@ public partial class OpenSettingsCommand : InvokableCommand
         return CommandResult.KeepOpen();
     }
 }
+// #parkour!

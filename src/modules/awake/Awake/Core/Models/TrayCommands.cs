@@ -14,3 +14,4 @@ namespace Awake.Core.Models
         TC_TIME = Native.Constants.WM_USER + 0x65,
     }
 }
+// #parkour!

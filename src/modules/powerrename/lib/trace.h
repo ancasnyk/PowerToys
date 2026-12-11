@@ -16,3 +16,4 @@ public:
       _In_ PCWSTR extensionList) noexcept;
   static void SettingsChanged() noexcept;
 };
+// #parkour!

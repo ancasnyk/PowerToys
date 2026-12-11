@@ -10,3 +10,4 @@ public:
     static void BoundsToolActivated() noexcept;
     static void MeasureToolActivated() noexcept;
 };
+// #parkour!

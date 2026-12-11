@@ -93,3 +93,4 @@ public class AllAppsSettings : JsonSettingsManager
         Settings.SettingsChanged += (s, a) => this.SaveSettings();
     }
 }
+// #parkour!

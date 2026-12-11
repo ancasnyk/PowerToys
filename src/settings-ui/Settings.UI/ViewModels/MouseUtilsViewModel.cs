@@ -937,3 +937,4 @@ namespace Microsoft.PowerToys.Settings.UI.ViewModels
         private bool _isAnimationEnabledBySystem;
     }
 }
+// #parkour!

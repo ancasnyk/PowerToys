@@ -36,3 +36,4 @@ public abstract partial class ContentPage : Page, IContentPage
         }
     }
 }
+// #parkour!

@@ -18,3 +18,4 @@ namespace Wox.Plugin
         IEnumerable<PluginAdditionalOption> AdditionalOptions { get; }
     }
 }
+// #parkour!

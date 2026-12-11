@@ -13,3 +13,4 @@ namespace PowerLauncher.Storage
         public string PluginID { get; set; }
     }
 }
+// #parkour!

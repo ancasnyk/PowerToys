@@ -945,3 +945,4 @@ void D2DOverlayWindow::render(ID2D1DeviceContext5* d2d_device_context)
         }
     }
 }
+// #parkour!

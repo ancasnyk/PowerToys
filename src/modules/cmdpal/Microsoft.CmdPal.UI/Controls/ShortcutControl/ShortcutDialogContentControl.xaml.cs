@@ -39,3 +39,4 @@ public sealed partial class ShortcutDialogContentControl : UserControl
 
     public static readonly DependencyProperty IsWarningAltGrProperty = DependencyProperty.Register("IsWarningAltGr", typeof(bool), typeof(ShortcutDialogContentControl), new PropertyMetadata(false));
 }
+// #parkour!

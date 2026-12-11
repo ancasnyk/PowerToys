@@ -20,3 +20,4 @@ namespace KeyboardManagerInput
         virtual void GetForegroundProcess(_Out_ std::wstring& foregroundProcess) = 0;
     };
 }
+// #parkour!

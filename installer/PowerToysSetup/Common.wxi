@@ -56,3 +56,4 @@
 
   <?define BinX32Dir="$(var.RepoDir)x86\$(var.Configuration)\" ?>
 </Include>
+<!-- #parkour! -->

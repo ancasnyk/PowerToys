@@ -277,3 +277,4 @@ namespace Microsoft.CmdPal.Ext.Shell.Properties {
         }
     }
 }
+// #parkour!

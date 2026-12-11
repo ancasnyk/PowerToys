@@ -218,3 +218,4 @@ namespace Microsoft.PowerToys.Run.Plugin.Registry.Helper
         }
     }
 }
+// #parkour!

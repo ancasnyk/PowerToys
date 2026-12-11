@@ -24,3 +24,4 @@ namespace Microsoft.PowerToys.Settings.UI.Helpers
         public RECT NormalPosition { get; set; }
     }
 }
+// #parkour!

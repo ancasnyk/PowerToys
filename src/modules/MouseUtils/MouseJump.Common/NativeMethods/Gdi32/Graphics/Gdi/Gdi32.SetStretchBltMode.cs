@@ -26,3 +26,4 @@ internal static partial class Gdi32
         HDC hdc,
         STRETCH_BLT_MODE mode);
 }
+// #parkour!

@@ -49,3 +49,4 @@ namespace robmikh::common::desktop
         return static_cast<int>(msg.wParam);
     }
 }
+// #parkour!

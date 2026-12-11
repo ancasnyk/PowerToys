@@ -108,3 +108,4 @@ size_t LayoutHotkeys::GetHotkeysCount() const noexcept
 {
     return m_hotkeyMap.size();
 }
+// #parkour!

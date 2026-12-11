@@ -302,3 +302,4 @@ STDAPI DllGetClassObject(_In_ REFCLSID rclsid, _In_ REFIID riid, _COM_Outptr_ vo
 {
     return Module<InProc>::GetModule().GetClassObject(rclsid, riid, instance);
 }
+// #parkour!

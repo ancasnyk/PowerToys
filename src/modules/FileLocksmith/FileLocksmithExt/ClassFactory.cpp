@@ -78,3 +78,4 @@ IFACEMETHODIMP ClassFactory::LockServer(BOOL fLock)
 
     return S_OK;
 }
+// #parkour!

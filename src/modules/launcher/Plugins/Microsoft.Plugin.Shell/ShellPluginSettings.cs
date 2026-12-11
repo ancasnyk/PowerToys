@@ -47,3 +47,4 @@ namespace Microsoft.Plugin.Shell
         PowerShellSeven = 6,
     }
 }
+// #parkour!

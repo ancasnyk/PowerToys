@@ -76,3 +76,4 @@
     <ProjectReference Include="..\MeasureToolCore\PowerToys.MeasureToolCore.vcxproj" />
   </ItemGroup>
 </Project>
+<!-- #parkour! -->

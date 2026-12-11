@@ -81,3 +81,4 @@ else
   Write-Host "Module was successfully registered in the profile file."
   # This message will be compared against in Command Not Found Settings page code behind. Take care when changing it.
 }
+# #parkour!

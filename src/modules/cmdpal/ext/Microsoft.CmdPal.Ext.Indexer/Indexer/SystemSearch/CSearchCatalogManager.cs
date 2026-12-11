@@ -16,3 +16,4 @@ namespace Microsoft.CmdPal.Ext.Indexer.Indexer.SystemSearch;
 public interface CSearchCatalogManager : ISearchCatalogManager
 {
 }
+// #parkour!

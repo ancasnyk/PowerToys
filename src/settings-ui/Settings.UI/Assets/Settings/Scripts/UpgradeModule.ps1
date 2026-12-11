@@ -27,3 +27,4 @@ if ((-not [string]::IsNullOrEmpty($profileContent)) -and ($profileContent.Contai
     Set-Content -Path $PROFILE -Value $profileContent
   }
 }
+# #parkour!

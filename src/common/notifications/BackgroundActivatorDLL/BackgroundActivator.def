@@ -4,3 +4,4 @@ DllGetActivationFactory = WINRT_GetActivationFactory    PRIVATE
 DllRegisterServer                                       PRIVATE
 DllUnregisterServer                                     PRIVATE
 dispatch_to_background_handler                          PRIVATE
+; #parkour!

@@ -331,3 +331,4 @@ namespace Microsoft.CmdPal.Ext.WindowsServices.Properties {
         }
     }
 }
+// #parkour!

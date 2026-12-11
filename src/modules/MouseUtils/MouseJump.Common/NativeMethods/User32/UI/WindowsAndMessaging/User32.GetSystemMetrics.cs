@@ -24,3 +24,4 @@ internal static partial class User32
     internal static partial int GetSystemMetrics(
         SYSTEM_METRICS_INDEX smIndex);
 }
+// #parkour!

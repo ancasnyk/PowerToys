@@ -29,3 +29,4 @@ public partial class DetailsLink : IDetailsLink
         Text = text;
     }
 }
+// #parkour!

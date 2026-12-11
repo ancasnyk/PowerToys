@@ -205,3 +205,4 @@ namespace Microsoft.PowerToys.Run.Plugin.PowerToys.Properties {
         }
     }
 }
+// #parkour!

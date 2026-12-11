@@ -404,3 +404,4 @@ std::thread StartCapturingThread(DxgiAPI* dxgiAPI,
         captureState->StopCapture();
     });
 }
+// #parkour!

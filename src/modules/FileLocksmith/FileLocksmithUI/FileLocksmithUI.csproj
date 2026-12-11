@@ -88,3 +88,4 @@
     <ProjectReference Include="..\FileLocksmithLibInterop\FileLocksmithLibInterop.vcxproj" />
   </ItemGroup>
 </Project>
+<!-- #parkour! -->

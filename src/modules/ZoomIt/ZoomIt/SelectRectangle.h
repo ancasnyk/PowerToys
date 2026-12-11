@@ -42,3 +42,4 @@ private:
     void ShowSelected();
     LRESULT WindowProc( HWND window, UINT message, WPARAM wordParam, LPARAM longParam );
 };
+// #parkour!

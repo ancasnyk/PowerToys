@@ -16,3 +16,4 @@ public struct DBPROPSET
     public Guid guidPropertySet;   // GUID of the property set
 #pragma warning restore SA1307 // Accessible fields should begin with upper-case letter
 }
+// #parkour!

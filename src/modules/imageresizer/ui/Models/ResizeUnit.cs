@@ -15,3 +15,4 @@ namespace ImageResizer.Models
         Pixel,
     }
 }
+// #parkour!

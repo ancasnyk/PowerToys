@@ -12,3 +12,4 @@ public class ExtensionObject<T>(T? value) // where T : IInspectable
 
     public override int GetHashCode() => Unsafe?.GetHashCode() ?? base.GetHashCode();
 }
+// #parkour!

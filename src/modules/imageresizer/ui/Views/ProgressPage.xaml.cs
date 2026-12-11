@@ -14,3 +14,4 @@ namespace ImageResizer.Views
             => InitializeComponent();
     }
 }
+// #parkour!

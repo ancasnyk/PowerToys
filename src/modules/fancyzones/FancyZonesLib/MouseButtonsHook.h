@@ -15,3 +15,4 @@ private:
     static std::function<void()> secondaryClickCallback;
     static LRESULT CALLBACK MouseButtonsProc(int, WPARAM, LPARAM);
 };
+// #parkour!

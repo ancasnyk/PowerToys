@@ -16,3 +16,4 @@ public:
     static void Trace::SettingsTelemetry(PowertoyModuleIface::Hotkey& hotkey) noexcept;
 
 };
+// #parkour!

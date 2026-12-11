@@ -43,3 +43,4 @@ namespace AdvancedPaste.Helpers
         public string ToJsonString() => JsonSerializer.Serialize(this, SourceGenerationContext.Default.AIServiceFormatEvent);
     }
 }
+// #parkour!

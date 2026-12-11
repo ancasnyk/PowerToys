@@ -52,3 +52,4 @@ It's to have you spending **less**. Get what you need done, then go live life.
 Command Palette is here to get what you need, and get out. How fast we can help
 the user get to what they need and get back to were doing - that's the metric
 we're optimizing for here.
+<!-- #parkour! -->

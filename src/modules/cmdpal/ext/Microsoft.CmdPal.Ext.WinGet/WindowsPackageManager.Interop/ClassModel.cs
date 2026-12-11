@@ -45,3 +45,4 @@ internal sealed class ClassModel
     /// <returns>IID.</returns>
     public Guid GetIid() => InterfaceType.GUID;
 }
+// #parkour!

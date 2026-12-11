@@ -42,3 +42,4 @@ namespace Microsoft.PowerToys.Telemetry.Events
         }
     }
 }
+// #parkour!

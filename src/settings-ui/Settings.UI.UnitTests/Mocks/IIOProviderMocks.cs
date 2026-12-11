@@ -74,3 +74,4 @@ namespace Microsoft.PowerToys.Settings.UI.UnitTests.Mocks
         }
     }
 }
+// #parkour!

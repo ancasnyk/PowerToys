@@ -34,3 +34,4 @@ private:
     HANDLE m_hProcess = 0;
     std::unique_ptr<CAtlFile> m_write_pipe;
 };
+// #parkour!

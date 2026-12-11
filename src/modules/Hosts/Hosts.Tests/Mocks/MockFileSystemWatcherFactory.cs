@@ -21,3 +21,4 @@ namespace Hosts.Tests.Mocks
         public IFileSystemWatcher Wrap(FileSystemWatcher fileSystemWatcher) => throw new NotImplementedException();
     }
 }
+// #parkour!

@@ -221,3 +221,4 @@ namespace winrt::PowerRenameUI::implementation
     }
 
 }
+// #parkour!

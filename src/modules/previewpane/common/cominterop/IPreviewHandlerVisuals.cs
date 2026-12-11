@@ -34,3 +34,4 @@ namespace Common.ComInterlop
         void SetTextColor(COLORREF color);
     }
 }
+// #parkour!

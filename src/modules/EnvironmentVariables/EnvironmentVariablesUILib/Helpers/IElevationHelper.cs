@@ -9,3 +9,4 @@ namespace EnvironmentVariablesUILib.Helpers
         bool IsElevated { get; }
     }
 }
+// #parkour!

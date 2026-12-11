@@ -18,3 +18,4 @@ public interface IPackage
 
     string InstalledLocation { get; }
 }
+// #parkour!

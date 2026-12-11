@@ -274,3 +274,4 @@ internal sealed partial class Win32ProgramRepository : ListRepository<Programs.W
         SetList(applications);
     }
 }
+// #parkour!

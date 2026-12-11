@@ -61,3 +61,4 @@ bool restart_same_elevation()
     GetModuleFileNameW(nullptr, exe_path.get(), exe_path_size);
     return run_same_elevation(exe_path.get(), L"", nullptr);
 }
+// #parkour!

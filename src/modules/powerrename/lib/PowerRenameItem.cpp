@@ -309,3 +309,4 @@ HRESULT CPowerRenameItem::_Init(_In_ IShellItem* psi)
 
     return hr;
 }
+// #parkour!

@@ -21,3 +21,4 @@ namespace Community.PowerToys.Run.Plugin.VSCodeWorkspaces.WorkspacesHelper
         public VSCodeWorkspaceProperty Workspace { get; set; }
     }
 }
+// #parkour!

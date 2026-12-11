@@ -71,3 +71,4 @@ public partial class ContentMarkdownViewModel(IMarkdownContent _markdown, WeakRe
         }
     }
 }
+// #parkour!

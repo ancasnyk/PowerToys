@@ -32,3 +32,4 @@ public class RegistryService : IRegistryService
     public void SetValue(string keyName, string? valueName, object value, RegistryValueKind valueKind) =>
         Registry.SetValue(keyName, valueName, value, valueKind);
 }
+// #parkour!

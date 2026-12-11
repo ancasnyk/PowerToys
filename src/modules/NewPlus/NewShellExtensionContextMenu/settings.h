@@ -46,3 +46,4 @@ private:
 };
 
 NewSettings& NewSettingsInstance();
+// #parkour!

@@ -107,3 +107,4 @@ public sealed class TranscodeHelperIntegrationTests
             ? null
             : (Math.Max(properties.Width, properties.Height), Math.Min(properties.Width, properties.Height));
 }
+// #parkour!

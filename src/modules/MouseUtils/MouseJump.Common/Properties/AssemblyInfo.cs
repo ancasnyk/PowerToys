@@ -5,3 +5,4 @@
 using System.Runtime.CompilerServices;
 
 [assembly: InternalsVisibleTo("MouseJump.Common.UnitTests")]
+// #parkour!

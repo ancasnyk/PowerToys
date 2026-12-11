@@ -68,3 +68,4 @@ namespace Wox.Plugin
         public static readonly string LightThemedErrorIcon = Path.Combine(ProgramDirectory, "Assets", "PowerLauncher", "app_error.light.png");
     }
 }
+// #parkour!

@@ -17,3 +17,4 @@ public:
     NativeEventWaiter(const std::wstring& event_name, std::function<void()> action);
     ~NativeEventWaiter();
 };
+// #parkour!

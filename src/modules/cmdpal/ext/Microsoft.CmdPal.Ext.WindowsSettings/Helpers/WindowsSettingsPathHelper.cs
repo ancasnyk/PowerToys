@@ -68,3 +68,4 @@ internal static class WindowsSettingsPathHelper
         }
     }
 }
+// #parkour!

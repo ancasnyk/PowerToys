@@ -17,3 +17,4 @@ public class GlobalLogPageContext : IPageContext
         Scheduler = TaskScheduler.FromCurrentSynchronizationContext();
     }
 }
+// #parkour!

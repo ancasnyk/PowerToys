@@ -34,3 +34,4 @@ namespace Utils
         bool UpdateWorkspacesApps(WorkspacesData::WorkspacesProject& workspace, const AppList& installedApps);
     }
 }
+// #parkour!

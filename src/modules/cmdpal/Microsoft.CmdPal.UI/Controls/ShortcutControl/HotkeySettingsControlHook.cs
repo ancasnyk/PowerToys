@@ -87,3 +87,4 @@ public class HotkeySettingsControlHook : IDisposable
         GC.SuppressFinalize(this);
     }
 }
+// #parkour!

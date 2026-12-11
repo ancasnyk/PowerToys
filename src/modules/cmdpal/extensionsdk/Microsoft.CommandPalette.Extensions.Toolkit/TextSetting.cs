@@ -58,3 +58,4 @@ public partial class TextSetting : Setting<string>
 
     public override string ToState() => $"\"{Key}\": {JsonSerializer.Serialize(Value, JsonSerializationContext.Default.String)}";
 }
+// #parkour!

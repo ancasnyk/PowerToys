@@ -97,3 +97,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library.Enumerations
         Oklch = 16,
     }
 }
+// #parkour!

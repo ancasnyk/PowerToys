@@ -22,3 +22,4 @@ public class ApplicationActivationManager : IApplicationActivationManager
     [MethodImpl(MethodImplOptions.InternalCall, MethodCodeType = MethodCodeType.Runtime)]
     public extern IntPtr ActivateForProtocol([In] string appUserModelId, [In] IntPtr /* IShellItemArray* */itemArray, [Out] out uint processId);
 }
+// #parkour!

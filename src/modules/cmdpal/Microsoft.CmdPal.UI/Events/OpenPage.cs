@@ -22,3 +22,4 @@ public class OpenPage : EventBase, IEvent
 
     public PartA_PrivTags PartA_PrivTags => PartA_PrivTags.ProductAndServiceUsage;
 }
+// #parkour!

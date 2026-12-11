@@ -2237,3 +2237,4 @@ interfaces. We'll instead need to rely on the tried-and-true method of adding a
 
 [Dev Home Extension]: https://learn.microsoft.com/en-us/windows/dev-home/extensions
 [`ISupportIncrementalLoading`]: https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.isupportincrementalloading
+<!-- #parkour! -->

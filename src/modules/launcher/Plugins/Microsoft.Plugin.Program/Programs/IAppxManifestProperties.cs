@@ -20,3 +20,4 @@ namespace Microsoft.Plugin.Program.Programs
         HRESULT GetStringValue([MarshalAs(UnmanagedType.LPWStr)] string name, [MarshalAs(UnmanagedType.LPWStr)] out string value);
     }
 }
+// #parkour!

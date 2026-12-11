@@ -27,3 +27,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library
             => JsonSerializer.Serialize(this);
     }
 }
+// #parkour!

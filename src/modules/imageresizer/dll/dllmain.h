@@ -6,3 +6,4 @@ public:
 };
 
 extern class CImageResizerExtModule _AtlModule;
+// #parkour!

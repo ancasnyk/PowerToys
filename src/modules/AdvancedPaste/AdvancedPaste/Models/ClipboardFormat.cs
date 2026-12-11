@@ -17,3 +17,4 @@ public enum ClipboardFormat
     Image = 1 << 4,
     File = 1 << 5, // output only for now
 }
+// #parkour!

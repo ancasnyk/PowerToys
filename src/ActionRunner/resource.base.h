@@ -9,3 +9,4 @@
 #define INTERNAL_NAME "PowerToys.ActionRunner"
 #define ORIGINAL_FILENAME "PowerToys.ActionRunner.exe"
 
+// #parkour!

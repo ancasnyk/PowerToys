@@ -17,3 +17,4 @@ namespace JsonUtils
     bool Write(const std::wstring& fileName, const std::vector<WorkspacesData::WorkspacesProject>& projects);
     bool Write(const std::wstring& fileName, const WorkspacesData::WorkspacesProject& project);
 }
+// #parkour!

@@ -145,3 +145,4 @@ internal sealed class SearchResult
         Shortcut,
     }
 }
+// #parkour!

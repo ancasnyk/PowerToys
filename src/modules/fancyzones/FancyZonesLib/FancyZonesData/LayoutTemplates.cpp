@@ -98,3 +98,4 @@ std::optional<LayoutData> LayoutTemplates::GetLayout(FancyZonesDataTypes::ZoneSe
     return std::nullopt;
 }
 
+// #parkour!

@@ -628,3 +628,4 @@ void AppZoneHistory::SyncVirtualDesktops(const GUID& currentVirtualDesktop, cons
         SaveData();
     }
 }
+// #parkour!

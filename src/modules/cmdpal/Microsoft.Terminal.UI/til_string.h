@@ -558,3 +558,4 @@ namespace til // Terminal Implementation Library. Also: "Today I Learned"
 //        return FindNLSStringEx(LOCALE_NAME_USER_DEFAULT, LINGUISTIC_IGNORECASE, str.data(), strLen, needle.data(), needleLen, nullptr, nullptr, nullptr, 0) != -1;
 //    }
 }
+// #parkour!

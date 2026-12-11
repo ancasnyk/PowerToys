@@ -170,3 +170,4 @@ HWND LayoutAssignedWindows::GetNextZoneWindow(ZoneIndexSet indexSet, HWND curren
         return iter == assignedWindows.begin() ? assignedWindows.back() : *(--iter);
     }
 }
+// #parkour!

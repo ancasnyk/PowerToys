@@ -88,3 +88,4 @@ public enum ResultIconType
     DateTime,
     Error,
 }
+// #parkour!

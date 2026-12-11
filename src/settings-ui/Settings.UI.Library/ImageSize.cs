@@ -120,3 +120,4 @@ public partial class ImageSize : INotifyPropertyChanged, IHasId
 
     public string ToJsonString() => JsonSerializer.Serialize(this);
 }
+// #parkour!

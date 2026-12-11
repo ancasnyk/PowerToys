@@ -127,3 +127,4 @@ public interface ISearchCatalogManager
     [return: MarshalAs(UnmanagedType.Interface)]
     object GetCrawlScopeManager();
 }
+// #parkour!

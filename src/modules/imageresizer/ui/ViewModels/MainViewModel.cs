@@ -54,3 +54,4 @@ namespace ImageResizer.ViewModels
         }
     }
 }
+// #parkour!

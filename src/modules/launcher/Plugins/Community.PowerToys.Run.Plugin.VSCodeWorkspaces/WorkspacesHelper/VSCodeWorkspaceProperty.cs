@@ -15,3 +15,4 @@ namespace Community.PowerToys.Run.Plugin.VSCodeWorkspaces.WorkspacesHelper
         public string ConfigPath { get; set; }
     }
 }
+// #parkour!

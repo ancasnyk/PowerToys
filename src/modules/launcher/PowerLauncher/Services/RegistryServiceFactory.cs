@@ -15,3 +15,4 @@ public static class RegistryServiceFactory
     /// <returns>An instance of the default <see cref="IRegistryService"/> implementation.</returns>
     public static IRegistryService Create() => new RegistryService();
 }
+// #parkour!

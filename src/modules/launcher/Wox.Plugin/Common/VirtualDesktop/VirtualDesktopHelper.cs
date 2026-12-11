@@ -547,3 +547,4 @@ namespace Wox.Plugin.Common.VirtualDesktop.Helper
         NotApplicable, // If not applicable or unknown
     }
 }
+// #parkour!

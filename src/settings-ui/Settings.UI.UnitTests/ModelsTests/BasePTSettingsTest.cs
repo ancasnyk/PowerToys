@@ -26,3 +26,4 @@ namespace Microsoft.PowerToys.Settings.UnitTest
         }
     }
 }
+// #parkour!

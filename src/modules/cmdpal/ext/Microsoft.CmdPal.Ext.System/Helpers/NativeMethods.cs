@@ -119,3 +119,4 @@ public enum FirmwareType
 }
 
 public delegate bool EnumWindowsProc(IntPtr hwnd, IntPtr lParam);
+// #parkour!

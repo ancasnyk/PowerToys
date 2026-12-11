@@ -9,3 +9,4 @@ namespace Microsoft.CmdPal.UI.Settings;
 public record NavigateToExtensionSettingsMessage(ProviderSettingsViewModel ProviderSettingsVM)
 {
 }
+// #parkour!

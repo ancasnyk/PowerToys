@@ -132,3 +132,4 @@ internal sealed partial class IndeterminateProgressMessageCommand : InvokableCom
         return CommandResult.KeepOpen();
     }
 }
+// #parkour!

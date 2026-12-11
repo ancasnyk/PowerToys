@@ -267,3 +267,4 @@ LRESULT SelectRectangle::WindowProc( HWND window, UINT message, WPARAM wordParam
 
     return DefWindowProcW( window, message, wordParam, longParam );
 }
+// #parkour!

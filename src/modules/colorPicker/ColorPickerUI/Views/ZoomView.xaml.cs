@@ -15,3 +15,4 @@ namespace ColorPicker.Views
             => InitializeComponent();
     }
 }
+// #parkour!

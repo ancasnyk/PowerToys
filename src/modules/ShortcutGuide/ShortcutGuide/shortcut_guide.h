@@ -104,3 +104,4 @@ private:
         static inline PCWSTR name = L"open_shortcutguide";
     } openShortcut;
 };
+// #parkour!

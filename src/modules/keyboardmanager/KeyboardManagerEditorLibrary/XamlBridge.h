@@ -65,3 +65,4 @@ private:
     // Function invoked when the window is set to focus
     void OnSetFocus(HWND, HWND hwndOldFocus);
 };
+// #parkour!

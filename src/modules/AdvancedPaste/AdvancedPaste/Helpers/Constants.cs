@@ -9,3 +9,4 @@ namespace AdvancedPaste.Helpers
         internal static readonly string AdvancedPasteModuleName = "AdvancedPaste";
     }
 }
+// #parkour!

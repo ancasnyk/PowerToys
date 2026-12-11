@@ -129,3 +129,4 @@ public class CSearchCatalogManagerClass : ISearchCatalogManager, CSearchCatalogM
     [return: MarshalAs(UnmanagedType.Interface)]
     public virtual extern object GetCrawlScopeManager();
 }
+// #parkour!

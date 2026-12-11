@@ -15,3 +15,4 @@ public:
 private:
     IVirtualDesktopManager* m_vdManager;
 };
+// #parkour!

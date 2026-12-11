@@ -9,3 +9,4 @@ namespace Microsoft.Plugin.Uri.Interfaces
         bool IsValidHost(System.Uri uri);
     }
 }
+// #parkour!

@@ -152,3 +152,4 @@ HRESULT CPowerRenameEnum::_ParseEnumItems(_In_ IEnumShellItems* pesi, _In_ int d
 
     return hr;
 }
+// #parkour!

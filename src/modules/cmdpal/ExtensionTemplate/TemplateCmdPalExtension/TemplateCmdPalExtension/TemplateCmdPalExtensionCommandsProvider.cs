@@ -26,3 +26,4 @@ public partial class TemplateCmdPalExtensionCommandsProvider : CommandProvider
     }
 
 }
+// #parkour!

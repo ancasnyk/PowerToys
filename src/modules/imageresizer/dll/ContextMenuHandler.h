@@ -58,3 +58,4 @@ private:
 };
 
 OBJECT_ENTRY_AUTO(__uuidof(ContextMenuHandler), CContextMenuHandler)
+// #parkour!

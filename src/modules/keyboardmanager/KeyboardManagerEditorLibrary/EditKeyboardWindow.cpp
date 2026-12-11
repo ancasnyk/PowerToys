@@ -549,3 +549,4 @@ void CloseActiveEditKeyboardWindow()
         PostMessage(hwndEditKeyboardNativeWindow, WM_CLOSE, 0, 0);
     }
 }
+// #parkour!

@@ -50,3 +50,4 @@ internal static class ResultHelper
         ExecutingEmptyRecycleBinTask = false;
     }
 }
+// #parkour!

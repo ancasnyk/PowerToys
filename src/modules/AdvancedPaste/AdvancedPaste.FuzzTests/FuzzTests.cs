@@ -30,3 +30,4 @@ namespace AdvancedPaste.FuzzTests
         }
     }
 }
+// #parkour!

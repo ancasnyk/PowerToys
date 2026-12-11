@@ -43,3 +43,4 @@ protected:
     newplus::template_folder* templates = nullptr;
     std::vector<HBITMAP> bitmap_handles;
 };
+// #parkour!

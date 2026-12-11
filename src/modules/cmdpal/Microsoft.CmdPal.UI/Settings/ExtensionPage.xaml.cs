@@ -26,3 +26,4 @@ public sealed partial class ExtensionPage : Page
             : throw new ArgumentException($"{nameof(ExtensionPage)} navigation args should be passed a {nameof(ProviderSettingsViewModel)}");
     }
 }
+// #parkour!

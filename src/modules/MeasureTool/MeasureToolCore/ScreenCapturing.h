@@ -10,3 +10,4 @@ std::thread StartCapturingThread(DxgiAPI* dxgiAPI,
                                  Serialized<MeasureToolState>& state,
                                  HWND targetWindow,
                                  MonitorInfo targetMonitor);
+// #parkour!

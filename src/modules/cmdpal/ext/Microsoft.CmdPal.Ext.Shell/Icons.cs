@@ -10,3 +10,4 @@ internal sealed class Icons
 {
     internal static IconInfo RunV2 { get; } = IconHelpers.FromRelativePath("Assets\\Run.svg");
 }
+// #parkour!

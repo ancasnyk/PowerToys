@@ -7,3 +7,4 @@ struct LowlevelKeyboardEvent
     KBDLLHOOKSTRUCT* lParam;
     WPARAM wParam;
 };
+// #parkour!

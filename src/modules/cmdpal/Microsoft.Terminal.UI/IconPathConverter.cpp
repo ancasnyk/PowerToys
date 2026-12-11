@@ -384,3 +384,4 @@ namespace winrt::Microsoft::Terminal::UI::implementation
         return icon;
     }
 }
+// #parkour!

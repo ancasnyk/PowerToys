@@ -282,3 +282,4 @@ IFACEMETHODIMP QoiPreviewHandler::GetSite(REFIID riid, void** ppv)
 #pragma region Helper Functions
 
 #pragma endregion
+// #parkour!

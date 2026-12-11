@@ -30,3 +30,4 @@ private:
 	bool m_destroyed = false;
 	std::function<void(HWND)> m_closedCallback;
 };
+// #parkour!

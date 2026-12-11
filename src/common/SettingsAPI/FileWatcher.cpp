@@ -64,3 +64,4 @@ FileWatcher::~FileWatcher()
 {
     m_folder_change_reader.reset();
 }
+// #parkour!

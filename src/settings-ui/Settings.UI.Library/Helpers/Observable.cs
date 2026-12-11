@@ -27,3 +27,4 @@ namespace Microsoft.PowerToys.Settings.UI.Library.Helpers
         protected void OnPropertyChanged([CallerMemberName] string propertyName = null) => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
     }
 }
+// #parkour!

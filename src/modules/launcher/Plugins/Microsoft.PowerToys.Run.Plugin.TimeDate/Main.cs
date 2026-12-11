@@ -116,3 +116,4 @@ namespace Microsoft.PowerToys.Run.Plugin.TimeDate
         }
     }
 }
+// #parkour!

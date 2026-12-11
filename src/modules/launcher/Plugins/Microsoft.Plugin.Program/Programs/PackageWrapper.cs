@@ -79,3 +79,4 @@ namespace Microsoft.Plugin.Program.Programs
             => package.InstalledLocation.Path;
     }
 }
+// #parkour!

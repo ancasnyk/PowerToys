@@ -42,3 +42,4 @@ STDAPI DllGetClassObject(_In_ REFCLSID ref_class_id, _In_ REFIID ref_interface_i
 }
 
 CoCreatableClass(shell_context_menu_win10)
+// #parkour!
